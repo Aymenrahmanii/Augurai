@@ -4,10 +4,186 @@
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
-  "new_models": [],
-  "people_work": [],
+  "new_models": [
+    "inkling-2-mini-3d-coder"
+  ],
+  "people_work": [
+    {
+      "person_id": "simon-willison",
+      "published": "2026-11-29T17:20:18Z",
+      "title": "Active in simonw/sqlite-utils",
+      "url": "https://github.com/simonw/sqlite-utils"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-29T16:07:50Z",
+      "title": "Active in ardia-browser/ardia",
+      "url": "https://github.com/ardia-browser/ardia"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-29T15:53:14Z",
+      "title": "Active in brainlid/langchain",
+      "url": "https://github.com/brainlid/langchain"
+    },
+    {
+      "person_id": "cathrynlavery",
+      "published": "2026-11-29T14:44:29Z",
+      "title": "Active in mvanhorn/printing-press-library",
+      "url": "https://github.com/mvanhorn/printing-press-library"
+    },
+    {
+      "person_id": "Developing-Gamer",
+      "published": "2026-11-29T06:43:19Z",
+      "title": "Active in Developing-Gamer/bonzai-plugin",
+      "url": "https://github.com/Developing-Gamer/bonzai-plugin"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-29T06:42:57Z",
+      "title": "Active in mvanhorn/mcp-grafana",
+      "url": "https://github.com/mvanhorn/mcp-grafana"
+    },
+    {
+      "person_id": "jesse-vincent",
+      "published": "2026-11-29T04:20:54Z",
+      "title": "Active in obra/freeink-sdk",
+      "url": "https://github.com/obra/freeink-sdk"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-28T18:48:33Z",
+      "title": "Active in mvanhorn/vfox",
+      "url": "https://github.com/mvanhorn/vfox"
+    },
+    {
+      "person_id": "hamel-husain",
+      "published": "2026-11-28T18:31:28Z",
+      "title": "Active in hamelsmu/data-fighter",
+      "url": "https://github.com/hamelsmu/data-fighter"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-28T18:27:12Z",
+      "title": "Active in mvanhorn/ca-tools",
+      "url": "https://github.com/mvanhorn/ca-tools"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-28T18:23:25Z",
+      "title": "Active in mvanhorn/agent-tincan",
+      "url": "https://github.com/mvanhorn/agent-tincan"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-28T18:13:21Z",
+      "title": "Active in mvanhorn/highcharts",
+      "url": "https://github.com/mvanhorn/highcharts"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-28T18:01:29Z",
+      "title": "Active in mvanhorn/hunk",
+      "url": "https://github.com/mvanhorn/hunk"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-28T17:34:23Z",
+      "title": "Active in mvanhorn/filebrowser",
+      "url": "https://github.com/mvanhorn/filebrowser"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-28T16:37:08Z",
+      "title": "Active in mvanhorn/updatecli",
+      "url": "https://github.com/mvanhorn/updatecli"
+    },
+    {
+      "person_id": "qianyiai",
+      "published": "2026-11-28T15:57:05Z",
+      "title": "Active in qianyiai/awesome-rust",
+      "url": "https://github.com/qianyiai/awesome-rust"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-11-27T16:38:54Z",
+      "title": "Active in ersinkoc/agentmesh",
+      "url": "https://github.com/ersinkoc/agentmesh"
+    }
+  ],
   "promoted": [],
-  "rising": {},
-  "top_hn": [],
-  "top_papers": []
+  "rising": {
+    "agent": [
+      "9a2d977585a641d4",
+      "8f4aa0deafacda07",
+      "4e3134df7e809adb",
+      "3400785e003329cf",
+      "969dd462482a25e8",
+      "b9d9f066ce957d79",
+      "3c40bebd52407729",
+      "b0d71194e0ab7437",
+      "78e219711e827886",
+      "0b7f8b5aaadc6489"
+    ],
+    "mcp": [
+      "b1b0a02e118dea12",
+      "07f574d8899d8e34",
+      "3329a08407affbd2",
+      "a238dcdd8d9bf03c",
+      "bd9c6d2eead992d4",
+      "4cea9c3438543d37",
+      "e3ea1ac5d326018b",
+      "0c0b0bd7215cf706",
+      "21c77919334c9e13",
+      "55b5541bbe935604"
+    ],
+    "repo": [
+      "a519f60a21707bce",
+      "d42552f2269d380b",
+      "91b0d57339c90199",
+      "e204919d55639b1d",
+      "fd90ea8c5875644b",
+      "8129f68e260304e7",
+      "de37ba9f4e662f9a",
+      "b086318dbacd470d",
+      "eb40edb5ed8830b7",
+      "8b4b8bbecfaf4cae"
+    ],
+    "skill": [
+      "92705331275526a8",
+      "14f321c495182c59",
+      "01e478ba125afa0c",
+      "dbd5adafc4073948",
+      "8898dc1fb352feb7",
+      "fa4361846156ed46",
+      "10ba719313a0c835",
+      "e331123fcba6ff57",
+      "db09b457282c5683",
+      "c9baa337d843cc05"
+    ]
+  },
+  "top_hn": [
+    "4b776a977750f8b6",
+    "bb82379af066ff25",
+    "8415bce77abcc276",
+    "52478eb1a864ece1",
+    "44bbc760a5304abe",
+    "8e29c138e61ab876",
+    "95090c9e725edaf8",
+    "d136c62c7f61e638",
+    "48b46abf2f4bdec3",
+    "f836fd200cc1c02e"
+  ],
+  "top_papers": [
+    "ec4696bbb02f55d9",
+    "ea247b47b521fbc6",
+    "07af9c5780f0ec6e",
+    "9636993dcbefcb0f",
+    "4342d45f5c91eb55",
+    "2a158353075b7c16",
+    "cf71a125cc26a7a2",
+    "50feeb157090174b",
+    "f7df6e6b8267db29",
+    "c8e92f78ca47aa6a"
+  ]
 }
