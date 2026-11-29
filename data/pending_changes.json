@@ -9,9 +9,19 @@
       "category": "speed",
       "change": "left",
       "model_id": "reflection-beam"
+    },
+    {
+      "category": "speed",
+      "change": "left",
+      "model_id": "nemotron-3-5-super-vl"
+    },
+    {
+      "category": "speed",
+      "change": "entered",
+      "model_id": "reflection-beam"
     }
   ],
-  "day": "2026-11-28",
+  "day": "2026-11-29",
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
@@ -148,21 +158,143 @@
       "published": "2026-11-26T15:37:46Z",
       "title": "Active in xu91102/rea",
       "url": "https://github.com/xu91102/rea"
+    },
+    {
+      "person_id": "morluto",
+      "published": "2026-11-29T02:45:05Z",
+      "title": "Active in morluto/jacobian",
+      "url": "https://github.com/morluto/jacobian"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-29T02:42:09Z",
+      "title": "Active in Forward-Future/scarlet",
+      "url": "https://github.com/Forward-Future/scarlet"
+    },
+    {
+      "person_id": "morluto",
+      "published": "2026-11-29T02:36:57Z",
+      "title": "Active in morluto/flameox",
+      "url": "https://github.com/morluto/flameox"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-29T02:14:39Z",
+      "title": "Active in REditorSupport/vscode-R",
+      "url": "https://github.com/REditorSupport/vscode-R"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-29T01:30:45Z",
+      "title": "Active in go-musicfox/go-musicfox",
+      "url": "https://github.com/go-musicfox/go-musicfox"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-29T01:06:26Z",
+      "title": "Active in wal-g/wal-g",
+      "url": "https://github.com/wal-g/wal-g"
+    },
+    {
+      "person_id": "armin-ronacher",
+      "published": "2026-11-29T00:23:47Z",
+      "title": "Active in webrtc-rs/rtc",
+      "url": "https://github.com/webrtc-rs/rtc"
+    },
+    {
+      "person_id": "armin-ronacher",
+      "published": "2026-11-28T23:25:05Z",
+      "title": "Active in redis-rs/redis-rs",
+      "url": "https://github.com/redis-rs/redis-rs"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-28T16:00:59Z",
+      "title": "Active in mvanhorn/PowerToys",
+      "url": "https://github.com/mvanhorn/PowerToys"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-11-28T15:24:25Z",
+      "title": "Active in ashp15205/rea-games",
+      "url": "https://github.com/ashp15205/rea-games"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-28T06:43:14Z",
+      "title": "Active in mvanhorn/gstack",
+      "url": "https://github.com/mvanhorn/gstack"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-11-28T06:28:23Z",
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-28T05:51:37Z",
+      "title": "Active in mvanhorn/tlaplus",
+      "url": "https://github.com/mvanhorn/tlaplus"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-28T05:17:31Z",
+      "title": "Active in mvanhorn/cli-printing-press",
+      "url": "https://github.com/mvanhorn/cli-printing-press"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-28T04:49:35Z",
+      "title": "Active in mvanhorn/cloud-hypervisor",
+      "url": "https://github.com/mvanhorn/cloud-hypervisor"
+    },
+    {
+      "person_id": "ccch1mneyyy",
+      "published": "2026-11-27T04:32:11Z",
+      "title": "Active in Slacom/dsh-go-market",
+      "url": "https://github.com/Slacom/dsh-go-market"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-11-26T21:56:02Z",
+      "title": "Active in susheelg1197/rea-games",
+      "url": "https://github.com/susheelg1197/rea-games"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-11-26T21:53:42Z",
+      "title": "Active in Rust-Anything/.github",
+      "url": "https://github.com/Rust-Anything/.github"
+    },
+    {
+      "person_id": "cathrynlavery",
+      "published": "2026-11-26T19:34:31Z",
+      "title": "Active in cpruijsen/diagram-design",
+      "url": "https://github.com/cpruijsen/diagram-design"
+    },
+    {
+      "person_id": "cathrynlavery",
+      "published": "2026-11-26T17:39:55Z",
+      "title": "Active in StanleyChenyu/diagram-design",
+      "url": "https://github.com/StanleyChenyu/diagram-design"
     }
   ],
-  "promoted": [],
+  "promoted": [
+    "alesha-pro"
+  ],
   "rising": {
     "agent": [
       "9a2d977585a641d4",
       "8f4aa0deafacda07",
       "3400785e003329cf",
+      "4e3134df7e809adb",
       "969dd462482a25e8",
       "b9d9f066ce957d79",
-      "b0d71194e0ab7437",
       "3c40bebd52407729",
+      "b0d71194e0ab7437",
       "78e219711e827886",
-      "479bc4e0e5b12179",
-      "791704e6d743c250"
+      "479bc4e0e5b12179"
     ],
     "mcp": [
       "b1b0a02e118dea12",
@@ -178,40 +310,40 @@
     ],
     "repo": [
       "a519f60a21707bce",
-      "91b0d57339c90199",
-      "de37ba9f4e662f9a",
       "fd90ea8c5875644b",
-      "8129f68e260304e7",
       "e204919d55639b1d",
+      "8129f68e260304e7",
+      "de37ba9f4e662f9a",
+      "91b0d57339c90199",
       "b086318dbacd470d",
       "eb40edb5ed8830b7",
-      "a306cf002b916499",
-      "8b4b8bbecfaf4cae"
+      "8b4b8bbecfaf4cae",
+      "4a5a9b50a2385544"
     ],
     "skill": [
       "92705331275526a8",
       "14f321c495182c59",
-      "01e478ba125afa0c",
       "dbd5adafc4073948",
+      "01e478ba125afa0c",
       "8898dc1fb352feb7",
       "fa4361846156ed46",
       "10ba719313a0c835",
       "e331123fcba6ff57",
-      "db09b457282c5683",
-      "c9baa337d843cc05"
+      "c9baa337d843cc05",
+      "db09b457282c5683"
     ]
   },
   "top_hn": [
     "bb82379af066ff25",
     "8415bce77abcc276",
     "52478eb1a864ece1",
+    "4b776a977750f8b6",
     "8e29c138e61ab876",
+    "44bbc760a5304abe",
     "95090c9e725edaf8",
     "d136c62c7f61e638",
     "48b46abf2f4bdec3",
-    "f836fd200cc1c02e",
-    "232fcac4487ac33a",
-    "44bbc760a5304abe"
+    "f836fd200cc1c02e"
   ],
   "top_papers": [
     "ec4696bbb02f55d9",
