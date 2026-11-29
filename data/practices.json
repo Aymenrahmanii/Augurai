@@ -1,5 +1,38 @@
 [
   {
+    "exercise": "Hand-write a small SVG (a rectangle, a circle and one line of text) in a text editor and open it in a browser. Then change the colour, move the text, and resize the circle by editing the code. Notice how each edit affects only one thing, which is the property you are asking an AI to preserve.",
+    "first_seen": "2026-11-29",
+    "how_to_apply": "1. Ask for the visual as SVG, HTML/CSS or another code format instead of a raster image.\n2. Render it yourself and look at the result.\n3. Give feedback as one specific fix per round, for example 'the text does not fit the pill' or 'make the face more realistic'.\n4. When the tool cannot render the output, paste screenshots back so the model can see its own mistakes.\n5. Check any facts the model researched and placed in the design before sharing.",
+    "id": "ask-for-images-as-code-so-every-fix-is-a-targeted-edit",
+    "person_id": "simon-willison",
+    "principle": "When a model produces an image directly, each change regenerates the whole picture and unrelated parts drift. When the image is code (such as SVG), it is a text artifact with stable structure: you can change one element and leave the rest alone, and you can read or diff it.",
+    "reinforced_by": [],
+    "related_skill": null,
+    "source_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "tags": [
+      "visual-design",
+      "svg",
+      "iteration"
+    ],
+    "title": "Ask for images as code so every fix is a targeted edit"
+  },
+  {
+    "exercise": "Pick a small piece of code you wrote recently and predict its output on paper for one input. Then run it and compare. Note where your mental model differed; that gap is what a model without execution access also has.",
+    "first_seen": "2026-11-29",
+    "how_to_apply": "1. Before starting a generation task, check whether the tool can render or run what it produces.\n2. If not, plan to render the output yourself after every round.\n3. Send back a screenshot plus a one-sentence description of what is wrong.\n4. Prefer tools that can render and inspect their own output when the task is visual.",
+    "id": "close-the-loop-give-the-model-a-way-to-see-its-own-output",
+    "person_id": "simon-willison",
+    "principle": "A model cannot fix visual mistakes it cannot observe. In the AI Studio session the SVG was not rendered, so errors like overflowing text were only found when the human pasted screenshots back. Feedback from the real result is what makes iteration converge.",
+    "reinforced_by": [],
+    "related_skill": null,
+    "source_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "tags": [
+      "feedback-loop",
+      "verification"
+    ],
+    "title": "Close the loop: give the model a way to see its own output"
+  },
+  {
     "exercise": "Take one question you can judge yourself. Predict by hand which of two settings or models you expect to do better and roughly how many tokens each will use. Only then run both and compare.",
     "first_seen": "2026-11-22",
     "how_to_apply": "1. Choose one fixed prompt. 2. Run it at each available setting or model. 3. Record output tokens, cost and a quick quality judgment in a grid. 4. Pick the cheapest setting whose result you accept. 5. Re-run the grid when a new model or setting appears.",
