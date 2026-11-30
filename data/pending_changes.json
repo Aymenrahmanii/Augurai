@@ -1,13 +1,258 @@
 {
   "benchmark_moves": [],
-  "day": "2026-11-30",
+  "day": "2026-12-01",
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
-  "new_models": [],
-  "people_work": [],
-  "promoted": [],
-  "rising": {},
-  "top_hn": [],
-  "top_papers": []
+  "new_models": [
+    "gemini-carbon-latest",
+    "gemini-hydrogen-latest",
+    "gemini-neon-latest",
+    "granite-docling-v2-2b",
+    "granite-docling-v2-500m",
+    "mai-code-2",
+    "mai-code-2-1",
+    "nemotron-3-5-bolt-e4b-q4km-64k"
+  ],
+  "people_work": [
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-11-30T22:14:57Z",
+      "title": "Open-sourced erkamyaman/claude-istanbul-talk",
+      "url": "https://github.com/erkamyaman/claude-istanbul-talk"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-11-30T21:34:20Z",
+      "title": "Active in ersinkoc/KindOf",
+      "url": "https://github.com/ersinkoc/KindOf"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-11-30T21:33:54Z",
+      "title": "Active in qwist1233-cpu/safe-anything",
+      "url": "https://github.com/qwist1233-cpu/safe-anything"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-11-30T21:24:08Z",
+      "title": "Active in ersinkoc/port-terminator",
+      "url": "https://github.com/ersinkoc/port-terminator"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-30T20:12:41Z",
+      "title": "Active in grpc/grpc-rust",
+      "url": "https://github.com/grpc/grpc-rust"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-30T20:01:15Z",
+      "title": "Active in duongductrong/Snapzy",
+      "url": "https://github.com/duongductrong/Snapzy"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-11-30T19:57:27Z",
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress/"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-30T19:01:00Z",
+      "title": "Active in mvanhorn/t3code",
+      "url": "https://github.com/mvanhorn/t3code"
+    },
+    {
+      "person_id": "EL4CTEO",
+      "published": "2026-11-30T18:48:50Z",
+      "title": "Released EL4CTEO/roblox-logics-mcp",
+      "url": "https://github.com/EL4CTEO/roblox-logics-mcp"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-11-30T17:35:31Z",
+      "title": "Active in gary23w/nl-veil",
+      "url": "https://github.com/gary23w/nl-veil"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-11-30T17:18:20Z",
+      "title": "Active in ersinkoc/Plugin",
+      "url": "https://github.com/ersinkoc/Plugin"
+    },
+    {
+      "person_id": "DeadInternetStudios",
+      "published": "2026-11-30T17:17:53Z",
+      "title": "Active in Sagargupta16/awesome-skills",
+      "url": "https://github.com/Sagargupta16/awesome-skills"
+    },
+    {
+      "person_id": "DeadInternetStudios",
+      "published": "2026-11-30T16:58:23Z",
+      "title": "Active in ningzimu/awesome-skills",
+      "url": "https://github.com/ningzimu/awesome-skills"
+    },
+    {
+      "person_id": "Leonxlnx",
+      "published": "2026-11-30T16:49:22Z",
+      "title": "Released Leonxlnx/mont-saint-michel",
+      "url": "https://github.com/Leonxlnx/mont-saint-michel"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-30T16:41:36Z",
+      "title": "Active in mvanhorn/pyinfra",
+      "url": "https://github.com/mvanhorn/pyinfra"
+    },
+    {
+      "person_id": "DeadInternetStudios",
+      "published": "2026-11-30T16:23:42Z",
+      "title": "Active in yzfly/awesome-skills-zh",
+      "url": "https://github.com/yzfly/awesome-skills-zh"
+    },
+    {
+      "person_id": "DeadInternetStudios",
+      "published": "2026-11-30T16:08:16Z",
+      "title": "Active in HarnessMD/awesome-agent-capabilities",
+      "url": "https://github.com/HarnessMD/awesome-agent-capabilities"
+    },
+    {
+      "person_id": "DeadInternetStudios",
+      "published": "2026-11-30T15:12:33Z",
+      "title": "Active in DeadInternetStudios/awesome-agent-skills-9",
+      "url": "https://github.com/DeadInternetStudios/awesome-agent-skills-9"
+    },
+    {
+      "person_id": "DeadInternetStudios",
+      "published": "2026-11-30T14:36:08Z",
+      "title": "Active in DeadInternetStudios/awesomeAgentskills",
+      "url": "https://github.com/DeadInternetStudios/awesomeAgentskills"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-11-30T06:29:59Z",
+      "title": "Active in jay23606/rust-anything",
+      "url": "https://github.com/jay23606/rust-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-11-30T06:24:52Z",
+      "title": "Active in m3lonxd/rust-anything",
+      "url": "https://github.com/m3lonxd/rust-anything"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-30T06:21:12Z",
+      "title": "Active in mvanhorn/ardia",
+      "url": "https://github.com/mvanhorn/ardia"
+    },
+    {
+      "person_id": "DeadInternetStudios",
+      "published": "2026-11-29T17:28:55Z",
+      "title": "Active in DeadInternetStudios/claude-skills",
+      "url": "https://github.com/DeadInternetStudios/claude-skills"
+    },
+    {
+      "person_id": "DeadInternetStudios",
+      "published": "2026-11-29T17:00:23Z",
+      "title": "Active in DeadInternetStudios/skills",
+      "url": "https://github.com/DeadInternetStudios/skills"
+    },
+    {
+      "person_id": "matt-pocock",
+      "published": "2026-11-29T15:36:44Z",
+      "title": "Active in ai-hero-dev/ai-coding-crash-course",
+      "url": "https://github.com/ai-hero-dev/ai-coding-crash-course"
+    },
+    {
+      "person_id": "qianyiai",
+      "published": "2026-11-28T16:31:28Z",
+      "title": "Active in qianyiai/punkpeye-awesome-mcp-servers",
+      "url": "https://github.com/qianyiai/punkpeye-awesome-mcp-servers"
+    },
+    {
+      "person_id": "qianyiai",
+      "published": "2026-11-28T15:59:16Z",
+      "title": "Active in qianyiai/awesome-mac",
+      "url": "https://github.com/qianyiai/awesome-mac"
+    }
+  ],
+  "promoted": [
+    "sol1560"
+  ],
+  "rising": {
+    "agent": [
+      "9a2d977585a641d4",
+      "8f4aa0deafacda07",
+      "4e3134df7e809adb",
+      "3400785e003329cf",
+      "969dd462482a25e8",
+      "b9d9f066ce957d79",
+      "3c40bebd52407729",
+      "78e219711e827886",
+      "b0d71194e0ab7437",
+      "1f4e70aa8806fec5"
+    ],
+    "mcp": [
+      "3960ac2be8355208",
+      "4e1bb78480dcaf73",
+      "804ffa95ba7be608",
+      "9fb4533471c76c2c",
+      "b1b8e144ddf3c92b",
+      "b47e0a8fab3c6fb9",
+      "ed84a001a84ad4c0",
+      "b1b0a02e118dea12",
+      "07f574d8899d8e34",
+      "3329a08407affbd2"
+    ],
+    "repo": [
+      "91b0d57339c90199",
+      "a519f60a21707bce",
+      "e204919d55639b1d",
+      "7c1b1efc03e2ab42",
+      "8129f68e260304e7",
+      "de37ba9f4e662f9a",
+      "fd90ea8c5875644b",
+      "d42552f2269d380b",
+      "8b4b8bbecfaf4cae",
+      "21ba123e16ac253b"
+    ],
+    "skill": [
+      "92705331275526a8",
+      "14f321c495182c59",
+      "dbd5adafc4073948",
+      "01e478ba125afa0c",
+      "8898dc1fb352feb7",
+      "fa4361846156ed46",
+      "10ba719313a0c835",
+      "e331123fcba6ff57",
+      "c9baa337d843cc05",
+      "db09b457282c5683"
+    ]
+  },
+  "top_hn": [
+    "4b776a977750f8b6",
+    "bb82379af066ff25",
+    "8415bce77abcc276",
+    "52478eb1a864ece1",
+    "44bbc760a5304abe",
+    "8e29c138e61ab876",
+    "95090c9e725edaf8",
+    "d136c62c7f61e638",
+    "a7f727232ceb3e30",
+    "f836fd200cc1c02e"
+  ],
+  "top_papers": [
+    "a0422862fbe5fa70",
+    "c0db45de347a74b7",
+    "91eb62b53933f3e1",
+    "4ad976db13fb0694",
+    "84dc457b8c8f32bc",
+    "6006c482e36734ca",
+    "b4196facb34428aa",
+    "bd3b8f367eba2cb4",
+    "19d78888062db623",
+    "dfe252aee180ab19"
+  ]
 }

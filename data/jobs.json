@@ -26,6 +26,32 @@
     "total_posts": 235
   },
   {
+    "id": "global-jobs-hn-2026-12",
+    "keyword_counts": {
+      "LLM": 16,
+      "LangChain": 1,
+      "MCP": 11,
+      "MLOps": 2,
+      "PyTorch": 8,
+      "RAG": 4,
+      "agents": 43,
+      "evals": 6,
+      "fine-tuning": 1,
+      "vector database": 0
+    },
+    "market": "global",
+    "month": "2026-12",
+    "notable_roles": [
+      "outgoing | software engineer | lisbon, portugal | hybrid | €25k–€35k + meal allowance + health insurance",
+      "early-stage startup | software engineer & data analyst | full-time | remote (us & us citizen) | $100,000 - $180,000 usd",
+      "seeking freelance - egypt (utc+2, full eu/uk overlap) - remote",
+      "common prefix | senior software engineer | athens, greece / remote | full-time | $80k to $160k + equity + bonus",
+      "joulent | ai engineer, company brain | san francisco | onsite | full-time | $175k-$230k base plus bonus and equity"
+    ],
+    "source": "jobs-hn",
+    "total_posts": 235
+  },
+  {
     "id": "global-jobs-remoteok-2026-11",
     "keyword_counts": {
       "LLM": 1,
@@ -47,6 +73,32 @@
       "field service engineer - derby",
       "field service engineers midlands",
       "fieldglass/beeline/vndly technology consultant"
+    ],
+    "source": "jobs-remoteok",
+    "total_posts": 100
+  },
+  {
+    "id": "global-jobs-remoteok-2026-12",
+    "keyword_counts": {
+      "LLM": 1,
+      "LangChain": 0,
+      "MCP": 2,
+      "MLOps": 0,
+      "PyTorch": 0,
+      "RAG": 0,
+      "agents": 13,
+      "evals": 2,
+      "fine-tuning": 0,
+      "vector database": 0
+    },
+    "market": "global",
+    "month": "2026-12",
+    "notable_roles": [
+      "leadership recruiter, r&d",
+      "fieldglass/beeline/vndly technology consultant",
+      "regional payroll director, americas",
+      "data analyst - platform migration",
+      "principal backend architect â rust & distributed systems"
     ],
     "source": "jobs-remoteok",
     "total_posts": 100
