@@ -232,6 +232,10 @@
     "text": "This paper argues that 3D Gaussian segmentation trained on rendered masks can yield incomplete 3D selections, and proposes volumetric supervision instead."
   },
   {
+    "id": "28aa7ca4a0b97d45",
+    "text": "datasette-charts 0.5a0 adds three chart types: calendar heatmaps, box plots, and an 'active over time' chart that detects start/end date pairs."
+  },
+  {
     "id": "2a158353075b7c16",
     "text": "Entangle scales in-context learning for robot world-action models, using a human video as the context that specifies a task, aimed at unseen tasks and contexts."
   },
@@ -270,6 +274,10 @@
   {
     "id": "34689cddad5a3350",
     "text": "A set of 45 agent skills from three shipped products, covering deciding what to build, building with Claude Code or Codex, review by a second model, and release."
+  },
+  {
+    "id": "3960ac2be8355208",
+    "text": "MCP server connecting Google Ads, Meta Ads, GA4, Tag Manager and Search Console to Claude and ChatGPT, with changes requiring approval."
   },
   {
     "id": "3976a6719c927750",
@@ -356,6 +364,10 @@
     "text": "An MCP server that tracks brand mentions, citations and competitor visibility across ChatGPT, Gemini, Perplexity and similar assistants."
   },
   {
+    "id": "4e1bb78480dcaf73",
+    "text": "MCP server for reporting on and managing ad campaigns across 15 channels; OAuth connections start read-only."
+  },
+  {
     "id": "4e3134df7e809adb",
     "text": "Clipy is a screen recorder where you record and talk, and the recording can be consumed by both people and AI agents."
   },
@@ -430,6 +442,10 @@
   {
     "id": "63dbb81e2a2d11bd",
     "text": "Mind2Act World is a diagnostic benchmark for robotic manipulation covering history-based reasoning, physical execution, and their composition."
+  },
+  {
+    "id": "6652f09148e545f9",
+    "text": "Hacker News post about a preliminary study of whether task framing changes how Claude Code works; only the title is available."
   },
   {
     "id": "6717576b9778057c",
@@ -508,6 +524,10 @@
     "text": "Simon Willison points out that sqlite3_rsync can copy a SQLite snapshot over SSH without first creating a full local duplicate, unlike the backup API or VACUUM INTO. It works like rsync, exchanging page hashes so only differing pages are sent."
   },
   {
+    "id": "804ffa95ba7be608",
+    "text": "MCP server offering shared memory for teams of people and/or AI agents, built on an ACT-R-inspired memory model."
+  },
+  {
     "id": "8129f68e260304e7",
     "text": "Tool for rewriting an app in Rust one piece at a time, checking each step against the original's recorded behavior. Covers CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby and Java."
   },
@@ -526,6 +546,10 @@
   {
     "id": "8415bce77abcc276",
     "text": "Hacker News discussion of Z.ai's GLM-5.4 announcement, its first loop-transformer coding model."
+  },
+  {
+    "id": "845006a01a25e866",
+    "text": "sqlite-utils 4.2.2 is a sizable bugfix release with contributions from eleven named contributors."
   },
   {
     "id": "85576ac0909c5ff5",
@@ -554,6 +578,10 @@
   {
     "id": "8cc270b184708c4b",
     "text": "Simon Willison had Claude Fable 5.2 build a page showing every way an HTML select box can be styled, so he could screenshot it in desktop and mobile browsers. He settled on a CSS recipe using appearance: none, a thin border, rounded corners and an inline SVG arrow."
+  },
+  {
+    "id": "8db25d470a205cd7",
+    "text": "Agent tool that removes dead code, files, dependencies and assets from a codebase, keeping each cut only if the project's own tests still pass."
   },
   {
     "id": "8e29c138e61ab876",
@@ -640,6 +668,10 @@
     "text": "Live map shown beside the Claude Code chat that visualizes tool calls, model steps, hooks, skills and subagents as they happen. Runs locally."
   },
   {
+    "id": "9fb4533471c76c2c",
+    "text": "MCP hub exposing 300+ real-time web data APIs, including SERP, X, Reddit, TikTok, RedNote, Douyin, B2B and jobs data."
+  },
+  {
     "id": "a02a79030c2a0d11",
     "text": "Kanzo is a self-hosted, sharable kanban board for humans and agents, shipped as a 4.7 MB binary. Its author claims 5 MB of RAM, 3 ms startup and 10 to 60 tokens per agent reply."
   },
@@ -708,6 +740,10 @@
     "text": "An MCP server exposing US air conditioner, heat pump and space heater listings with dated store prices and room sizing."
   },
   {
+    "id": "b1b8e144ddf3c92b",
+    "text": "MCP server for Kaswari Ag listings, farm comps and crop envelopes; public tools need no key."
+  },
+  {
     "id": "b21e59668b201f7c",
     "text": "Simon Willison released datasette-charts-pie, a repository for the datasette-charts plugin ecosystem. The feed gives no further detail."
   },
@@ -722,6 +758,10 @@
   {
     "id": "b412447cbc10f4f7",
     "text": "alchaincyf released huashu-motion; no description was provided."
+  },
+  {
+    "id": "b47e0a8fab3c6fb9",
+    "text": "MCP server to search and compare products on Begad, a UAE marketplace, including deals, delivery fees, tracking and cart links."
   },
   {
     "id": "b6fd0b8828215940",
@@ -742,6 +782,10 @@
   {
     "id": "b9d9f066ce957d79",
     "text": "An open, agent- and model-agnostic tool for creating artifacts (slides, UI designs, sheets, docs and more) saved locally as plain files."
+  },
+  {
+    "id": "bac68c4c09ffe7d6",
+    "text": "Simon Willison's second Lenny's Podcast appearance, recorded 16 Nov, covers how coding agents have changed software engineering over the past year. He argues engineers are still needed for judging what to build, trade-offs, performance and security, and that only typing out code is fading."
   },
   {
     "id": "bb82379af066ff25",
@@ -828,6 +872,10 @@
     "text": "Skill that pushes an AI agent to prefer writing less code, in the style of a minimalist senior developer."
   },
   {
+    "id": "dc87cbfc12bb1c7e",
+    "text": "Armin Ronacher's fictional story of Bob, a small software company owner who fires all but three engineers after becoming obsessed with Claude and Codex. The remaining engineers spend their days reviewing the pull requests Bob generates with his agent."
+  },
+  {
     "id": "de37ba9f4e662f9a",
     "text": "openset-llm is a repository for local LLM inference on plain CPUs, with no GPU and 8 GB of RAM. It provides an OpenAI-compatible server."
   },
@@ -898,6 +946,10 @@
   {
     "id": "ed65fbd11c149e2b",
     "text": "Recent activity in the emanuele-em/proxelar repository; no description was given."
+  },
+  {
+    "id": "ed84a001a84ad4c0",
+    "text": "MCP server giving access to a Begad user's orders with live tracking, cart and wishlist after OAuth approval."
   },
   {
     "id": "ee184b3874f1ba17",
