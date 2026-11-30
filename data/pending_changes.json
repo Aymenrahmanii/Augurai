@@ -1,11 +1,13 @@
 {
   "benchmark_moves": [],
-  "day": "2026-11-29",
+  "day": "2026-11-30",
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
   "new_models": [
-    "inkling-2-mini-3d-coder"
+    "inkling-2-mini-3d-coder",
+    "deepseek-v4-1-flash-1017-uncensored-fp8",
+    "luceloop-26b-fast-gguf"
   ],
   "people_work": [
     {
@@ -109,9 +111,162 @@
       "published": "2026-11-27T16:38:54Z",
       "title": "Active in ersinkoc/agentmesh",
       "url": "https://github.com/ersinkoc/agentmesh"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-30T02:52:50Z",
+      "title": "Active in mvanhorn/cli-printing-press",
+      "url": "https://github.com/mvanhorn/cli-printing-press"
+    },
+    {
+      "person_id": "morluto",
+      "published": "2026-11-30T02:50:27Z",
+      "title": "Active in kvcache-ai/AgentENV",
+      "url": "https://github.com/kvcache-ai/AgentENV"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-30T01:59:11Z",
+      "title": "Active in abrignoni/iLEAPP",
+      "url": "https://github.com/abrignoni/iLEAPP"
+    },
+    {
+      "person_id": "emanuele-em",
+      "published": "2026-11-30T01:50:31Z",
+      "title": "Active in Homebrew/homebrew-core",
+      "url": "https://github.com/Homebrew/homebrew-core"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-30T00:43:36Z",
+      "title": "Active in trycua/cua",
+      "url": "https://github.com/trycua/cua"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-30T00:32:44Z",
+      "title": "Active in chrispbsmolen/ca-tools",
+      "url": "https://github.com/chrispbsmolen/ca-tools"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-11-29T23:58:09Z",
+      "title": "Lenny's Podcast: Coding is solved\u2014now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-11-29T22:28:22Z",
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-29T03:58:15Z",
+      "title": "Active in mvanhorn/code-graph-rag",
+      "url": "https://github.com/mvanhorn/code-graph-rag"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-11-29T02:11:44Z",
+      "title": "Active in mvanhorn/strix",
+      "url": "https://github.com/mvanhorn/strix"
+    },
+    {
+      "person_id": "armin-ronacher",
+      "published": "2026-11-29T01:31:05Z",
+      "title": "Active in itisrmk/minijinja",
+      "url": "https://github.com/itisrmk/minijinja"
+    },
+    {
+      "person_id": "ccch1mneyyy",
+      "published": "2026-11-29T01:25:57Z",
+      "title": "Active in dsh-tui-ecosystem/dsh-tui-ecosystem",
+      "url": "https://github.com/dsh-tui-ecosystem/dsh-tui-ecosystem"
+    },
+    {
+      "person_id": "EL4CTEO",
+      "published": "2026-11-29T00:39:08Z",
+      "title": "Active in EL4CTEO/EL4CTEO",
+      "url": "https://github.com/EL4CTEO/EL4CTEO"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-11-28T02:50:55Z",
+      "title": "datasette-charts 0.5a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/"
+    },
+    {
+      "person_id": "armin-ronacher",
+      "published": "2026-11-28T00:00:00Z",
+      "title": "Bob\u2019s Company",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-11-27T18:34:38Z",
+      "title": "Active in puretechteam/rust-anything",
+      "url": "https://github.com/puretechteam/rust-anything"
+    },
+    {
+      "person_id": "morluto",
+      "published": "2026-11-27T17:13:16Z",
+      "title": "Active in Antruly/rea",
+      "url": "https://github.com/Antruly/rea"
+    },
+    {
+      "person_id": "qianyiai",
+      "published": "2026-11-27T16:57:20Z",
+      "title": "Active in qianyiai/qianyiai",
+      "url": "https://github.com/qianyiai/qianyiai"
+    },
+    {
+      "person_id": "armin-ronacher",
+      "published": "2026-11-27T16:28:52Z",
+      "title": "Active in mansur-akhmadi/minijinja",
+      "url": "https://github.com/mansur-akhmadi/minijinja"
+    },
+    {
+      "person_id": "armin-ronacher",
+      "published": "2026-11-27T16:28:09Z",
+      "title": "Active in dasturiasArista/minijinja",
+      "url": "https://github.com/dasturiasArista/minijinja"
+    },
+    {
+      "person_id": "EL4CTEO",
+      "published": "2026-11-27T16:27:02Z",
+      "title": "Active in EL4CTEO/godot-skills",
+      "url": "https://github.com/EL4CTEO/godot-skills"
+    },
+    {
+      "person_id": "EL4CTEO",
+      "published": "2026-11-27T16:26:44Z",
+      "title": "Active in EL4CTEO/discord-mcp",
+      "url": "https://github.com/EL4CTEO/discord-mcp"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-11-27T15:24:47Z",
+      "title": "Active in XiaoBinGan/rust-anything",
+      "url": "https://github.com/XiaoBinGan/rust-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-11-27T15:16:24Z",
+      "title": "Active in Papito084/unslop-anything",
+      "url": "https://github.com/Papito084/unslop-anything"
+    },
+    {
+      "person_id": "JuneYaooo",
+      "published": "2026-11-25T14:46:47Z",
+      "title": "Open-sourced JuneYaooo/fixslop",
+      "url": "https://github.com/JuneYaooo/fixslop"
     }
   ],
-  "promoted": [],
+  "promoted": [
+    "DeadInternetStudios",
+    "gary23w"
+  ],
   "rising": {
     "agent": [
       "9a2d977585a641d4",
@@ -123,31 +278,31 @@
       "3c40bebd52407729",
       "b0d71194e0ab7437",
       "78e219711e827886",
-      "0b7f8b5aaadc6489"
+      "791704e6d743c250"
     ],
     "mcp": [
+      "4e1bb78480dcaf73",
+      "b47e0a8fab3c6fb9",
+      "ed84a001a84ad4c0",
       "b1b0a02e118dea12",
       "07f574d8899d8e34",
       "3329a08407affbd2",
       "a238dcdd8d9bf03c",
       "bd9c6d2eead992d4",
       "4cea9c3438543d37",
-      "e3ea1ac5d326018b",
-      "0c0b0bd7215cf706",
-      "21c77919334c9e13",
-      "55b5541bbe935604"
+      "e3ea1ac5d326018b"
     ],
     "repo": [
       "a519f60a21707bce",
-      "d42552f2269d380b",
-      "91b0d57339c90199",
       "e204919d55639b1d",
+      "91b0d57339c90199",
       "fd90ea8c5875644b",
       "8129f68e260304e7",
       "de37ba9f4e662f9a",
-      "b086318dbacd470d",
-      "eb40edb5ed8830b7",
-      "8b4b8bbecfaf4cae"
+      "d42552f2269d380b",
+      "8b4b8bbecfaf4cae",
+      "4a5a9b50a2385544",
+      "21ba123e16ac253b"
     ],
     "skill": [
       "92705331275526a8",
@@ -158,8 +313,8 @@
       "fa4361846156ed46",
       "10ba719313a0c835",
       "e331123fcba6ff57",
-      "db09b457282c5683",
-      "c9baa337d843cc05"
+      "c9baa337d843cc05",
+      "db09b457282c5683"
     ]
   },
   "top_hn": [
@@ -171,8 +326,8 @@
     "8e29c138e61ab876",
     "95090c9e725edaf8",
     "d136c62c7f61e638",
-    "48b46abf2f4bdec3",
-    "f836fd200cc1c02e"
+    "f836fd200cc1c02e",
+    "6652f09148e545f9"
   ],
   "top_papers": [
     "ec4696bbb02f55d9",
@@ -182,8 +337,8 @@
     "4342d45f5c91eb55",
     "2a158353075b7c16",
     "cf71a125cc26a7a2",
-    "50feeb157090174b",
     "f7df6e6b8267db29",
+    "50feeb157090174b",
     "c8e92f78ca47aa6a"
   ]
 }
