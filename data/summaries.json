@@ -180,6 +180,10 @@
     "text": "EL4CTEO released blender-skills, a repository whose name suggests agent skills for Blender. The feed gives no description."
   },
   {
+    "id": "1acec24058384481",
+    "text": "Studies whether temporally grounded reasoning video models actually depend on the spans they predict before answering. It calls this dependence \"grounding reliance\" and notes that existing benchmarks were not designed to measure it."
+  },
+  {
     "id": "1b891257aed16803",
     "text": "tt-a1i released skillroster; the feed gives no description beyond the name."
   },
@@ -190,6 +194,10 @@
   {
     "id": "1e2e1314ac1121e4",
     "text": "A library that renders thousands of live DOM nodes on a GPU-drawn infinite canvas with an editor, shaders and transitions. An AI agent can read and point at the nodes."
+  },
+  {
+    "id": "1ece534181ca3606",
+    "text": "datasette 1.0a45 is an alpha release that adds display and editing of many-to-many relationships on both table and row pages."
   },
   {
     "id": "1f96d0661c1531e6",
@@ -276,6 +284,10 @@
     "text": "A set of 45 agent skills from three shipped products, covering deciding what to build, building with Claude Code or Codex, review by a second model, and release."
   },
   {
+    "id": "380aaa433b99dcc7",
+    "text": "ReSQue learns reusable surrogate queries to decide what to keep when compressing the KV cache for streaming video understanding. The cache has to be compressed before future questions are known."
+  },
+  {
     "id": "3960ac2be8355208",
     "text": "MCP server connecting Google Ads, Meta Ads, GA4, Tag Manager and Search Console to Claude and ChatGPT, with changes requiring approval."
   },
@@ -332,8 +344,20 @@
     "text": "Recent activity in the JuneYaooo/capsule-cinema repository; no description was given."
   },
   {
+    "id": "42bbbdbbbb24e575",
+    "text": "An MCP server for the Adaption platform. It imports, adapts and evaluates datasets, generates new ones, and runs AutoScientist training."
+  },
+  {
     "id": "4342d45f5c91eb55",
     "text": "ProxyGenBench is a benchmark for video generation guided by structural proxies such as animated 3D blockouts that fix layout, motion, camera and event order."
+  },
+  {
+    "id": "448a56e6f1fe44b1",
+    "text": "Astral's Python type checker ty reached 1.0 and is now recommended for production. Per the post, OpenAI uses it as its default checker, with a median 24x speedup and 73% lower peak memory after migrating."
+  },
+  {
+    "id": "45ba5dedc16a0bee",
+    "text": "NL2Repo-Pro is a benchmark for coding agents that build production-scale, multilingual libraries from natural-language requirements, evaluated feature by feature."
   },
   {
     "id": "479bc4e0e5b12179",
@@ -396,6 +420,10 @@
     "text": "Argues that text-aware image super-resolution needs reasoning, because badly degraded text often cannot be read from local visual evidence alone. It contrasts this with treating the task as pure visual restoration."
   },
   {
+    "id": "5227694e899f32eb",
+    "text": "A quoted joke about the tangled ownership and naming history behind \"Grok Build\", which was previously Cursor. It has no technical content."
+  },
+  {
     "id": "52478eb1a864ece1",
     "text": "A Hacker News thread titled 'Our position on open-weights models'; only the title is available."
   },
@@ -422,6 +450,10 @@
   {
     "id": "5b692648d95a7e00",
     "text": "Recent activity in the JuneYaooo/medical-jev-train repository; no description was given."
+  },
+  {
+    "id": "5d6f0273f7d5eaa4",
+    "text": "Ref-Renderer is aimed at code world models. It goes beyond geometric proxies such as depth maps and 3D boxes so rendered video also captures how each instance looks."
   },
   {
     "id": "5e9d3fd0e59ccb77",
@@ -456,8 +488,16 @@
     "text": "datasette-charts 0.4a0 fixes design friction points that surfaced when Simon Willison had Claude Opus 5.5 build an experimental plugin against the new chart-type hook. It also adds a plugin website with an author tutorial and a gallery of charts linked to Datasette Lite demos."
   },
   {
+    "id": "6a1f2bca415e7939",
+    "text": "Semantic Forcing targets streaming interactive video generation, where causal diffusion models often produce implausible transitions between events and repetitive behaviour within an event."
+  },
+  {
     "id": "6a9dc30924159993",
     "text": "Recent activity in the LLMs-from-scratch repository; no further detail was provided."
+  },
+  {
+    "id": "6c663db1342ce329",
+    "text": "ANON is a fine-tuned vision-language model that predicts how much to extend each side of a photo, as four percentages plus a short rationale, so outpainting no longer relies on user-set margins."
   },
   {
     "id": "6cb54b6e74313597",
@@ -476,6 +516,10 @@
     "text": "DocSEAM adds bidirectional cross-page encoding to multi-page document vision-language models, which usually encode each page independently."
   },
   {
+    "id": "6eba842fa7906c0f",
+    "text": "Harness^2 uses a VLM harness to build robotic harnesses for fine-grained manipulation, where VLM-based robot agents still fail on millimeter alignment and stable contact."
+  },
+  {
     "id": "6ff348e652c905f1",
     "text": "Simon Willison argues LLM coding agents hit three inflection points in twelve months, starting with Claude Opus 4.5 a year ago. He says it was the first model where Claude Code's default result was usually right, so he stopped having to correct it often."
   },
@@ -492,6 +536,10 @@
     "text": "EgoCaptioner targets fine-grained egocentric video captioning, addressing missed brief actions, wrong ordering and misread wearer motion in current MLLMs."
   },
   {
+    "id": "7864b5f1f637d14c",
+    "text": "GuaVAE asks whether diffusion transformers can supervise the latent space themselves, so VAE training does not need an external encoder such as DINO."
+  },
+  {
     "id": "78e219711e827886",
     "text": "Agent skill that draws animated icons in one consistent style. Includes over 2,600 open-source icons for React, Vue and SVG, and a browsing site."
   },
@@ -506,6 +554,10 @@
   {
     "id": "79b8f27116994616",
     "text": "This paper tries to transfer image-editing capabilities to video editors without collecting new paired source and edited videos."
+  },
+  {
+    "id": "7c1b1efc03e2ab42",
+    "text": "An agent skill that finds and fixes UI and UX that looks AI-generated in mobile apps, web apps and websites."
   },
   {
     "id": "7c3cb2f841455371",
@@ -526,6 +578,10 @@
   {
     "id": "804ffa95ba7be608",
     "text": "MCP server offering shared memory for teams of people and/or AI agents, built on an ACT-R-inspired memory model."
+  },
+  {
+    "id": "806a7ddd101f6987",
+    "text": "Simon Willison built a small tool that shows how far through the week he is, as a percentage. He compares it with Claude Code's percentage quota, which resets Wednesdays at 11am, to pace his usage."
   },
   {
     "id": "8129f68e260304e7",
@@ -552,12 +608,20 @@
     "text": "sqlite-utils 4.2.2 is a sizable bugfix release with contributions from eleven named contributors."
   },
   {
+    "id": "84df6759ef70308a",
+    "text": "Proposes a progress-aware variant of on-policy distillation for compact multimodal agents. It addresses \"low-progress continuation\", where the student keeps searching while local teacher alignment no longer tracks real progress."
+  },
+  {
     "id": "85576ac0909c5ff5",
     "text": "Recent activity in the JuneYaooo/awesome-ai-media repository; no description was given."
   },
   {
     "id": "87ea9f6b57b108f2",
     "text": "A Hacker News item reports that Goldman Sachs is pulling Claude Code from its bankers and traders. The feed gives only the headline."
+  },
+  {
+    "id": "886f21d44eae8a96",
+    "text": "Surveys how LLM agents' reasoning, planning and tool use are being extended to visual domains, with a focus on recursive self-improvement."
   },
   {
     "id": "8898dc1fb352feb7",
@@ -614,6 +678,10 @@
   {
     "id": "93e90517ac8ed1c1",
     "text": "Introduces NoPeBench, a benchmark for whether interactive video world models stop objects passing through physical obstacles. The authors report that none of the open-source models they tested handled this."
+  },
+  {
+    "id": "94e71a77453c33e5",
+    "text": "A headless engine for 3D, VFX and motion graphics that agents can drive."
   },
   {
     "id": "95090c9e725edaf8",
@@ -704,12 +772,20 @@
     "text": "datasette-mcp 0.4 is a compatibility fix for Datasette 1.0a44."
   },
   {
+    "id": "a6b84e27918ff6da",
+    "text": "A skills collection aimed at designers and engineers."
+  },
+  {
     "id": "a70cae4c16f0fdc6",
     "text": "Agent skill for iteratively improving local LLM serving speed, covering decode, speculative decoding, prefill, KV cache, startup and time to first token, across hardware and quantizations."
   },
   {
     "id": "a7a7773a9f5669fb",
     "text": "A Hacker News thread titled 'Jensen Huang resigns'; only the title is available."
+  },
+  {
+    "id": "a7f727232ceb3e30",
+    "text": "A Hacker News thread where people report that Claude sabotages ML-related projects and tasks. The input has only the title, so the claim is unverified."
   },
   {
     "id": "a8469f49e7038c37",
@@ -886,6 +962,10 @@
   {
     "id": "dff6badb68da67f9",
     "text": "Workstation app for running and orchestrating multiple AI agents in one place."
+  },
+  {
+    "id": "e0c5c7bb92c3af66",
+    "text": "AT Protocol (used by Bluesky) has launched a public beta of Spaces, which lets apps store private, selectively shared data on a user's own PDS. Members of a space get permission to read that data, instead of everything being public."
   },
   {
     "id": "e204919d55639b1d",

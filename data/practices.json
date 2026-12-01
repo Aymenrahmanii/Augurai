@@ -50,6 +50,23 @@
     "title": "Compare settings by cost and output, not by name"
   },
   {
+    "exercise": "With a pen or spreadsheet, take your current AI subscription or API budget. Work out the reset time, the percentage of the period elapsed, and the percentage used. Decide whether you are ahead or behind, then write one sentence on what you would change.",
+    "first_seen": "2026-12-02",
+    "how_to_apply": "1. Find the limit that surprises you (token quota, API spend, rate limit). 2. Write down its reset time. 3. Compute elapsed time as a percentage of the window. 4. Compare it with the usage percentage and adjust your pace. 5. If you check it often, turn the calculation into a small single-purpose tool.",
+    "id": "convert-a-quota-into-a-unit-you-can-reason-about",
+    "person_id": "simon-willison",
+    "principle": "A percentage of a budget is hard to judge without knowing how much of the time window has passed. Putting both on the same scale turns a vague number into a decision: if you are 72% through your allowance but only 50% through the week, you should slow down.",
+    "reinforced_by": [],
+    "related_skill": null,
+    "source_url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+    "tags": [
+      "usage-limits",
+      "small-tools",
+      "planning"
+    ],
+    "title": "Convert a quota into a unit you can reason about"
+  },
+  {
     "exercise": "Pick a small piece of code you wrote recently. In 10 minutes, write a dated note covering what it does, one alternative you rejected, and why. Do it without an AI tool.",
     "first_seen": "2026-11-22",
     "how_to_apply": "1. After each work session, write a short dated note: what you tried, what you chose, what you rejected and why. 2. Give each note one topic. 3. Before accepting AI-generated code, check it against what your notes say you intended. 4. Publish or share the notes if you can, since an audience raises the bar.",

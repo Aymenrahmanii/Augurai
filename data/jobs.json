@@ -28,28 +28,28 @@
   {
     "id": "global-jobs-hn-2026-12",
     "keyword_counts": {
-      "LLM": 16,
-      "LangChain": 1,
-      "MCP": 11,
-      "MLOps": 2,
-      "PyTorch": 8,
-      "RAG": 4,
-      "agents": 43,
-      "evals": 6,
-      "fine-tuning": 1,
+      "LLM": 8,
+      "LangChain": 2,
+      "MCP": 8,
+      "MLOps": 1,
+      "PyTorch": 3,
+      "RAG": 5,
+      "agents": 15,
+      "evals": 2,
+      "fine-tuning": 0,
       "vector database": 0
     },
     "market": "global",
     "month": "2026-12",
     "notable_roles": [
-      "outgoing | software engineer | lisbon, portugal | hybrid | €25k–€35k + meal allowance + health insurance",
-      "early-stage startup | software engineer & data analyst | full-time | remote (us & us citizen) | $100,000 - $180,000 usd",
-      "seeking freelance - egypt (utc+2, full eu/uk overlap) - remote",
-      "common prefix | senior software engineer | athens, greece / remote | full-time | $80k to $160k + equity + bonus",
-      "joulent | ai engineer, company brain | san francisco | onsite | full-time | $175k-$230k base plus bonus and equity"
+      "ml6 | senior ai engineer | python, tensorflow, pytorch, gcp, aws, azure | full-time | amsterdam, berlin, munich, eindhov",
+      "clio | remote usa + canada | https://www.culture.clio.com/",
+      "backed by sequoia capital, peregrine is the operational ai platform powering decision making and operations sf / nyc / d",
+      "radar labs | software engineers (sre, ml, backend, full-stack, mobile, security, qa) | remote (us), nyc | full time | ht",
+      "qspark | data center operations engineer | onsite | https://qspark.co/ | secaucus, mahwah & carteret, nj | full-time"
     ],
     "source": "jobs-hn",
-    "total_posts": 235
+    "total_posts": 65
   },
   {
     "id": "global-jobs-remoteok-2026-11",
@@ -86,19 +86,19 @@
       "MLOps": 0,
       "PyTorch": 0,
       "RAG": 0,
-      "agents": 13,
+      "agents": 15,
       "evals": 2,
-      "fine-tuning": 0,
+      "fine-tuning": 1,
       "vector database": 0
     },
     "market": "global",
     "month": "2026-12",
     "notable_roles": [
-      "leadership recruiter, r&d",
-      "fieldglass/beeline/vndly technology consultant",
-      "regional payroll director, americas",
-      "data analyst - platform migration",
-      "principal backend architect â rust & distributed systems"
+      "software engineer in test",
+      "underwriting consultant",
+      "senior underwriting consultant",
+      "senior bi specialist (sigma computing) - r01574344",
+      "senior accountant (r14389)"
     ],
     "source": "jobs-remoteok",
     "total_posts": 100
