@@ -28,28 +28,28 @@
   {
     "id": "global-jobs-hn-2026-12",
     "keyword_counts": {
-      "LLM": 8,
+      "LLM": 13,
       "LangChain": 2,
       "MCP": 8,
       "MLOps": 1,
       "PyTorch": 3,
-      "RAG": 5,
-      "agents": 15,
-      "evals": 2,
+      "RAG": 6,
+      "agents": 19,
+      "evals": 4,
       "fine-tuning": 0,
       "vector database": 0
     },
     "market": "global",
     "month": "2026-12",
     "notable_roles": [
-      "ml6 | senior ai engineer | python, tensorflow, pytorch, gcp, aws, azure | full-time | amsterdam, berlin, munich, eindhov",
-      "clio | remote usa + canada | https://www.culture.clio.com/",
-      "backed by sequoia capital, peregrine is the operational ai platform powering decision making and operations sf / nyc / d",
-      "radar labs | software engineers (sre, ml, backend, full-stack, mobile, security, qa) | remote (us), nyc | full time | ht",
-      "qspark | data center operations engineer | onsite | https://qspark.co/ | secaucus, mahwah & carteret, nj | full-time"
+      "desana | intermediate software developer, business ops automation | remote (canada: on, qc, atlantic provinces) | full-t",
+      "seeing systems | software engineering intern (ocaml) | london, uk | onsite | £2,500-£3,000/month",
+      "small company | seattle, la | remote (us) | $100-120k; will consider half-time",
+      "quiet computing | ai-native phone os | sf, onsite",
+      "monumental | https://www.monumental.co/ | amsterdam, the netherlands | full time | onsite"
     ],
     "source": "jobs-hn",
-    "total_posts": 65
+    "total_posts": 89
   },
   {
     "id": "global-jobs-remoteok-2026-11",
@@ -86,7 +86,7 @@
       "MLOps": 0,
       "PyTorch": 0,
       "RAG": 0,
-      "agents": 15,
+      "agents": 16,
       "evals": 2,
       "fine-tuning": 1,
       "vector database": 0
@@ -94,11 +94,11 @@
     "market": "global",
     "month": "2026-12",
     "notable_roles": [
-      "software engineer in test",
-      "underwriting consultant",
-      "senior underwriting consultant",
-      "senior bi specialist (sigma computing) - r01574344",
-      "senior accountant (r14389)"
+      "compliance engineer",
+      "staff product engineer, client marketing - us (remote)",
+      "pipeline msl, immunology - french speaking",
+      "public sector partnerships - australia",
+      "senior customer success manager"
     ],
     "source": "jobs-remoteok",
     "total_posts": 100
