@@ -1,13 +1,333 @@
 {
-  "benchmark_moves": [],
+  "benchmark_moves": [
+    {
+      "category": "cost_efficiency",
+      "change": "left",
+      "model_id": "agnes-2-5-pro-theta"
+    },
+    {
+      "category": "cost_efficiency",
+      "change": "entered",
+      "model_id": "tencent-hy4-flash"
+    }
+  ],
   "day": "2026-12-03",
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
-  "new_models": [],
-  "people_work": [],
+  "new_models": [
+    "flint-v1-1",
+    "tencent-hy4-flash"
+  ],
+  "people_work": [
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-03T12:01:20Z",
+      "title": "Active in pulseaiclub/phi",
+      "url": "https://github.com/pulseaiclub/phi"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-03T11:52:00Z",
+      "title": "Active in jamesyc/TimeCapsuleSMB",
+      "url": "https://github.com/jamesyc/TimeCapsuleSMB"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-03T11:11:03Z",
+      "title": "Active in community-shaders/skyrim-community-shaders",
+      "url": "https://github.com/community-shaders/skyrim-community-shaders"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-03T11:00:04Z",
+      "title": "Active in fschutt/azul",
+      "url": "https://github.com/fschutt/azul"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-03T10:57:00Z",
+      "title": "Active in AlistGo/alist",
+      "url": "https://github.com/AlistGo/alist"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-03T10:56:14Z",
+      "title": "Active in pgadmin-org/pgadmin4",
+      "url": "https://github.com/pgadmin-org/pgadmin4"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-03T10:55:10Z",
+      "title": "Active in nextcloud/server",
+      "url": "https://github.com/nextcloud/server"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-03T10:50:06Z",
+      "title": "Active in bitwalker/timex",
+      "url": "https://github.com/bitwalker/timex"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-03T10:37:37Z",
+      "title": "Active in teorth/optimizationproblems",
+      "url": "https://github.com/teorth/optimizationproblems"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-03T07:43:16Z",
+      "title": "Active in simonw/datasette-graphql",
+      "url": "https://github.com/simonw/datasette-graphql"
+    },
+    {
+      "person_id": "DeadInternetStudios",
+      "published": "2026-12-03T07:42:49Z",
+      "title": "Active in JackyST0/awesome-agent-skills",
+      "url": "https://github.com/JackyST0/awesome-agent-skills"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-03T05:06:41Z",
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-03T01:25:11Z",
+      "title": "Active in ersinkoc/PortFinder",
+      "url": "https://github.com/ersinkoc/PortFinder"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-03T00:57:23Z",
+      "title": "Active in ersinkoc/CLI",
+      "url": "https://github.com/ersinkoc/CLI"
+    },
+    {
+      "person_id": "DeadInternetStudios",
+      "published": "2026-12-03T00:55:31Z",
+      "title": "Active in DeadInternetStudios/forma",
+      "url": "https://github.com/DeadInternetStudios/forma"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-03T00:49:20Z",
+      "title": "Active in ersinkoc/Health",
+      "url": "https://github.com/ersinkoc/Health"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-02T23:46:47Z",
+      "title": "Active in erkamyaman/awesome-rust-erkam",
+      "url": "https://github.com/erkamyaman/awesome-rust-erkam"
+    },
+    {
+      "person_id": "emanuele-em",
+      "published": "2026-12-02T23:04:23Z",
+      "title": "Active in emanuele-em/homebrew-core",
+      "url": "https://github.com/emanuele-em/homebrew-core"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-02T14:29:22Z",
+      "title": "Active in Plastic-time/rust-anything",
+      "url": "https://github.com/Plastic-time/rust-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-02T14:29:04Z",
+      "title": "Active in Alkhanizi-hashem/rust-anything",
+      "url": "https://github.com/Alkhanizi-hashem/rust-anything"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-02T13:57:57Z",
+      "title": "Active in ersinkoc/Agora",
+      "url": "https://github.com/ersinkoc/Agora"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-02T13:46:35Z",
+      "title": "Active in jay23606/unslop-anything",
+      "url": "https://github.com/jay23606/unslop-anything"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-02T13:27:45Z",
+      "title": "Active in mvanhorn/sentry-cocoa",
+      "url": "https://github.com/mvanhorn/sentry-cocoa"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-02T11:56:12Z",
+      "title": "Active in ersinkoc/shell-core",
+      "url": "https://github.com/ersinkoc/shell-core"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-02T11:49:44Z",
+      "title": "Active in ersinkoc/Classix",
+      "url": "https://github.com/ersinkoc/Classix"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-02T11:48:23Z",
+      "title": "Active in bala-zx/rust-anything",
+      "url": "https://github.com/bala-zx/rust-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-02T11:29:18Z",
+      "title": "Active in brixtonpham/safe-anything",
+      "url": "https://github.com/brixtonpham/safe-anything"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-02T11:25:54Z",
+      "title": "Active in gary23w/awesome-mcp-servers",
+      "url": "https://github.com/gary23w/awesome-mcp-servers"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-02T10:53:55Z",
+      "title": "Active in ersinkoc/ReactLog",
+      "url": "https://github.com/ersinkoc/ReactLog"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-02T10:47:24Z",
+      "title": "Active in mvanhorn/AxonFramework",
+      "url": "https://github.com/mvanhorn/AxonFramework"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-02T10:37:22Z",
+      "title": "Active in mvanhorn/python-string-similarity",
+      "url": "https://github.com/mvanhorn/python-string-similarity"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-02T10:35:28Z",
+      "title": "Active in ersinkoc/StateKeeper",
+      "url": "https://github.com/ersinkoc/StateKeeper"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-02T10:31:23Z",
+      "title": "Active in abedinm/angular-anything",
+      "url": "https://github.com/abedinm/angular-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-02T10:27:56Z",
+      "title": "Active in abedinm/rea-games",
+      "url": "https://github.com/abedinm/rea-games"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-02T10:24:16Z",
+      "title": "Active in badrisatyam1-ctrl/safe-anything",
+      "url": "https://github.com/badrisatyam1-ctrl/safe-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-02T10:10:48Z",
+      "title": "Active in og-orca/unslop-anything",
+      "url": "https://github.com/og-orca/unslop-anything"
+    },
+    {
+      "person_id": "cathrynlavery",
+      "published": "2026-12-02T05:43:35Z",
+      "title": "Active in wtlhs/diagram-design",
+      "url": "https://github.com/wtlhs/diagram-design"
+    },
+    {
+      "person_id": "cathrynlavery",
+      "published": "2026-12-02T05:43:32Z",
+      "title": "Active in thomas-chauchefoin-tob/diagram-design",
+      "url": "https://github.com/thomas-chauchefoin-tob/diagram-design"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-01T22:46:53Z",
+      "title": "Active in TEHILLA-O/datasette",
+      "url": "https://github.com/TEHILLA-O/datasette"
+    }
+  ],
   "promoted": [],
-  "rising": {},
-  "top_hn": [],
-  "top_papers": []
+  "rising": {
+    "agent": [
+      "9a2d977585a641d4",
+      "8f4aa0deafacda07",
+      "4e3134df7e809adb",
+      "3400785e003329cf",
+      "799ef6f3056a2456",
+      "33e2797ed5541024",
+      "3c40bebd52407729",
+      "94e71a77453c33e5",
+      "969dd462482a25e8",
+      "78e219711e827886"
+    ],
+    "mcp": [
+      "19795a6d7bed902a",
+      "4602fd7deb91490d",
+      "4803b5980bea0507",
+      "641b7b33f45e00e0",
+      "42bbbdbbbb24e575",
+      "3960ac2be8355208",
+      "4e1bb78480dcaf73",
+      "804ffa95ba7be608",
+      "9fb4533471c76c2c",
+      "b1b8e144ddf3c92b"
+    ],
+    "repo": [
+      "91b0d57339c90199",
+      "a519f60a21707bce",
+      "7c1b1efc03e2ab42",
+      "e204919d55639b1d",
+      "8129f68e260304e7",
+      "d42552f2269d380b",
+      "8b4b8bbecfaf4cae",
+      "de37ba9f4e662f9a",
+      "21ba123e16ac253b",
+      "4a5a9b50a2385544"
+    ],
+    "skill": [
+      "92705331275526a8",
+      "dbd5adafc4073948",
+      "14f321c495182c59",
+      "8898dc1fb352feb7",
+      "01e478ba125afa0c",
+      "fa4361846156ed46",
+      "e331123fcba6ff57",
+      "10ba719313a0c835",
+      "db09b457282c5683",
+      "a6b84e27918ff6da"
+    ]
+  },
+  "top_hn": [
+    "8f12ca9df6ca5059",
+    "8415bce77abcc276",
+    "52478eb1a864ece1",
+    "a7f727232ceb3e30",
+    "8e29c138e61ab876",
+    "95090c9e725edaf8",
+    "d136c62c7f61e638",
+    "6652f09148e545f9",
+    "f836fd200cc1c02e",
+    "35a09eb51a8730a1"
+  ],
+  "top_papers": [
+    "71b44e26c3dc5427",
+    "d9464fcdb6a00454",
+    "158da71fcb86046d",
+    "6046a832593e6328",
+    "96027c9cfcdc92cb",
+    "668ade81c8c6e3f2",
+    "a58433f71d020123",
+    "b97397cc40af2432",
+    "2403685348b9f009",
+    "8c9fa35ee0389e00"
+  ]
 }

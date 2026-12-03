@@ -34,7 +34,7 @@
       "MLOps": 2,
       "PyTorch": 2,
       "RAG": 5,
-      "agents": 25,
+      "agents": 27,
       "evals": 7,
       "fine-tuning": 0,
       "vector database": 0
@@ -42,14 +42,14 @@
     "market": "global",
     "month": "2026-12",
     "notable_roles": [
-      "cribl | staff / senior staff software engineer, ai systems | remote (us) | full-time | https://cribl.io",
-      "via agentic | ai engineer (forward deployed) | los angeles, ca | hybrid, client sites | full-time or contract | $120k–$1",
-      "artificial analysis | full stack, ai/ml, member of technical staff, forward deployed engineer, robotics | san francisco",
-      "opendoor | software engineer (all levels) | miami, fl; toronto, ca; or poland | onsite | full-time",
-      "pump up | https://pumpup.com | ai evangelists / creators | san francisco, ca, usa | remote | part-time / fractional"
+      "kadoa | forward deployed web scraping engineer | remote | full-time | https://kadoa.com",
+      "interesting to see that two-thirds of the companies have some ai angle compared to ~3 years ago where ai is one-third",
+      "evenstamp ( https://evenstamp.com ) | [systems / security engineer] | remote | full-time",
+      "literal labs | full stack, fde, ml eng, ml researcher, devops | junior - principal | remote(uk / eu)",
+      "odoo | software developer (python / javascript) | grand-rosière (near brussels), belgium | hybrid | eu and non-eu candid"
     ],
     "source": "jobs-hn",
-    "total_posts": 137
+    "total_posts": 144
   },
   {
     "id": "global-jobs-remoteok-2026-11",
@@ -82,12 +82,12 @@
     "keyword_counts": {
       "LLM": 0,
       "LangChain": 0,
-      "MCP": 2,
+      "MCP": 0,
       "MLOps": 0,
       "PyTorch": 0,
       "RAG": 0,
-      "agents": 16,
-      "evals": 2,
+      "agents": 14,
+      "evals": 0,
       "fine-tuning": 1,
       "vector database": 0
     },
@@ -95,10 +95,10 @@
     "month": "2026-12",
     "notable_roles": [
       "senior customer success manager",
-      "regional marketing communications manager â gcc",
-      "account executive",
-      "paid media strategist: google & li",
-      "proposal pricing analyst (remote opportunity)"
+      "future opportunities â design, engineering, product strategy & delivery",
+      "associate society marketing manager",
+      "sr. partnerships development representative",
+      "retail & e-commerce coordinator"
     ],
     "source": "jobs-remoteok",
     "total_posts": 100
