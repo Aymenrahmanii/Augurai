@@ -152,6 +152,10 @@
     "text": "Anthropic's public repository for Agent Skills."
   },
   {
+    "id": "10f701649ddc87f1",
+    "text": "Day 1 of Simon Willison's Datasette advent calendar covers large CSV/TSV imports through the browser upload tool, which streams and parses files in the browser and sends them to the insert API in batches. The video imports 26,000 iNaturalist rows in a few seconds."
+  },
+  {
     "id": "116dad2ea71e5d74",
     "text": "An agent skill that steers the model away from its first, most average choice in creative work such as names, ideas, logos, posters and UI."
   },
@@ -174,6 +178,10 @@
   {
     "id": "1706ad9a3fb07359",
     "text": "Recent activity in alchaincyf/huashu-bird-sticker; no further detail was provided."
+  },
+  {
+    "id": "19795a6d7bed902a",
+    "text": "An MCP server exposing real-time domain WHOIS, RDAP registration, DNS records and tech-stack lookups through AgentAPIGate."
   },
   {
     "id": "1a44d03684b9dd58",
@@ -242,6 +250,10 @@
   {
     "id": "28aa7ca4a0b97d45",
     "text": "datasette-charts 0.5a0 adds three chart types: calendar heatmaps, box plots, and an 'active over time' chart that detects start/end date pairs."
+  },
+  {
+    "id": "28eba846e4302e27",
+    "text": "Datasette 1.0a47 shows incoming many-to-one rows on the table page and lets columns be reordered, including by drag on desktop. The order is stored in the URL and localStorage, and related-row labels can use a template such as {first_name} {last_name}, settable through the UI."
   },
   {
     "id": "2a158353075b7c16",
@@ -360,12 +372,20 @@
     "text": "NL2Repo-Pro is a benchmark for coding agents that build production-scale, multilingual libraries from natural-language requirements, evaluated feature by feature."
   },
   {
+    "id": "4602fd7deb91490d",
+    "text": "An MCP endpoint for 0miss, an AI receptionist that answers missed calls for local businesses, returning facts, pricing and a loss estimate."
+  },
+  {
     "id": "479bc4e0e5b12179",
     "text": "A Mac tool for running several Claude Desktop accounts at once, with separate sign-ins and custom icons. The accounts share one Claude Code setup, and sessions can message each other across accounts. It installs via Homebrew."
   },
   {
     "id": "47ddbf71e00ceb23",
     "text": "WeVisForensics is a self-evolving agent for detecting AI-generated video from explicit forensic evidence. It targets the weakness of single-pass chain-of-thought and fixed multi-agent workflows."
+  },
+  {
+    "id": "4803b5980bea0507",
+    "text": "An MCP server from AgentAPIGate providing real-time crypto prices, OHLCV candles, tickers, market cap and exchange quotes."
   },
   {
     "id": "480c7f59bbc97a69",
@@ -884,6 +904,10 @@
     "text": "Recent activity in the ersinkoc/Agora repository; no description was given."
   },
   {
+    "id": "c82ebf9496b5e39c",
+    "text": "Datasette 1.0a46 adds large CSV imports. Row pages now also list incoming many-to-one foreign key rows, in a format similar to the many-to-many feature."
+  },
+  {
     "id": "c90e29ff7b97b876",
     "text": "Recent activity in the openpi-dev/openpi repository; no description was given."
   },
@@ -906,6 +930,10 @@
   {
     "id": "d3966b6fd7109579",
     "text": "A Hacker News thread about 'GPT-6.2 Astra and Sol'; only the title is available."
+  },
+  {
+    "id": "d3dbdf29272253ab",
+    "text": "Simon Willison introduces datasette-charts, a new Datasette plugin that suggests charts based on the shape of the data. His video demo explores iNaturalist brown pelican sightings with maps, line charts, bar charts, calendar heatmaps and box charts."
   },
   {
     "id": "d42552f2269d380b",
