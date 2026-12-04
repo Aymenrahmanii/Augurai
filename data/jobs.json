@@ -28,28 +28,28 @@
   {
     "id": "global-jobs-hn-2026-12",
     "keyword_counts": {
-      "LLM": 20,
+      "LLM": 21,
       "LangChain": 1,
       "MCP": 7,
       "MLOps": 2,
-      "PyTorch": 2,
+      "PyTorch": 3,
       "RAG": 5,
-      "agents": 27,
-      "evals": 7,
+      "agents": 31,
+      "evals": 8,
       "fine-tuning": 0,
       "vector database": 0
     },
     "market": "global",
     "month": "2026-12",
     "notable_roles": [
-      "kadoa | forward deployed web scraping engineer | remote | full-time | https://kadoa.com",
-      "interesting to see that two-thirds of the companies have some ai angle compared to ~3 years ago where ai is one-third",
-      "evenstamp ( https://evenstamp.com ) | [systems / security engineer] | remote | full-time",
-      "literal labs | full stack, fde, ml eng, ml researcher, devops | junior - principal | remote(uk / eu)",
-      "odoo | software developer (python / javascript) | grand-rosière (near brussels), belgium | hybrid | eu and non-eu candid"
+      "tilt rips | los angeles and las vegas | onsite | full-time | https://tiltrips.com",
+      "fortech engineering | full-stack software developer | waterloo, on | remote (canada) | full-time | $100k–$120k cad base",
+      "agoda | head of security engineering & operations | bangkok, thailand | onsite (hybrid, 2 days/week in office) | full-ti",
+      "mokarran industries | part-time python developer (numerical and reinforcement-learning code) | remote (us) | starts arou",
+      "favstar tech | full stack, fde, ml eng, ml researcher, devops | trainee - fde | remote (india/japan)"
     ],
     "source": "jobs-hn",
-    "total_posts": 144
+    "total_posts": 162
   },
   {
     "id": "global-jobs-remoteok-2026-11",
@@ -80,13 +80,13 @@
   {
     "id": "global-jobs-remoteok-2026-12",
     "keyword_counts": {
-      "LLM": 0,
+      "LLM": 1,
       "LangChain": 0,
       "MCP": 0,
       "MLOps": 0,
-      "PyTorch": 0,
+      "PyTorch": 1,
       "RAG": 0,
-      "agents": 14,
+      "agents": 19,
       "evals": 0,
       "fine-tuning": 1,
       "vector database": 0
@@ -95,10 +95,10 @@
     "month": "2026-12",
     "notable_roles": [
       "senior customer success manager",
-      "future opportunities â design, engineering, product strategy & delivery",
-      "associate society marketing manager",
-      "sr. partnerships development representative",
-      "retail & e-commerce coordinator"
+      "technical account manager",
+      "smb account executive | france | remote",
+      "senior commercial account executive, acquisition | ca | remote",
+      "sales development representative, middle east market"
     ],
     "source": "jobs-remoteok",
     "total_posts": 100
