@@ -28,28 +28,28 @@
   {
     "id": "global-jobs-hn-2026-12",
     "keyword_counts": {
-      "LLM": 21,
+      "LLM": 20,
       "LangChain": 1,
       "MCP": 7,
       "MLOps": 2,
       "PyTorch": 3,
-      "RAG": 5,
-      "agents": 31,
+      "RAG": 4,
+      "agents": 33,
       "evals": 8,
-      "fine-tuning": 0,
+      "fine-tuning": 1,
       "vector database": 0
     },
     "market": "global",
     "month": "2026-12",
     "notable_roles": [
-      "axion lab | founding product engineer | remote (europe) | full-time | high equity",
-      "tilt rips | los angeles and las vegas | onsite | full-time | https://tiltrips.com",
-      "fortech engineering | full-stack software developer | waterloo, on | remote (canada) | full-time | $100k–$120k cad base",
-      "agoda | head of security engineering & operations | bangkok, thailand | onsite (hybrid, 2 days/week in office) | full-ti",
-      "mokarran industries | part-time python developer (numerical and reinforcement-learning code) | remote (us) | starts arou"
+      "oscilar.com | vpe, manager - ai agents,sr/staff software engineers, data scientist, fde, pm| remote (us/canada/brazil/po",
+      "intrinio | senior full stack engineer | remote (us) | full-time or contract | https://intrinio.com",
+      "govstar | https://govstar.us | remote (u.s. eastern/central time) | data engineer + database management administrator |",
+      "enveritas (yc s18, non-profit) | backend software engineer | remote (global) | https://enveritas.org/jobs/",
+      "cortex | remote (uk) | staff engineer, software engineer, product engineer, business operations lead | £45k–£175k | equi"
     ],
     "source": "jobs-hn",
-    "total_posts": 162
+    "total_posts": 167
   },
   {
     "id": "global-jobs-remoteok-2026-11",
@@ -80,13 +80,13 @@
   {
     "id": "global-jobs-remoteok-2026-12",
     "keyword_counts": {
-      "LLM": 1,
+      "LLM": 2,
       "LangChain": 0,
       "MCP": 1,
       "MLOps": 0,
       "PyTorch": 1,
       "RAG": 0,
-      "agents": 19,
+      "agents": 18,
       "evals": 0,
       "fine-tuning": 0,
       "vector database": 0
@@ -94,11 +94,11 @@
     "market": "global",
     "month": "2026-12",
     "notable_roles": [
-      "senior customer success manager",
       "technical account manager",
-      "partnerships operations associate",
-      "engagement manager - amer",
-      "strategic compensation & total rewards analyst"
+      "senior customer success manager",
+      "senior civil/structural forensic engineer",
+      "technical project manager, commercial integrations",
+      "underground transmission engineer - u.s. remote"
     ],
     "source": "jobs-remoteok",
     "total_posts": 100

@@ -4,7 +4,12 @@
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
-  "new_models": [],
+  "new_models": [
+    "qwen4-35b-a3b-abliterated-gguf",
+    "qwen4-35b-a3b-nvfp4",
+    "qwen4-35b-a3b-uncensored",
+    "qwen4-35b-a3b-uncensored-gguf"
+  ],
   "people_work": [
     {
       "person_id": "mvanhorn",
@@ -131,6 +136,96 @@
       "published": "2026-12-02T14:25:47Z",
       "title": "Active in ersinkoc/Scrollex",
       "url": "https://github.com/ersinkoc/Scrollex"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-04T16:21:24Z",
+      "title": "Active in google/ksp",
+      "url": "https://github.com/google/ksp"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-04T15:25:24Z",
+      "title": "Active in passteque/gluetun",
+      "url": "https://github.com/passteque/gluetun"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-04T15:23:34Z",
+      "title": "Active in chojs23/concord",
+      "url": "https://github.com/chojs23/concord"
+    },
+    {
+      "person_id": "phuryn",
+      "published": "2026-12-04T13:28:41Z",
+      "title": "Active in phuryn/askone-pm-with-claude",
+      "url": "https://github.com/phuryn/askone-pm-with-claude"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-03T18:19:13Z",
+      "title": "Active in mvanhorn/gluetun-upstream",
+      "url": "https://github.com/mvanhorn/gluetun-upstream"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-03T17:41:53Z",
+      "title": "Active in mvanhorn/infisical",
+      "url": "https://github.com/mvanhorn/infisical"
+    },
+    {
+      "person_id": "JuneYaooo",
+      "published": "2026-12-03T03:43:04Z",
+      "title": "Active in JuneYaooo/phi-pii-medical-deidentify",
+      "url": "https://github.com/JuneYaooo/phi-pii-medical-deidentify"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-03T02:40:24Z",
+      "title": "Active in CacheStorm/CacheStorm",
+      "url": "https://github.com/CacheStorm/CacheStorm"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-03T02:18:04Z",
+      "title": "Active in ersinkoc/Kairos",
+      "url": "https://github.com/ersinkoc/Kairos"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-03T02:13:41Z",
+      "title": "Active in ersinkoc/vld",
+      "url": "https://github.com/ersinkoc/vld"
+    },
+    {
+      "person_id": "pbakaus",
+      "published": "2026-12-03T01:48:47Z",
+      "title": "Active in pristine-test-org/hr-pilot-vercel-2",
+      "url": "https://github.com/pristine-test-org/hr-pilot-vercel-2"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-03T01:38:58Z",
+      "title": "Active in ersinkoc/Json",
+      "url": "https://github.com/ersinkoc/Json"
+    },
+    {
+      "person_id": "JimLiu",
+      "published": "2026-12-03T01:25:32Z",
+      "title": "Active in JimLiu/open-artifact-orca",
+      "url": "https://github.com/JimLiu/open-artifact-orca"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-03T01:24:57Z",
+      "title": "Active in ersinkoc/Dns",
+      "url": "https://github.com/ersinkoc/Dns"
+    },
+    {
+      "person_id": "armin-ronacher",
+      "published": "2026-12-02T17:55:03Z",
+      "title": "Active in Asimmirzac/minijinja",
+      "url": "https://github.com/Asimmirzac/minijinja"
     }
   ],
   "promoted": [],
@@ -145,19 +240,19 @@
       "799ef6f3056a2456",
       "94e71a77453c33e5",
       "3c40bebd52407729",
-      "969dd462482a25e8"
+      "33e2797ed5541024"
     ],
     "mcp": [
+      "495cb1fb98d6ac6a",
       "80175b4be7a8281f",
       "a7c2f05e8c8b70f0",
+      "ff44117cfc258bf9",
       "19795a6d7bed902a",
       "4602fd7deb91490d",
       "4803b5980bea0507",
       "641b7b33f45e00e0",
       "42bbbdbbbb24e575",
-      "3960ac2be8355208",
-      "4e1bb78480dcaf73",
-      "804ffa95ba7be608"
+      "3960ac2be8355208"
     ],
     "repo": [
       "e204919d55639b1d",
@@ -168,8 +263,8 @@
       "8b4b8bbecfaf4cae",
       "d42552f2269d380b",
       "de37ba9f4e662f9a",
-      "21ba123e16ac253b",
-      "4a5a9b50a2385544"
+      "4eebbb4ad21ab769",
+      "21ba123e16ac253b"
     ],
     "skill": [
       "92705331275526a8",
@@ -186,7 +281,6 @@
   },
   "top_hn": [
     "8f12ca9df6ca5059",
-    "8415bce77abcc276",
     "52478eb1a864ece1",
     "a7f727232ceb3e30",
     "d136c62c7f61e638",
@@ -194,18 +288,19 @@
     "6652f09148e545f9",
     "f836fd200cc1c02e",
     "55fac117db083fde",
-    "35a09eb51a8730a1"
+    "35a09eb51a8730a1",
+    "232fcac4487ac33a"
   ],
   "top_papers": [
     "d553d0b8be3952f0",
-    "8e37b2ac3715289c",
-    "67b37f836c2586fe",
     "984c44d7e445f650",
-    "7e0ba0ebc3eef791",
     "d89b0219ac10279e",
-    "4c8cfe53c0baac66",
-    "3be38d89667b4d6c",
     "868c7bbeaaabca31",
-    "cecc5f61e64a2967"
+    "cecc5f61e64a2967",
+    "82316a6879d1eb84",
+    "8787b089448c6fa3",
+    "088d46ea22fc0934",
+    "3ec180fc5327035e",
+    "58d1747af8d3cb55"
   ]
 }
