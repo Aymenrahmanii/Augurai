@@ -1,6 +1,6 @@
 {
   "benchmark_moves": [],
-  "day": "2026-12-04",
+  "day": "2026-12-05",
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
@@ -8,7 +8,15 @@
     "qwen4-35b-a3b-abliterated-gguf",
     "qwen4-35b-a3b-nvfp4",
     "qwen4-35b-a3b-uncensored",
-    "qwen4-35b-a3b-uncensored-gguf"
+    "qwen4-35b-a3b-uncensored-gguf",
+    "claude-mythos-5",
+    "claude-mythos-5-1",
+    "claude-mythos-5-2",
+    "flung-8b",
+    "gpt-5-6-cyber",
+    "qwen4-35b-a3b-obliterated",
+    "qwen4-35b-a3b-oq4e-mtp",
+    "tinsel-alpha"
   ],
   "people_work": [
     {
@@ -226,9 +234,143 @@
       "published": "2026-12-02T17:55:03Z",
       "title": "Active in Asimmirzac/minijinja",
       "url": "https://github.com/Asimmirzac/minijinja"
+    },
+    {
+      "person_id": "shreya-shankar",
+      "published": "2026-12-05T02:21:41Z",
+      "title": "Active in docwriter-org/docwriter",
+      "url": "https://github.com/docwriter-org/docwriter"
+    },
+    {
+      "person_id": "shreya-shankar",
+      "published": "2026-12-05T02:06:47Z",
+      "title": "Active in docwriter-org/plain-writing-skill",
+      "url": "https://github.com/docwriter-org/plain-writing-skill"
+    },
+    {
+      "person_id": "shreya-shankar",
+      "published": "2026-12-05T01:56:10Z",
+      "title": "Open-sourced fsdatalab/quail-examples",
+      "url": "https://github.com/fsdatalab/quail-examples"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-05T01:39:00Z",
+      "title": "Active in OpenGithubs/weekly",
+      "url": "https://github.com/OpenGithubs/weekly"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-04T23:54:46Z",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-04T23:34:10Z",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/"
+    },
+    {
+      "person_id": "jesse-vincent",
+      "published": "2026-12-04T21:58:56Z",
+      "title": "Active in obra/personal-agent-tooling",
+      "url": "https://github.com/obra/personal-agent-tooling"
+    },
+    {
+      "person_id": "sebastian-raschka",
+      "published": "2026-12-04T21:24:02Z",
+      "title": "Active in NotAFlightRisk/LLMs-from-scratch",
+      "url": "https://github.com/NotAFlightRisk/LLMs-from-scratch"
+    },
+    {
+      "person_id": "morluto",
+      "published": "2026-12-04T20:00:26Z",
+      "title": "Active in morluto/morluto",
+      "url": "https://github.com/morluto/morluto"
+    },
+    {
+      "person_id": "JimLiu",
+      "published": "2026-12-04T19:19:06Z",
+      "title": "Active in openartifactsai/open-artifacts-grok",
+      "url": "https://github.com/openartifactsai/open-artifacts-grok"
+    },
+    {
+      "person_id": "JimLiu",
+      "published": "2026-12-04T19:18:56Z",
+      "title": "Active in openartifactsai/open-artifacts-agy",
+      "url": "https://github.com/openartifactsai/open-artifacts-agy"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-04T18:48:52Z",
+      "title": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-04T08:44:48Z",
+      "title": "Active in erkamyaman/homebrew-tap",
+      "url": "https://github.com/erkamyaman/homebrew-tap"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-04T00:35:22Z",
+      "title": "Active in ersinkoc/ReactCheck",
+      "url": "https://github.com/ersinkoc/ReactCheck"
+    },
+    {
+      "person_id": "Leonxlnx",
+      "published": "2026-12-03T23:36:12Z",
+      "title": "Active in Leonxlnx/leons-demos",
+      "url": "https://github.com/Leonxlnx/leons-demos"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-03T23:30:35Z",
+      "title": "Active in ersinkoc/State",
+      "url": "https://github.com/ersinkoc/State"
+    },
+    {
+      "person_id": "JimLiu",
+      "published": "2026-12-03T22:35:22Z",
+      "title": "Active in openartifactsai/open-artifacts-orca",
+      "url": "https://github.com/openartifactsai/open-artifacts-orca"
+    },
+    {
+      "person_id": "JimLiu",
+      "published": "2026-12-03T21:43:56Z",
+      "title": "Active in openartifactsai/open-artifacts",
+      "url": "https://github.com/openartifactsai/open-artifacts"
+    },
+    {
+      "person_id": "DeadInternetStudios",
+      "published": "2026-12-03T21:29:40Z",
+      "title": "Active in DeadInternetStudios/devception",
+      "url": "https://github.com/DeadInternetStudios/devception"
+    },
+    {
+      "person_id": "JimLiu",
+      "published": "2026-12-03T19:50:38Z",
+      "title": "Active in openartifactsai/open-artifacts-skills",
+      "url": "https://github.com/openartifactsai/open-artifacts-skills"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-03T13:52:34Z",
+      "title": "Active in mvanhorn/firecrawl",
+      "url": "https://github.com/mvanhorn/firecrawl"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-03T13:14:28Z",
+      "title": "Active in mvanhorn/prism-download-manager",
+      "url": "https://github.com/mvanhorn/prism-download-manager"
     }
   ],
-  "promoted": [],
+  "promoted": [
+    "sherwinvishesh"
+  ],
   "rising": {
     "agent": [
       "d98472028de2b0d2",
@@ -239,8 +381,8 @@
       "4e3134df7e809adb",
       "799ef6f3056a2456",
       "94e71a77453c33e5",
-      "3c40bebd52407729",
-      "33e2797ed5541024"
+      "33e2797ed5541024",
+      "5c77c8b3affe173f"
     ],
     "mcp": [
       "495cb1fb98d6ac6a",
@@ -255,23 +397,23 @@
       "3960ac2be8355208"
     ],
     "repo": [
-      "e204919d55639b1d",
       "91b0d57339c90199",
+      "e204919d55639b1d",
       "a519f60a21707bce",
       "7c1b1efc03e2ab42",
       "8129f68e260304e7",
       "8b4b8bbecfaf4cae",
+      "13935a87102cd763",
       "d42552f2269d380b",
       "de37ba9f4e662f9a",
-      "4eebbb4ad21ab769",
-      "21ba123e16ac253b"
+      "4a5a9b50a2385544"
     ],
     "skill": [
       "92705331275526a8",
-      "dbd5adafc4073948",
-      "14f321c495182c59",
-      "8898dc1fb352feb7",
       "01e478ba125afa0c",
+      "8898dc1fb352feb7",
+      "14f321c495182c59",
+      "dbd5adafc4073948",
       "fa4361846156ed46",
       "e331123fcba6ff57",
       "10ba719313a0c835",
@@ -288,19 +430,19 @@
     "6652f09148e545f9",
     "f836fd200cc1c02e",
     "55fac117db083fde",
-    "35a09eb51a8730a1",
-    "232fcac4487ac33a"
+    "232fcac4487ac33a",
+    "b96e422a30856a73"
   ],
   "top_papers": [
-    "d553d0b8be3952f0",
     "984c44d7e445f650",
-    "d89b0219ac10279e",
     "868c7bbeaaabca31",
-    "cecc5f61e64a2967",
+    "d89b0219ac10279e",
     "82316a6879d1eb84",
-    "8787b089448c6fa3",
-    "088d46ea22fc0934",
     "3ec180fc5327035e",
-    "58d1747af8d3cb55"
+    "088d46ea22fc0934",
+    "58d1747af8d3cb55",
+    "5ca7aa3692cd81df",
+    "383cbc0d48afec68",
+    "9e1370132e9bad74"
   ]
 }
