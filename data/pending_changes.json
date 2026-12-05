@@ -4,10 +4,175 @@
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
-  "new_models": [],
-  "people_work": [],
+  "new_models": [
+    "cyber-frost-35b",
+    "qwen4-35b-a3b-abliterated-ud-gguf"
+  ],
+  "people_work": [
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-05T18:15:02Z",
+      "title": "Active in eddyizm/tempus",
+      "url": "https://github.com/eddyizm/tempus"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-05T18:13:53Z",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+    },
+    {
+      "person_id": "ccch1mneyyy",
+      "published": "2026-12-05T17:30:25Z",
+      "title": "Active in ccch1mneyyy/ccch1mneyyy",
+      "url": "https://github.com/ccch1mneyyy/ccch1mneyyy"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-05T17:26:46Z",
+      "title": "Active in mvanhorn/t3code",
+      "url": "https://github.com/mvanhorn/t3code"
+    },
+    {
+      "person_id": "hamel-husain",
+      "published": "2026-12-05T16:58:34Z",
+      "title": "Active in hamelsmu/reverse-eng-site-skill",
+      "url": "https://github.com/hamelsmu/reverse-eng-site-skill"
+    },
+    {
+      "person_id": "sebastian-raschka",
+      "published": "2026-12-05T16:50:48Z",
+      "title": "Active in cvas22/LLMs-from-scratch",
+      "url": "https://github.com/cvas22/LLMs-from-scratch"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-05T16:05:19Z",
+      "title": "Active in breachato/rust-anything",
+      "url": "https://github.com/breachato/rust-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-05T15:47:55Z",
+      "title": "Active in l1ve709/rust-anything",
+      "url": "https://github.com/l1ve709/rust-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-05T13:34:41Z",
+      "title": "Active in kolinabir/rust-anything",
+      "url": "https://github.com/kolinabir/rust-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-05T12:55:45Z",
+      "title": "Active in OpenLucasKaka/unslop-anything",
+      "url": "https://github.com/OpenLucasKaka/unslop-anything"
+    },
+    {
+      "person_id": "alchaincyf",
+      "published": "2026-12-05T08:59:47Z",
+      "title": "Active in alchaincyf/feynman-skill",
+      "url": "https://github.com/alchaincyf/feynman-skill"
+    },
+    {
+      "person_id": "alchaincyf",
+      "published": "2026-12-05T08:25:52Z",
+      "title": "Active in alchaincyf/harness-engineering-orange-book",
+      "url": "https://github.com/alchaincyf/harness-engineering-orange-book"
+    },
+    {
+      "person_id": "tt-a1i",
+      "published": "2026-12-05T06:36:53Z",
+      "title": "Active in Jay1023CN/archify",
+      "url": "https://github.com/Jay1023CN/archify"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-04T11:04:18Z",
+      "title": "Active in erkamyaman/weekly",
+      "url": "https://github.com/erkamyaman/weekly"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-04T10:41:30Z",
+      "title": "Active in Alkhanizi-hashem/unslop-anything",
+      "url": "https://github.com/Alkhanizi-hashem/unslop-anything"
+    }
+  ],
   "promoted": [],
-  "rising": {},
-  "top_hn": [],
-  "top_papers": []
+  "rising": {
+    "agent": [
+      "d98472028de2b0d2",
+      "5a5425d0a25e4649",
+      "8f4aa0deafacda07",
+      "9a2d977585a641d4",
+      "3400785e003329cf",
+      "4e3134df7e809adb",
+      "799ef6f3056a2456",
+      "94e71a77453c33e5",
+      "33e2797ed5541024",
+      "5c77c8b3affe173f"
+    ],
+    "mcp": [
+      "fb6d5750c4059b27",
+      "495cb1fb98d6ac6a",
+      "80175b4be7a8281f",
+      "a7c2f05e8c8b70f0",
+      "ff44117cfc258bf9",
+      "19795a6d7bed902a",
+      "4602fd7deb91490d",
+      "4803b5980bea0507",
+      "641b7b33f45e00e0",
+      "42bbbdbbbb24e575"
+    ],
+    "repo": [
+      "13935a87102cd763",
+      "e204919d55639b1d",
+      "91b0d57339c90199",
+      "a519f60a21707bce",
+      "7c1b1efc03e2ab42",
+      "8129f68e260304e7",
+      "8b4b8bbecfaf4cae",
+      "d42552f2269d380b",
+      "de37ba9f4e662f9a",
+      "4a5a9b50a2385544"
+    ],
+    "skill": [
+      "92705331275526a8",
+      "01e478ba125afa0c",
+      "8898dc1fb352feb7",
+      "14f321c495182c59",
+      "dbd5adafc4073948",
+      "fa4361846156ed46",
+      "e331123fcba6ff57",
+      "10ba719313a0c835",
+      "db09b457282c5683",
+      "c9baa337d843cc05"
+    ]
+  },
+  "top_hn": [
+    "8f12ca9df6ca5059",
+    "52478eb1a864ece1",
+    "a7f727232ceb3e30",
+    "d136c62c7f61e638",
+    "95090c9e725edaf8",
+    "55fac117db083fde",
+    "6652f09148e545f9",
+    "f836fd200cc1c02e",
+    "b96e422a30856a73",
+    "232fcac4487ac33a"
+  ],
+  "top_papers": [
+    "984c44d7e445f650",
+    "868c7bbeaaabca31",
+    "d89b0219ac10279e",
+    "82316a6879d1eb84",
+    "3ec180fc5327035e",
+    "088d46ea22fc0934",
+    "58d1747af8d3cb55",
+    "383cbc0d48afec68",
+    "5ca7aa3692cd81df",
+    "a3d1d9ac619e15c8"
+  ]
 }
