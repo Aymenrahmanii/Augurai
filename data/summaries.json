@@ -100,6 +100,10 @@
     "text": "A converter that turns PDF, Office, HWP/HWPX, OpenDocument, RTF, EPUB, HTML, email and image files into Markdown for LLM use."
   },
   {
+    "id": "0c039545bb56cf51",
+    "text": "Simon Willison sent his November sponsors-only newsletter. It covers LLM inflection points, external sandboxing for coding agents and the month's model releases. The October issue is public as a preview."
+  },
+  {
     "id": "0c0b0bd7215cf706",
     "text": "A read-only MCP server exposing EASA regulations (with AMC and GM) and EASA definitions, each with the page to cite."
   },
@@ -162,6 +166,10 @@
   {
     "id": "11f0630cbc7600e5",
     "text": "A set of 50 agent skills and 12 guided journeys drawn from business, marketing, UX and coding books. They work with Claude Code, Codex, Cursor and other agentskills.io agents."
+  },
+  {
+    "id": "13935a87102cd763",
+    "text": "weavon is a Rust reimplementation of Pandoc 3.13 covering 129 formats. It also lists Lua 5.4 scripting, citeproc, embedded PDF output, a RAG chunker, semantic diff, linting and WebAssembly."
   },
   {
     "id": "14f321c495182c59",
@@ -296,6 +304,10 @@
     "text": "An MCP server that scans local Next.js, Supabase and Stripe repos for missing row-level security, leaked secrets and unsigned webhooks."
   },
   {
+    "id": "33e2797ed5541024",
+    "text": "An open-source desktop app for running a crew of AI agents, with an iPhone and iPad companion app."
+  },
+  {
     "id": "3400785e003329cf",
     "text": "An agent project that profiles Python, Node or Ruby apps and ports only the slow hot functions with a coding agent. It then checks that behaviour stays the same, instead of rewriting everything in Rust."
   },
@@ -310,6 +322,10 @@
   {
     "id": "380aaa433b99dcc7",
     "text": "ReSQue learns reusable surrogate queries to decide what to keep when compressing the KV cache for streaming video understanding. The cache has to be compressed before future questions are known."
+  },
+  {
+    "id": "383cbc0d48afec68",
+    "text": "Paper applying draft-and-correct speculative decoding to world action models. It targets the ten sequential denoising steps that dominate action-chunk inference time."
   },
   {
     "id": "3960ac2be8355208",
@@ -408,6 +424,10 @@
     "text": "A Hacker News thread titled 'Claude Fable 5.2 and Mythos 5.2'; only the title is available."
   },
   {
+    "id": "495cb1fb98d6ac6a",
+    "text": "An MCP server for advertising data: competitor ads, customer comments, creators and products, plus your own Meta, Google and TikTok ads."
+  },
+  {
     "id": "4a02076b10384ce7",
     "text": "Recent activity in the Leonxlnx/sable repository; no description was given."
   },
@@ -486,6 +506,14 @@
   {
     "id": "5b692648d95a7e00",
     "text": "Recent activity in the JuneYaooo/medical-jev-train repository; no description was given."
+  },
+  {
+    "id": "5c77c8b3affe173f",
+    "text": "A web design engine for AI coding agents. It offers 7 WCAG-checked archetypes, Tailwind v4 and shadcn exporters, a 67-check evidence gate with auto-fixer, and a 6-tool MCP server."
+  },
+  {
+    "id": "5ca7aa3692cd81df",
+    "text": "Paper defining a continual-learning setting where the base multimodal LLM is replaced by a newer one, and capabilities must transfer without the original task data."
   },
   {
     "id": "5d6f0273f7d5eaa4",
@@ -648,6 +676,10 @@
     "text": "Recent activity in cathrynlavery/tailscale-superpowers; no further detail was provided."
   },
   {
+    "id": "82316a6879d1eb84",
+    "text": "Paper proposing a stateful runtime monitor for tool-using agents. It separates context handling from verdict generation, so long or truncated transcripts do not drop early constraints or cause false alarms."
+  },
+  {
     "id": "826cc0f3c4e0966f",
     "text": "Recent activity in the mitsuhiko/ronacher.eu repository; no further detail was provided."
   },
@@ -794,6 +826,10 @@
   {
     "id": "97d62433e020c780",
     "text": "Blender add-on and MCP server offering visual chat, scene tools and multi-agent workflows. It lists support for ChatGPT/GPT, Claude, Gemini, Ollama and OpenCode."
+  },
+  {
+    "id": "984c44d7e445f650",
+    "text": "Paper on agents that dynamically compose tools, inspect intermediate results and adapt strategy for geometric perception (recovering 3D structure and motion from visual input), instead of following a fixed pipeline."
   },
   {
     "id": "9a2d977585a641d4",
@@ -956,6 +992,14 @@
     "text": "Recent activity in the ersinkoc/Agora repository; no description was given."
   },
   {
+    "id": "c7b309ef481b15bd",
+    "text": "Datasette Lite (lite.datasette.io) runs the server-side Datasette Python application in the browser using WebAssembly and Pyodide. The post is day 4 of Datasette Advent and includes a video intro with 2019 Squirrel Census data."
+  },
+  {
+    "id": "c7f27c3cd8581c2a",
+    "text": "Simon Willison quotes Lawrence Lessig's essay 'Against AI-shaming'. Lessig argues that important people routinely rely on staff for writing and speeches, so shaming ordinary people for using AI is inconsistent."
+  },
+  {
     "id": "c82ebf9496b5e39c",
     "text": "Datasette 1.0a46 adds large CSV imports. Row pages now also list incoming many-to-one foreign key rows, in a format similar to the many-to-many feature."
   },
@@ -998,6 +1042,10 @@
   {
     "id": "d7d35dd967091d67",
     "text": "Activity from Armin Ronacher in the mitsuhiko/rtc repository. The input gives no details beyond the activity itself."
+  },
+  {
+    "id": "d89b0219ac10279e",
+    "text": "Paper on post-training embodied agents to decide when to invoke perception and spatial tools, combine their outputs and respond to execution feedback, grounded in visual evidence."
   },
   {
     "id": "d8a3338ebd25d234",
@@ -1156,6 +1204,10 @@
     "text": "Quotes historian Mark Humphries, who reports GPT-6.2 Astra identified the creator of an anonymous 1808 sketchbook at Yale's Beinecke Library in 22 minutes with minimal prompting. Humphries expects a milder 'crisis of confidence' for historians than for mathematicians."
   },
   {
+    "id": "f7ae1bec8a12bb3c",
+    "text": "Simon Willison is a guest on the Talk Python podcast. Topics include Datasette Lite, Datasette Agent and why Python 3.15 lets him start using Python 3.11. The PyCon US 2027 call for proposals closes December 19th."
+  },
+  {
     "id": "f7cfdfd7bcc39abd",
     "text": "Alibaba's code review tool combining deterministic pipelines with an LLM agent. It gives line-level comments, has built-in rules for NPE, thread safety, XSS and SQL injection, and works with OpenAI and Anthropic APIs."
   },
@@ -1174,6 +1226,10 @@
   {
     "id": "fa4361846156ed46",
     "text": "Design vocabulary for coding agents, with commands to steer (polish, bolder) and to review (critique, audit) so generic AI output is caught before shipping."
+  },
+  {
+    "id": "fb6d5750c4059b27",
+    "text": "An MCP server that returns US property records by address, drawn from county sources and licensed third-party providers."
   },
   {
     "id": "fb701bc6c799604b",
@@ -1198,5 +1254,9 @@
   {
     "id": "fdd45df45b7d7ead",
     "text": "Presents S-Mind, a method for giving multimodal LLMs spatial intelligence by internalizing multi-view geometry."
+  },
+  {
+    "id": "ff44117cfc258bf9",
+    "text": "An MCP server that exposes a nineloops workspace (tasks, projects, docs, chat, time tracking) to an agent, acting as the user under the workspace's rules."
   }
 ]
