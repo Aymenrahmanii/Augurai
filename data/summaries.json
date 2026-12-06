@@ -60,6 +60,10 @@
     "text": "MCP server that checks ad creative against brand rules, helps plan ad placement and timing, and monitors live campaigns."
   },
   {
+    "id": "0751f3e8077b6475",
+    "text": "Adneuron is an MCP server for running Google, Meta, Amazon, LinkedIn and TikTok ad accounts from an AI assistant. Its description says you approve every change."
+  },
+  {
     "id": "07706832bb39f07a",
     "text": "A Hacker News thread claiming Claude Code sends your email address to websites; only the title is available, so the claim is unverified here."
   },
@@ -74,6 +78,10 @@
   {
     "id": "07f574d8899d8e34",
     "text": "A remote MCP server offering real-time Google Search results, autocomplete and URL/PDF-to-Markdown conversion."
+  },
+  {
+    "id": "088d46ea22fc0934",
+    "text": "ABot-World-0.5 is an interactive world model that prioritizes physically reliable consequences over visual realism. It pairs Iris-5B for action-conditioned generation with a further component, framed around an unbroken Chain of Causation."
   },
   {
     "id": "08bbe111dca6be09",
@@ -190,6 +198,10 @@
   {
     "id": "19795a6d7bed902a",
     "text": "An MCP server exposing real-time domain WHOIS, RDAP registration, DNS records and tech-stack lookups through AgentAPIGate."
+  },
+  {
+    "id": "1a32b15ab864b13e",
+    "text": "A repository claiming a free, permanent OpenAI-compatible API for Claude, GPT and GLM models under an MIT institute name. The claim is unverified and the description reads like a typical too-good-to-be-true offer, so treat it with caution before sending any keys or data."
   },
   {
     "id": "1a44d03684b9dd58",
@@ -316,6 +328,10 @@
     "text": "A set of 45 agent skills from three shipped products, covering deciding what to build, building with Claude Code or Codex, review by a second model, and release."
   },
   {
+    "id": "34ef841fbb5f7fd2",
+    "text": "Simon Willison posts a video introduction to Datasette Agent, an assistant for exploring and analyzing data in a SQLite database. The demo includes the Datasette Charts integration, where the agent adds annotations to a chart to explain a gap in the data."
+  },
+  {
     "id": "35a09eb51a8730a1",
     "text": "Hacker News is discussing Nvdriver, a clean-room open-source Rust Linux kernel driver for Nvidia GPUs."
   },
@@ -370,6 +386,10 @@
   {
     "id": "3e6b13f898f63172",
     "text": "A Hacker News thread linking a PDF paper claiming the matrix multiplication exponent is nine fourths."
+  },
+  {
+    "id": "3ec180fc5327035e",
+    "text": "This paper addresses the compute cost of video editing models built on pretrained video generators, which pay extra to process the source video. It exploits the asymmetry between source and target to speed up editing."
   },
   {
     "id": "3f348a798299b962",
@@ -498,6 +518,10 @@
   {
     "id": "55b5541bbe935604",
     "text": "An MCP server for Google Ads reporting and reviewable change plans, using the user's own Google authorization."
+  },
+  {
+    "id": "58d1747af8d3cb55",
+    "text": "CodingDINO represents images and videos as executable code, using agentic reinforcement learning. The aim is to make appearance, geometry and temporal dynamics explicit in the same medium LLMs use to solve tasks."
   },
   {
     "id": "5a5425d0a25e4649",
@@ -704,6 +728,10 @@
     "text": "Recent activity in the JuneYaooo/awesome-ai-media repository; no description was given."
   },
   {
+    "id": "868c7bbeaaabca31",
+    "text": "AnyFlow 2.0 is a distillation method for few-step video diffusion models. It targets the loss of diversity seen in the earlier AnyFlow joint trajectory and distribution distillation."
+  },
+  {
     "id": "87ea9f6b57b108f2",
     "text": "A Hacker News item reports that Goldman Sachs is pulling Claude Code from its bankers and traders. The feed gives only the headline."
   },
@@ -840,6 +868,14 @@
     "text": "Live map shown beside the Claude Code chat that visualizes tool calls, model steps, hooks, skills and subagents as they happen. Runs locally."
   },
   {
+    "id": "9e60e4b04a0ec494",
+    "text": "An AI assistant and MCP server addon for Blender with visual chat, scene tools and multi-agent workflows. It lists support for ChatGPT/GPT, Claude, Gemini, Ollama and OpenCode."
+  },
+  {
+    "id": "9ed20d42d186332f",
+    "text": "OpenAI and Anthropic researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased models. The statement says the weaknesses do not affect NIST's post-quantum standards and are not an immediate threat, and it supports a faster move to post-qu"
+  },
+  {
     "id": "9fb4533471c76c2c",
     "text": "MCP hub exposing 300+ real-time web data APIs, including SERP, X, Reddit, TikTok, RedNote, Douyin, B2B and jobs data."
   },
@@ -856,8 +892,16 @@
     "text": "A free open-source desktop typing-cat pet and OBS overlay built with Tauri v2, Rust and MCP, for Windows, Mac, Linux and Android."
   },
   {
+    "id": "a388511cbc444454",
+    "text": "datasette-llm 0.2a0 adds a `datasette llm` sub-command that exposes the standard LLM commands, such as `datasette llm keys set openai`. This removes the need for LLM to be on your $PATH when Datasette was installed via Homebrew or `uv tool install`."
+  },
+  {
     "id": "a3bdd56a3a313bf2",
     "text": "Posterior Matching Distillation is a diffusion distillation method that matches student and teacher output distributions to cut sampling steps for image and video generation."
+  },
+  {
+    "id": "a3d1d9ac619e15c8",
+    "text": "RadGB generates radar and RGB driving video jointly, rather than deriving radar from camera or LiDAR data. Radar measures range and radial velocity directly, including in darkness and glare."
   },
   {
     "id": "a4ea85254a88a379",
