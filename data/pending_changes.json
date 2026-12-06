@@ -4,10 +4,162 @@
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
-  "new_models": [],
-  "people_work": [],
+  "new_models": [
+    "qwen4-35b-a3b-multilingual-fix-lora"
+  ],
+  "people_work": [
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-06T17:39:35Z",
+      "title": "Active in scenario-labs/skills",
+      "url": "https://github.com/scenario-labs/skills"
+    },
+    {
+      "person_id": "alesha-pro",
+      "published": "2026-12-06T16:55:00Z",
+      "title": "Active in mw00/project-maya",
+      "url": "https://github.com/mw00/project-maya"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-06T14:32:39Z",
+      "title": "Active in ibrahimiskandar/phonebox",
+      "url": "https://github.com/ibrahimiskandar/phonebox"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-06T08:48:50Z",
+      "title": "Active in mvanhorn/SQLPage",
+      "url": "https://github.com/mvanhorn/SQLPage"
+    },
+    {
+      "person_id": "ccch1mneyyy",
+      "published": "2026-12-06T08:48:32Z",
+      "title": "Active in ccch1mneyyy/chimneys-ai-site",
+      "url": "https://github.com/ccch1mneyyy/chimneys-ai-site"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-06T08:47:50Z",
+      "title": "Active in mvanhorn/impeccable",
+      "url": "https://github.com/mvanhorn/impeccable"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-06T07:54:32Z",
+      "title": "Active in mvanhorn/qui",
+      "url": "https://github.com/mvanhorn/qui"
+    },
+    {
+      "person_id": "JimLiu",
+      "published": "2026-12-06T04:54:12Z",
+      "title": "Active in openartifactsai/open-artifacts-cursor",
+      "url": "https://github.com/openartifactsai/open-artifacts-cursor"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-05T15:25:37Z",
+      "title": "Active in AmmarBasha2011/unslop-anything",
+      "url": "https://github.com/AmmarBasha2011/unslop-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-05T15:23:51Z",
+      "title": "Active in athrvd77/rust-anything",
+      "url": "https://github.com/athrvd77/rust-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-05T02:05:37Z",
+      "title": "Active in Plastic-time/rust-anything",
+      "url": "https://github.com/Plastic-time/rust-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-04T14:21:04Z",
+      "title": "Active in starflowerH/unslop-anything",
+      "url": "https://github.com/starflowerH/unslop-anything"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-04T13:23:32Z",
+      "title": "Active in ersinkoc/CLI",
+      "url": "https://github.com/ersinkoc/CLI"
+    }
+  ],
   "promoted": [],
-  "rising": {},
-  "top_hn": [],
-  "top_papers": []
+  "rising": {
+    "agent": [
+      "d98472028de2b0d2",
+      "5a5425d0a25e4649",
+      "8f4aa0deafacda07",
+      "9a2d977585a641d4",
+      "3400785e003329cf",
+      "4e3134df7e809adb",
+      "799ef6f3056a2456",
+      "94e71a77453c33e5",
+      "33e2797ed5541024",
+      "5c77c8b3affe173f"
+    ],
+    "mcp": [
+      "0751f3e8077b6475",
+      "6beb896b04ed860a",
+      "fb6d5750c4059b27",
+      "495cb1fb98d6ac6a",
+      "80175b4be7a8281f",
+      "a7c2f05e8c8b70f0",
+      "ff44117cfc258bf9",
+      "19795a6d7bed902a",
+      "4602fd7deb91490d",
+      "4803b5980bea0507"
+    ],
+    "repo": [
+      "9e60e4b04a0ec494",
+      "1a32b15ab864b13e",
+      "e204919d55639b1d",
+      "91b0d57339c90199",
+      "7c1b1efc03e2ab42",
+      "a519f60a21707bce",
+      "8129f68e260304e7",
+      "13935a87102cd763",
+      "8b4b8bbecfaf4cae",
+      "de37ba9f4e662f9a"
+    ],
+    "skill": [
+      "92705331275526a8",
+      "8898dc1fb352feb7",
+      "01e478ba125afa0c",
+      "dbd5adafc4073948",
+      "14f321c495182c59",
+      "fa4361846156ed46",
+      "e331123fcba6ff57",
+      "c9baa337d843cc05",
+      "10ba719313a0c835",
+      "db09b457282c5683"
+    ]
+  },
+  "top_hn": [
+    "8f12ca9df6ca5059",
+    "52478eb1a864ece1",
+    "a7f727232ceb3e30",
+    "d136c62c7f61e638",
+    "95090c9e725edaf8",
+    "55fac117db083fde",
+    "6652f09148e545f9",
+    "f836fd200cc1c02e",
+    "b96e422a30856a73",
+    "232fcac4487ac33a"
+  ],
+  "top_papers": [
+    "984c44d7e445f650",
+    "868c7bbeaaabca31",
+    "d89b0219ac10279e",
+    "82316a6879d1eb84",
+    "3ec180fc5327035e",
+    "088d46ea22fc0934",
+    "58d1747af8d3cb55",
+    "383cbc0d48afec68",
+    "5ca7aa3692cd81df",
+    "a3d1d9ac619e15c8"
+  ]
 }
