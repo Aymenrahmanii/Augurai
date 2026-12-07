@@ -212,6 +212,10 @@
     "text": "Studies whether temporally grounded reasoning video models actually depend on the spans they predict before answering. It calls this dependence \"grounding reliance\" and notes that existing benchmarks were not designed to measure it."
   },
   {
+    "id": "1ad71564ddb03f49",
+    "text": "Proposes diffusion post-training that matches rollouts to the data distribution rather than to teacher scores. This suits black-box generators and avoids tying the student to the teacher's distribution."
+  },
+  {
     "id": "1b891257aed16803",
     "text": "tt-a1i released skillroster; the feed gives no description beyond the name."
   },
@@ -258,6 +262,10 @@
   {
     "id": "244d2e2d102af837",
     "text": "A set of agents for SaaS growth chores: new-term radar, keyword-to-site discovery, competitor backlinks, directory submissions and a social analysis pack. It works with Claude Code, Codex and several other agents."
+  },
+  {
+    "id": "24f4682613f3f18a",
+    "text": "PokeWorld studies video world models over hours of Pokemon Emerald play, where earlier choices must stay consistent with what appears on screen much later."
   },
   {
     "id": "2519b65e4dae2378",
@@ -456,6 +464,10 @@
     "text": "A repo that runs 20 Claude Code agents in parallel on iOS Simulators and Android emulators on GitHub's free runners. They look for broken flows plus translation, layout and accessibility bugs."
   },
   {
+    "id": "4ac54195fee2b87e",
+    "text": "EasySwitch lets streaming avatars switch between reference subjects and reproduce them faithfully when revisited, for uses like e-commerce advertising."
+  },
+  {
     "id": "4cea9c3438543d37",
     "text": "An MCP server that tracks brand mentions, citations and competitor visibility across ChatGPT, Gemini, Perplexity and similar assistants."
   },
@@ -518,6 +530,10 @@
   {
     "id": "55b5541bbe935604",
     "text": "An MCP server for Google Ads reporting and reviewable change plans, using the user's own Google authorization."
+  },
+  {
+    "id": "55fac117db083fde",
+    "text": "Hacker News thread on post-quantum WireGuard, WireGuard v2 and ongoing AI-assisted discoveries. The feed gave only the title."
   },
   {
     "id": "58d1747af8d3cb55",
@@ -584,12 +600,20 @@
     "text": "datasette-charts 0.4a0 fixes design friction points that surfaced when Simon Willison had Claude Opus 5.5 build an experimental plugin against the new chart-type hook. It also adds a plugin website with an author tutorial and a gallery of charts linked to Datasette Lite demos."
   },
   {
+    "id": "6a108e10fd4d510a",
+    "text": "CodeV uses agentic coding to give finer directorial control over video generation, aiming at complex compositional constraints and intent alignment."
+  },
+  {
     "id": "6a1f2bca415e7939",
     "text": "Semantic Forcing targets streaming interactive video generation, where causal diffusion models often produce implausible transitions between events and repetitive behaviour within an event."
   },
   {
     "id": "6a9dc30924159993",
     "text": "Recent activity in the LLMs-from-scratch repository; no further detail was provided."
+  },
+  {
+    "id": "6beb896b04ed860a",
+    "text": "An MCP server for structural and energy checks (Eurocodes, national rules) that returns clause-cited audit trails. Its outputs are marked as drafts."
   },
   {
     "id": "6c663db1342ce329",
@@ -728,6 +752,10 @@
     "text": "Recent activity in the JuneYaooo/awesome-ai-media repository; no description was given."
   },
   {
+    "id": "8627cf47ea514620",
+    "text": "MiniMax Sparse Attention 2 argues that cutting theoretical FLOPs with sparse attention does not by itself give end-to-end speedups on modern GPUs. It targets hardware-efficient long-context modelling."
+  },
+  {
     "id": "868c7bbeaaabca31",
     "text": "AnyFlow 2.0 is a distillation method for few-step video diffusion models. It targets the loss of diversity seen in the earlier AnyFlow joint trajectory and distribution distillation."
   },
@@ -776,12 +804,20 @@
     "text": "Hacker News is discussing Amazon Ergo, described in the title as a fast, cost-effective open-weights model. The input has no further detail."
   },
   {
+    "id": "8f1c82b2bf352333",
+    "text": "Datasette Apps are HTML+JavaScript apps that run inside Datasette in a sandbox with controlled query access to attached databases. The video demo builds a dashboard over iNaturalist pelican sightings."
+  },
+  {
     "id": "8f4aa0deafacda07",
     "text": "A skill that its description says turns prompts into formally verified, production-ready code, written by a former Cursor engineer. The claim is the author's own and is not verified here."
   },
   {
     "id": "90780b0321ef5a02",
     "text": "An MCP server that stages Meta ads from an AI assistant. Ads are launched paused with every Advantage+ enhancement turned off."
+  },
+  {
+    "id": "90de7143b2f410b4",
+    "text": "Proposes social world models: persistent, evolving virtual societies where autonomous characters build experiences and relationships that people can watch and influence."
   },
   {
     "id": "91b0d57339c90199",
@@ -864,6 +900,14 @@
     "text": "Agent project that wraps 20+ coding agents (Claude Code, Codex, DeepSeek and others) into a game-building workflow, with 100+ games to remix and publishing to WeChat, Douyin, TikTok, Telegram and itch.io."
   },
   {
+    "id": "9a7d8b0d2ebe82f1",
+    "text": "An MCP server that returns fixed all-in prices for transfers, chauffeur, car hire and tours across Africa, with a booking link."
+  },
+  {
+    "id": "9c65820108af3eb4",
+    "text": "Copanion is an autonomous research agent designed to avoid stagnating in local exploration and to reduce hallucinated or poorly validated findings."
+  },
+  {
     "id": "9d8099e6e6efd209",
     "text": "Live map shown beside the Claude Code chat that visualizes tool calls, model steps, hooks, skills and subagents as they happen. Runs locally."
   },
@@ -874,6 +918,10 @@
   {
     "id": "9ed20d42d186332f",
     "text": "OpenAI and Anthropic researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased models. The statement says the weaknesses do not affect NIST's post-quantum standards and are not an immediate threat, and it supports a faster move to post-qu"
+  },
+  {
+    "id": "9f74e3dad3cac5c3",
+    "text": "Hacker News discussion of the 'LLM UI smells and how to avoid them' post."
   },
   {
     "id": "9fb4533471c76c2c",
@@ -944,6 +992,14 @@
     "text": "Recent activity in cathrynlavery/skills; no further detail was provided."
   },
   {
+    "id": "a8957376c9b4a00f",
+    "text": "HKUDS/Game-Anything, a repository described as 'Play Games. Learn Anything'. It is among today's rising repos."
+  },
+  {
+    "id": "a9c70316e86a1bd3",
+    "text": "An MCP server from Adge that exposes creative intelligence: competitor and own-brand ad insights, personas and scripts."
+  },
+  {
     "id": "a9deb156f023a43f",
     "text": "Reports Antom 3-in-1 Transformer, a roughly 7B-parameter payment foundation model (about 1.7B active per task route) combining sequence, tabular and graph representations for payment risk detection."
   },
@@ -1012,6 +1068,10 @@
     "text": "An open, agent- and model-agnostic tool for creating artifacts (slides, UI designs, sheets, docs and more) saved locally as plain files."
   },
   {
+    "id": "baa1270d3f5aa31a",
+    "text": "ORGWorld is a benchmark that asks whether an agent can do a full day of organisational work unsupervised. That means inferring obligations, reprioritising as conditions change, and coordinating with colleagues under time limits."
+  },
+  {
     "id": "bac68c4c09ffe7d6",
     "text": "Simon Willison's second Lenny's Podcast appearance, recorded 16 Nov, covers how coding agents have changed software engineering over the past year. He argues engineers are still needed for judging what to build, trade-offs, performance and security, and that only typing out code is fading."
   },
@@ -1046,6 +1106,10 @@
   {
     "id": "c82ebf9496b5e39c",
     "text": "Datasette 1.0a46 adds large CSV imports. Row pages now also list incoming many-to-one foreign key rows, in a format similar to the many-to-many feature."
+  },
+  {
+    "id": "c8e49425675e51a1",
+    "text": "Simon Willison summarises Taylor Finley's gist of recurring tells in LLM-generated UIs, such as all-caps monospace 'eyebrow' headings, context leaking into copy, and cards with a coloured top border. The gist is meant to be pasted into an agent as an audit pass, and he says it caught something in on"
   },
   {
     "id": "c90e29ff7b97b876",
@@ -1128,12 +1192,20 @@
     "text": "Armin Ronacher's fictional story of Bob, a small software company owner who fires all but three engineers after becoming obsessed with Claude and Codex. The remaining engineers spend their days reviewing the pull requests Bob generates with his agent."
   },
   {
+    "id": "de0fa1a7d82b30cf",
+    "text": "Examines which vision-language model capabilities actually transfer to vision-language-action performance in robotic manipulation."
+  },
+  {
     "id": "de37ba9f4e662f9a",
     "text": "openset-llm is a repository for local LLM inference on plain CPUs, with no GPU and 8 GB of RAM. It provides an OpenAI-compatible server."
   },
   {
     "id": "de55fe526105de3b",
     "text": "Real2SimLab is a unified platform for real-to-simulation transfer. It targets coding agents that generate simulation programs from video recordings, an area with several existing benchmarks."
+  },
+  {
+    "id": "df65b8fdaef0e2e4",
+    "text": "Inverse VFX recovers editable, executable effect trees from text and video, instead of producing uneditable pixels or relying on LLMs to write engine code directly."
   },
   {
     "id": "dff6badb68da67f9",
@@ -1232,6 +1304,10 @@
     "text": "datasette-agent 0.7a1 lets the iframe side panel in chat sessions navigate via URL fragment hashes. This helps plugins that store their state in the fragment, and was built to fix bugs in datasette-charts."
   },
   {
+    "id": "f3cb16c39872cffa",
+    "text": "An MCP server for quoting and booking airport transfers and hourly chauffeur hire across 54 African countries."
+  },
+  {
     "id": "f6990214f0b638d6",
     "text": "Coda-DaVinci studies Code2Video, where agent-authored 3D proxies guide video generation, and examines how to build proxies and prompts for better quality."
   },
@@ -1272,6 +1348,10 @@
     "text": "Design vocabulary for coding agents, with commands to steer (polish, bolder) and to review (critique, audit) so generic AI output is caught before shipping."
   },
   {
+    "id": "fabad0b471d06cbd",
+    "text": "A read-only MCP server with AANCER developer docs, schemas, examples and pack validation for building extensions."
+  },
+  {
     "id": "fb6d5750c4059b27",
     "text": "An MCP server that returns US property records by address, drawn from county sources and licensed third-party providers."
   },
@@ -1298,6 +1378,10 @@
   {
     "id": "fdd45df45b7d7ead",
     "text": "Presents S-Mind, a method for giving multimodal LLMs spatial intelligence by internalizing multi-view geometry."
+  },
+  {
+    "id": "fef43d1d57158a2c",
+    "text": "A swyx.io notes entry titled 'AIE Sydney: Amazing Aussie Tech History'. The feed gave no body text."
   },
   {
     "id": "ff44117cfc258bf9",
