@@ -1,13 +1,193 @@
 {
   "benchmark_moves": [],
-  "day": "2026-12-07",
+  "day": "2026-12-08",
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
-  "new_models": [],
-  "people_work": [],
-  "promoted": [],
-  "rising": {},
-  "top_hn": [],
-  "top_papers": []
+  "new_models": [
+    "glm-5-4-high",
+    "glm-5-4-low"
+  ],
+  "people_work": [
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-07T23:01:44Z",
+      "title": "Active in seachicken/gh-poi",
+      "url": "https://github.com/seachicken/gh-poi"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-07T22:45:13Z",
+      "title": "Active in ayghri/i-have-adhd",
+      "url": "https://github.com/ayghri/i-have-adhd"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-07T22:38:26Z",
+      "title": "Active in LemmyNet/jerboa",
+      "url": "https://github.com/LemmyNet/jerboa"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-07T22:03:59Z",
+      "title": "Active in agezt/agezt",
+      "url": "https://github.com/agezt/agezt"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-07T21:46:56Z",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-07T21:25:55Z",
+      "title": "Active in erkamyaman/safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-07T21:23:19Z",
+      "title": "Active in erkamyaman/rea-games",
+      "url": "https://github.com/erkamyaman/rea-games"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-07T18:20:58Z",
+      "title": "Active in datasette/datasette-mcp",
+      "url": "https://github.com/datasette/datasette-mcp"
+    },
+    {
+      "person_id": "INK-Q",
+      "published": "2026-12-07T16:04:40Z",
+      "title": "Active in UnnamedPeople-Chin/agy-fast",
+      "url": "https://github.com/UnnamedPeople-Chin/agy-fast"
+    },
+    {
+      "person_id": "wrong-nebula",
+      "published": "2026-12-07T15:47:28Z",
+      "title": "Open-sourced wrong-nebula/action-equivariance-3d",
+      "url": "https://github.com/wrong-nebula/action-equivariance-3d"
+    },
+    {
+      "person_id": "tt-a1i",
+      "published": "2026-12-07T15:14:50Z",
+      "title": "Active in humingyu234/archify",
+      "url": "https://github.com/humingyu234/archify"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-07T11:15:07Z",
+      "title": "Active in kolinabir/rust-anything",
+      "url": "https://github.com/kolinabir/rust-anything"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-07T07:11:43Z",
+      "title": "Active in mvanhorn/find-sec-bugs",
+      "url": "https://github.com/mvanhorn/find-sec-bugs"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-06T14:37:03Z",
+      "title": "Active in mvanhorn/ccswap",
+      "url": "https://github.com/mvanhorn/ccswap"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-06T13:31:42Z",
+      "title": "Active in XiaoBinGan/unslop-anything",
+      "url": "https://github.com/XiaoBinGan/unslop-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-06T13:09:30Z",
+      "title": "Active in seragAhmed/unslop-anything",
+      "url": "https://github.com/seragAhmed/unslop-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-06T13:09:23Z",
+      "title": "Active in stella-h-choi/unslop-anything",
+      "url": "https://github.com/stella-h-choi/unslop-anything"
+    }
+  ],
+  "promoted": [
+    "okimesem1983",
+    "rinbayconra1977"
+  ],
+  "rising": {
+    "agent": [
+      "d98472028de2b0d2",
+      "5a5425d0a25e4649",
+      "8f4aa0deafacda07",
+      "e327d0bf7b2bd2db",
+      "9a2d977585a641d4",
+      "3400785e003329cf",
+      "799ef6f3056a2456",
+      "4e3134df7e809adb",
+      "6a4b5293d1c35a53",
+      "33e2797ed5541024"
+    ],
+    "mcp": [
+      "9a7d8b0d2ebe82f1",
+      "a9c70316e86a1bd3",
+      "f3cb16c39872cffa",
+      "fabad0b471d06cbd",
+      "0751f3e8077b6475",
+      "6beb896b04ed860a",
+      "fb6d5750c4059b27",
+      "495cb1fb98d6ac6a",
+      "80175b4be7a8281f",
+      "a7c2f05e8c8b70f0"
+    ],
+    "repo": [
+      "a8957376c9b4a00f",
+      "1a32b15ab864b13e",
+      "e204919d55639b1d",
+      "9e60e4b04a0ec494",
+      "8129f68e260304e7",
+      "a519f60a21707bce",
+      "7c1b1efc03e2ab42",
+      "91b0d57339c90199",
+      "8b4b8bbecfaf4cae",
+      "13935a87102cd763"
+    ],
+    "skill": [
+      "92705331275526a8",
+      "dbd5adafc4073948",
+      "14f321c495182c59",
+      "fa4361846156ed46",
+      "8898dc1fb352feb7",
+      "01e478ba125afa0c",
+      "c9baa337d843cc05",
+      "e331123fcba6ff57",
+      "10ba719313a0c835",
+      "db09b457282c5683"
+    ]
+  },
+  "top_hn": [
+    "8f12ca9df6ca5059",
+    "52478eb1a864ece1",
+    "a7f727232ceb3e30",
+    "9f74e3dad3cac5c3",
+    "d136c62c7f61e638",
+    "95090c9e725edaf8",
+    "55fac117db083fde",
+    "6652f09148e545f9",
+    "f836fd200cc1c02e",
+    "b96e422a30856a73"
+  ],
+  "top_papers": [
+    "baa1270d3f5aa31a",
+    "8627cf47ea514620",
+    "6a108e10fd4d510a",
+    "90de7143b2f410b4",
+    "24f4682613f3f18a",
+    "df65b8fdaef0e2e4",
+    "1ad71564ddb03f49",
+    "4ac54195fee2b87e",
+    "de0fa1a7d82b30cf",
+    "8f1158bd2e2d9ff3"
+  ]
 }
