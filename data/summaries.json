@@ -44,6 +44,10 @@
     "text": "A project aimed at running different LLMs on the smallest devices possible."
   },
   {
+    "id": "067366d28532ac7c",
+    "text": "A Hacker News thank-you post titled 'Six Years of Mathematics'; the input contains no further detail."
+  },
+  {
     "id": "069c01a3a1c6d0a6",
     "text": "A collection of 21 genre-specific skills for AI comic-drama production, from a one-line idea to a plan, asset prompts, episode scripts, storyboards and video prompts. Usable with Claude Code, WorkBuddy and DeepSeek."
   },
@@ -160,6 +164,10 @@
     "text": "A local-first plugin for the Google Antigravity App that keeps terminal output, build logs and large files out of the conversation history. It claims over 90% context reduction."
   },
   {
+    "id": "1087f03a13c94f0a",
+    "text": "Simon Willison's Datasette Advent Day 7 video covers LLM 0.32's two main features: reasoning-token display (logged and exposed in the Python API) and `llm openai endpoint`, which runs a prompt against any OpenAI-compatible endpoint. The demo runs Qwen4-35B-A3B locally via llama-server."
+  },
+  {
     "id": "10ba719313a0c835",
     "text": "Anthropic's public repository for Agent Skills."
   },
@@ -196,6 +204,10 @@
     "text": "Recent activity in alchaincyf/huashu-bird-sticker; no further detail was provided."
   },
   {
+    "id": "193b0984a93575cd",
+    "text": "Proposes planning object motion before generating pixels in image-to-video models, because current models produce realistic frames with wrong motion (for example slow falls on PisaBench)."
+  },
+  {
     "id": "19795a6d7bed902a",
     "text": "An MCP server exposing real-time domain WHOIS, RDAP registration, DNS records and tech-stack lookups through AgentAPIGate."
   },
@@ -206,6 +218,10 @@
   {
     "id": "1a44d03684b9dd58",
     "text": "EL4CTEO released blender-skills, a repository whose name suggests agent skills for Blender. The feed gives no description."
+  },
+  {
+    "id": "1a5d355e23f33b06",
+    "text": "Argues that library bloat, accelerated by agent-written code, raises token costs for coding agents, and explores using agents to shrink ('nanolize') code."
   },
   {
     "id": "1acec24058384481",
@@ -290,6 +306,10 @@
   {
     "id": "28eba846e4302e27",
     "text": "Datasette 1.0a47 shows incoming many-to-one rows on the table page and lets columns be reordered, including by drag on desktop. The order is stored in the URL and localStorage, and related-row labels can use a template such as {first_name} {last_name}, settable through the UI."
+  },
+  {
+    "id": "2963b44452c6e652",
+    "text": "VerticalExploit tests whether AI agents exploit security boundaries or vulnerabilities to finish benign enterprise tasks."
   },
   {
     "id": "2a158353075b7c16",
@@ -390,6 +410,10 @@
   {
     "id": "3c40bebd52407729",
     "text": "An Expo project for writing an app once and running it natively on web, macOS, iOS and Linux, where an AI agent can build, run, view and test it on each."
+  },
+  {
+    "id": "3ca74cf96ba64fd7",
+    "text": "datasette-llm 0.3a0 adds a manage-llm-models permission. Users with it can set the default model per purpose and allow or block models at /-/llm, with a change history stored in Datasette's internal database."
   },
   {
     "id": "3e6b13f898f63172",
@@ -588,6 +612,10 @@
     "text": "AgentAPIGate MCP server exposes real-time Google SERP, News, Autocomplete, Scholar and URL-to-Markdown lookups to agents."
   },
   {
+    "id": "65bdf347141fb30c",
+    "text": "ReEmbody transfers existing robot demonstration data to new embodiments zero-shot, despite differences in mechanics, action interfaces and cameras."
+  },
+  {
     "id": "6652f09148e545f9",
     "text": "Hacker News post about a preliminary study of whether task framing changes how Claude Code works; only the title is available."
   },
@@ -598,6 +626,10 @@
   {
     "id": "68cfb35a007a7c13",
     "text": "datasette-charts 0.4a0 fixes design friction points that surfaced when Simon Willison had Claude Opus 5.5 build an experimental plugin against the new chart-type hook. It also adds a plugin website with an author tutorial and a gallery of charts linked to Datasette Lite demos."
+  },
+  {
+    "id": "68eaf2d5c550b330",
+    "text": "A newly released Rust implementation of a Blender MCP server."
   },
   {
     "id": "6a108e10fd4d510a",
@@ -696,6 +728,10 @@
     "text": "datasette-charts 0.2a1 makes small UI changes: collapsing suggested charts keeps the chart visible, and the data table is replaced by Copy TSV and Copy CSV buttons. It also removes the 'Chart this data' action menu item."
   },
   {
+    "id": "7f110cc7af109fd6",
+    "text": "Argues that unified multimodal models mix autoregressive language and diffusion vision objectives that compete in joint training, and proposes unifying them with continuous diffusion."
+  },
+  {
     "id": "7fc61acd4d15604b",
     "text": "Mixture-of-Loops Transformer rethinks what is passed between loops in looped transformers, which reuse shared layers but lose efficiency."
   },
@@ -742,6 +778,10 @@
   {
     "id": "845006a01a25e866",
     "text": "sqlite-utils 4.2.2 is a sizable bugfix release with contributions from eleven named contributors."
+  },
+  {
+    "id": "84cf252ee074958d",
+    "text": "An MCP server for an AI math and STEM tutor offering step-by-step solving, handwritten-work checking, diagrams and flashcards."
   },
   {
     "id": "84df6759ef70308a",
@@ -908,8 +948,16 @@
     "text": "Copanion is an autonomous research agent designed to avoid stagnating in local exploration and to reduce hallucinated or poorly validated findings."
   },
   {
+    "id": "9ccc705138b7139f",
+    "text": "Proposes grounding city world models in signal changes, traffic flow and driver interactions, not only street-view appearance, for programmable driving simulation in Seoul."
+  },
+  {
     "id": "9d8099e6e6efd209",
     "text": "Live map shown beside the Claude Code chat that visualizes tool calls, model steps, hooks, skills and subagents as they happen. Runs locally."
+  },
+  {
+    "id": "9e32ff95a6a88d36",
+    "text": "GigaEvo-Robotics is an agentic evolutionary framework that develops, refines and reuses robot controllers, turning failed rollouts into reusable skills for long-horizon tasks."
   },
   {
     "id": "9e60e4b04a0ec494",
@@ -1144,6 +1192,10 @@
     "text": "Captae is a local media downloader and library for macOS, Windows and Linux. It ships with a browser extension and an MCP server so AI assistants can use it."
   },
   {
+    "id": "d4ffde521bcdb806",
+    "text": "A Typst-source and PDF textbook, 'AI学', for a general-education AI course in Chinese upper secondary schools, licensed CC BY-NC-SA 4.0."
+  },
+  {
     "id": "d74cacb97ad1a7ee",
     "text": "Recent activity in the obra/episodic-memory repository; no description was given."
   },
@@ -1190,6 +1242,14 @@
   {
     "id": "dc87cbfc12bb1c7e",
     "text": "Armin Ronacher's fictional story of Bob, a small software company owner who fires all but three engineers after becoming obsessed with Claude and Codex. The remaining engineers spend their days reviewing the pull requests Bob generates with his agent."
+  },
+  {
+    "id": "dcd5cf6e40d99849",
+    "text": "ManyUp upsamples 2D features from vision foundation models across multiple views, targeting coarse patch resolution and cross-view inconsistency in 3D scene understanding."
+  },
+  {
+    "id": "dcfcaabde7b444af",
+    "text": "LoopMax applies aggressive speculative decoding to Looped Transformers, aiming to cut the decoding latency caused by repeatedly applying a shared block stack."
   },
   {
     "id": "de0fa1a7d82b30cf",
@@ -1264,6 +1324,10 @@
     "text": "This paper probes vision-language models for selective access and global-workspace-like behaviour, using global workspace theory as the frame."
   },
   {
+    "id": "ebacc5aff535fb1f",
+    "text": "Cohere released Transcribe 2, two Apache 2.0 speech-to-text models (4.32GB full, 933MB Nano). Simon Willison had Claude Opus 5.5 build a web app that adds live transcription by detecting pauses and re-processing a growing clip, capped at 20 seconds."
+  },
+  {
     "id": "ec4696bbb02f55d9",
     "text": "Paper on recurrent state instability in Gated DeltaNet-2, a linear-attention model with separate channel-wise erase and write control. It proposes ways to mitigate the instability (the feed text is truncated)."
   },
@@ -1310,6 +1374,10 @@
   {
     "id": "f6990214f0b638d6",
     "text": "Coda-DaVinci studies Code2Video, where agent-authored 3D proxies guide video generation, and examines how to build proxies and prompts for better quality."
+  },
+  {
+    "id": "f6c5c75041c204ef",
+    "text": "Punctum detects AI-generated video by selecting informative tokens rather than reading out the full dense token grid, which mixes subtle temporal cues with redundant scene content."
   },
   {
     "id": "f717d7d51a9f2328",

@@ -102,6 +102,23 @@
     "title": "Dogfood your API by having an AI build against it"
   },
   {
+    "exercise": "Choose a model you have not tried. In 10 minutes, write down three inputs from your own work that you know well, and what a good and a bad answer looks like for each. Only then run the model on them.",
+    "first_seen": "2026-12-08",
+    "how_to_apply": "1. Pick the smallest interface that lets you feed your own data in (upload, mic, paste). 2. Run the variants you care about side by side (here the full and Nano models, or both at once). 3. Judge output by eye and ear on data you know well. 4. Keep the code in a public repo so you can revisit it.",
+    "id": "exercise-a-newly-released-model-through-a-throwaway-app",
+    "person_id": "simon-willison",
+    "principle": "A model's benchmark tells you little about how it behaves on your inputs. A small app that lets you upload or record your own data and compare variants side by side turns an announcement into evidence within hours.",
+    "reinforced_by": [],
+    "related_skill": null,
+    "source_url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "tags": [
+      "evaluation",
+      "prototyping",
+      "new-models"
+    ],
+    "title": "Exercise a newly released model through a throwaway app"
+  },
+  {
     "exercise": "Pick one small UI element you dislike, such as a button, a select box or a link style. In 10 minutes, hand-write a page with four variants of it side by side. View it in two browsers and note which one you prefer and why, before asking any AI tool for options.",
     "first_seen": "2026-11-23",
     "how_to_apply": "1. Name the thing you are unhappy with and the environments it must work in. 2. Build one page that shows every reasonable variant side by side. 3. View it in each target environment, such as browsers or devices. 4. Pick a favourite and write down why. 5. Keep the winning snippet as your default.",
@@ -152,5 +169,22 @@
       "agents"
     ],
     "title": "Keep shareable UI state in the URL fragment"
+  },
+  {
+    "exercise": "Without an AI tool, sketch on paper (or in pseudocode) how you would show live results from a function that only accepts a complete file. Decide the boundary, the window cap, and what happens when a result changes. Then compare with the approach Simon describes.",
+    "first_seen": "2026-12-08",
+    "how_to_apply": "1. Write down what the model can't do (here: streaming input). 2. Find a natural boundary in the data (pauses, sentence ends, line breaks). 3. Run the model from the last committed boundary to the present, and re-run as the input grows. 4. Set a maximum window so cost and delay stay bounded. 5. Make the UI tolerate corrections to recent output.",
+    "id": "turn-a-batch-only-model-into-a-live-feature-by-re-processing",
+    "person_id": "simon-willison",
+    "principle": "When a model only handles complete inputs, you can simulate streaming by feeding it progressively longer pieces of the input. Natural boundaries such as pauses give clean cut points. A cap on window length bounds latency and cost, and you accept that early words may be revised as more context arrives.",
+    "reinforced_by": [],
+    "related_skill": null,
+    "source_url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "tags": [
+      "streaming",
+      "workarounds",
+      "speech-to-text"
+    ],
+    "title": "Turn a batch-only model into a live feature by re-processing a growing window"
   }
 ]

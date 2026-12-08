@@ -28,28 +28,28 @@
   {
     "id": "global-jobs-hn-2026-12",
     "keyword_counts": {
-      "LLM": 20,
+      "LLM": 21,
       "LangChain": 1,
       "MCP": 8,
       "MLOps": 2,
       "PyTorch": 3,
       "RAG": 4,
-      "agents": 38,
-      "evals": 9,
+      "agents": 39,
+      "evals": 10,
       "fine-tuning": 1,
       "vector database": 0
     },
     "market": "global",
     "month": "2026-12",
     "notable_roles": [
-      "software engineer — remote — us only — us work authorization required",
-      "sphinx defense builds software to solve complex national security problems for america and its allies. founded by engine",
-      "veridue | ai product engineer, m&a | london (hybrid) | climate tech",
-      "memorang | staff engineer + design engineer + sales engineer / fde / solutions architect | full-time | los angeles only",
-      "livekit| http://livekit.io/ | voiceai | webrtc | remote | full time"
+      "acquill | accounting product specialist (cpa); engineers, designers, marketers | remote (canada, us, uk, australia, new",
+      "stride | head of ai | manchester, uk | hybrid | full-time",
+      "serendy | two roles: senior mobile engineer (react native/expo) + senior backend engineer (supabase/postgres, partner pr",
+      "mercurius advisory services (maspartner) | accounting executive, sr. accounting executive, asst. manager (accounting), c",
+      "n26 se | sr. and mid sre | berlin, barcelona| https://www.n26.com | full-time"
     ],
     "source": "jobs-hn",
-    "total_posts": 186
+    "total_posts": 192
   },
   {
     "id": "global-jobs-remoteok-2026-11",
@@ -86,7 +86,7 @@
       "MLOps": 0,
       "PyTorch": 0,
       "RAG": 0,
-      "agents": 12,
+      "agents": 13,
       "evals": 0,
       "fine-tuning": 0,
       "vector database": 0
@@ -94,13 +94,13 @@
     "market": "global",
     "month": "2026-12",
     "notable_roles": [
-      "senior security engineer ai and cloud",
-      "software engineer",
-      "quality assurance engineer (enterprise solutions)",
-      "sr. product designer",
-      "data scientist, equity research"
+      "equity research analyst, industrials & materials",
+      "project manager, curriculum adoption",
+      "junior analytics specialist",
+      "junior talent recruiter",
+      "head of product"
     ],
     "source": "jobs-remoteok",
-    "total_posts": 99
+    "total_posts": 100
   }
 ]
