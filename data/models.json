@@ -83,7 +83,7 @@
         "finance_and_accounting": 36.0,
         "intelligence": 24.0,
         "legal": 33.0,
-        "output_tps": 150.0,
+        "output_tps": 149.0,
         "strategy_and_ops": 40.0
       }
     },
@@ -268,7 +268,7 @@
         "healthcare_and_medical": 46.0,
         "intelligence": 38.0,
         "legal": 42.0,
-        "output_tps": 336.0,
+        "output_tps": 339.0,
         "strategy_and_ops": 52.0
       }
     },
@@ -623,6 +623,29 @@
     "use_cases": []
   },
   {
+    "avoid_for": [],
+    "best_at": [],
+    "context_window": null,
+    "first_seen": "2026-12-08",
+    "id": "cadence-9b",
+    "links": {
+      "huggingface-models": "https://huggingface.co/abhisheke203/cadence-9b"
+    },
+    "modalities": [],
+    "name": "cadence-9b",
+    "open_weights": true,
+    "price_in": null,
+    "price_out": null,
+    "provider": "abhisheke203",
+    "released": "2026-12-06",
+    "scores": {
+      "huggingface-models": {
+        "hf_trending": 73.0
+      }
+    },
+    "use_cases": []
+  },
+  {
     "avoid_for": [
       "Production use, since no scores, prices or features are given"
     ],
@@ -729,7 +752,7 @@
     "released": "2026-09-27",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 464.0
+        "hf_trending": 402.0
       }
     },
     "use_cases": [
@@ -1472,7 +1495,7 @@
         "finance_and_accounting": 63.0,
         "intelligence": 62.0,
         "legal": 60.0,
-        "output_tps": 107.0,
+        "output_tps": 108.0,
         "strategy_and_ops": 64.0
       }
     },
@@ -1709,7 +1732,7 @@
         "healthcare_and_medical": 32.0,
         "intelligence": 30.0,
         "legal": 35.0,
-        "output_tps": 224.0,
+        "output_tps": 225.0,
         "strategy_and_ops": 37.0
       }
     },
@@ -1747,7 +1770,7 @@
         "healthcare_and_medical": 25.0,
         "intelligence": 19.0,
         "legal": 27.0,
-        "output_tps": 216.0,
+        "output_tps": 215.0,
         "strategy_and_ops": 27.0
       }
     },
@@ -1782,7 +1805,7 @@
         "healthcare_and_medical": 31.0,
         "intelligence": 25.0,
         "legal": 33.0,
-        "output_tps": 216.0,
+        "output_tps": 214.0,
         "strategy_and_ops": 33.0
       }
     },
@@ -2313,7 +2336,7 @@
         "healthcare_and_medical": 45.0,
         "intelligence": 35.0,
         "legal": 43.0,
-        "output_tps": 107.0,
+        "output_tps": 108.0,
         "strategy_and_ops": 48.0
       }
     },
@@ -2668,7 +2691,7 @@
         "healthcare_and_medical": 54.0,
         "intelligence": 55.0,
         "legal": 52.0,
-        "output_tps": 145.0,
+        "output_tps": 144.0,
         "strategy_and_ops": 58.0
       }
     },
@@ -2705,7 +2728,7 @@
         "healthcare_and_medical": 44.0,
         "intelligence": 41.0,
         "legal": 44.0,
-        "output_tps": 137.0,
+        "output_tps": 138.0,
         "strategy_and_ops": 51.0
       }
     },
@@ -2741,7 +2764,7 @@
         "healthcare_and_medical": 37.0,
         "intelligence": 26.0,
         "legal": 37.0,
-        "output_tps": 137.0,
+        "output_tps": 138.0,
         "strategy_and_ops": 42.0
       }
     },
@@ -2778,7 +2801,7 @@
         "healthcare_and_medical": 40.0,
         "intelligence": 31.0,
         "legal": 39.0,
-        "output_tps": 136.0,
+        "output_tps": 137.0,
         "strategy_and_ops": 47.0
       }
     },
@@ -3059,7 +3082,7 @@
         "healthcare_and_medical": 11.0,
         "intelligence": 6.0,
         "legal": 16.0,
-        "output_tps": 169.0,
+        "output_tps": 164.0,
         "strategy_and_ops": 7.0
       }
     },
@@ -3460,8 +3483,8 @@
     ],
     "name": "DeepSeek: DeepSeek Pro Latest",
     "open_weights": false,
-    "price_in": 0.13992,
-    "price_out": 0.41976,
+    "price_in": 0.1259,
+    "price_out": 4.4,
     "provider": "~deepseek",
     "released": "2026-09-14",
     "scores": {},
@@ -4331,7 +4354,7 @@
     "released": "2026-08-21",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 184.0
+        "output_tps": 183.0
       }
     },
     "use_cases": []
@@ -4476,7 +4499,7 @@
     ],
     "name": "DeepSeek: DeepSeek V4 Pro 0813",
     "open_weights": false,
-    "price_in": 0.1401,
+    "price_in": 0.1259,
     "price_out": 4.4,
     "provider": "deepseek",
     "released": "2026-08-12",
@@ -4820,7 +4843,7 @@
     "released": "2026-11-23",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 2095.0
+        "hf_trending": 1706.0
       }
     },
     "use_cases": [
@@ -4947,7 +4970,7 @@
         "healthcare_and_medical": 39.0,
         "intelligence": 31.0,
         "legal": 38.0,
-        "output_tps": 172.0,
+        "output_tps": 176.0,
         "strategy_and_ops": 49.0
       }
     },
@@ -5185,7 +5208,7 @@
     "released": "2026-12-02",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 76.5
+        "hf_trending": 77.0
       }
     },
     "use_cases": [
@@ -5213,7 +5236,7 @@
     "released": "2026-12-04",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 245.0
+        "hf_trending": 257.0
       }
     },
     "use_cases": [
@@ -6138,7 +6161,7 @@
     "released": "2026-02-19",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 120.0
+        "output_tps": 122.0
       }
     },
     "use_cases": []
@@ -6233,7 +6256,7 @@
         "healthcare_and_medical": 20.0,
         "intelligence": 12.0,
         "legal": 24.0,
-        "output_tps": 333.0,
+        "output_tps": 334.0,
         "strategy_and_ops": 21.0
       }
     },
@@ -6710,7 +6733,7 @@
         "healthcare_and_medical": 51.0,
         "intelligence": 51.0,
         "legal": 55.0,
-        "output_tps": 63.0,
+        "output_tps": 64.0,
         "strategy_and_ops": 57.0
       }
     },
@@ -6746,7 +6769,7 @@
         "finance_and_accounting": 53.0,
         "intelligence": 48.0,
         "legal": 52.0,
-        "output_tps": 59.0,
+        "output_tps": 58.0,
         "strategy_and_ops": 56.0
       }
     },
@@ -6793,7 +6816,7 @@
         "healthcare_and_medical": 57.0,
         "intelligence": 60.0,
         "legal": 62.0,
-        "output_tps": 62.0,
+        "output_tps": 64.0,
         "strategy_and_ops": 61.0
       }
     },
@@ -6867,7 +6890,7 @@
         "healthcare_and_medical": 55.0,
         "intelligence": 58.0,
         "legal": 59.0,
-        "output_tps": 61.0,
+        "output_tps": 63.0,
         "strategy_and_ops": 58.0
       }
     },
@@ -6911,7 +6934,7 @@
         "healthcare_and_medical": 53.0,
         "intelligence": 54.0,
         "legal": 57.0,
-        "output_tps": 173.0,
+        "output_tps": 176.0,
         "strategy_and_ops": 58.0
       }
     },
@@ -6949,7 +6972,7 @@
         "healthcare_and_medical": 52.0,
         "intelligence": 51.0,
         "legal": 55.0,
-        "output_tps": 164.0,
+        "output_tps": 168.0,
         "strategy_and_ops": 55.0
       }
     },
@@ -6985,7 +7008,7 @@
         "healthcare_and_medical": 39.0,
         "intelligence": 27.0,
         "legal": 42.0,
-        "output_tps": 156.0,
+        "output_tps": 159.0,
         "strategy_and_ops": 42.0
       }
     },
@@ -7022,7 +7045,7 @@
         "healthcare_and_medical": 47.0,
         "intelligence": 41.0,
         "legal": 51.0,
-        "output_tps": 169.0,
+        "output_tps": 172.0,
         "strategy_and_ops": 52.0
       }
     },
@@ -7073,7 +7096,7 @@
         "healthcare_and_medical": 60.0,
         "intelligence": 62.0,
         "legal": 64.0,
-        "output_tps": 90.0,
+        "output_tps": 93.0,
         "strategy_and_ops": 64.0
       }
     },
@@ -7109,7 +7132,7 @@
         "healthcare_and_medical": 59.0,
         "intelligence": 60.0,
         "legal": 63.0,
-        "output_tps": 98.0,
+        "output_tps": 100.0,
         "strategy_and_ops": 62.0
       }
     },
@@ -7147,7 +7170,7 @@
         "healthcare_and_medical": 51.0,
         "intelligence": 44.0,
         "legal": 55.0,
-        "output_tps": 97.0,
+        "output_tps": 100.0,
         "strategy_and_ops": 55.0
       }
     },
@@ -7183,7 +7206,7 @@
         "healthcare_and_medical": 56.0,
         "intelligence": 55.0,
         "legal": 60.0,
-        "output_tps": 101.0,
+        "output_tps": 103.0,
         "strategy_and_ops": 59.0
       }
     },
@@ -7299,6 +7322,28 @@
     "price_out": 7.5,
     "provider": "google",
     "released": "2026-10-06",
+    "scores": {},
+    "use_cases": []
+  },
+  {
+    "avoid_for": [],
+    "best_at": [],
+    "context_window": 131072,
+    "first_seen": "2026-12-08",
+    "id": "gemini-nano-banana-3",
+    "links": {
+      "openrouter": "https://openrouter.ai/google/gemini-nano-banana-3"
+    },
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "name": "Google: Nano Banana 3",
+    "open_weights": false,
+    "price_in": 1.5,
+    "price_out": 7.5,
+    "provider": "google",
+    "released": "2026-12-08",
     "scores": {},
     "use_cases": []
   },
@@ -7720,7 +7765,7 @@
         "finance_and_accounting": 7.0,
         "intelligence": 4.0,
         "legal": 7.0,
-        "output_tps": 124.0,
+        "output_tps": 122.0,
         "strategy_and_ops": 5.0
       }
     },
@@ -7742,8 +7787,8 @@
     ],
     "name": "Google: Gemma 4 26B A4B ",
     "open_weights": false,
-    "price_in": 0.04455,
-    "price_out": 0.16335,
+    "price_in": 0.0765,
+    "price_out": 0.2295,
     "provider": "google",
     "released": "2026-04-03",
     "scores": {},
@@ -8755,7 +8800,7 @@
         "finance_and_accounting": 43.0,
         "intelligence": 36.0,
         "legal": 38.0,
-        "output_tps": 82.0,
+        "output_tps": 85.0,
         "strategy_and_ops": 50.0
       }
     },
@@ -8792,7 +8837,7 @@
         "finance_and_accounting": 38.0,
         "intelligence": 31.0,
         "legal": 33.0,
-        "output_tps": 73.0,
+        "output_tps": 76.0,
         "strategy_and_ops": 46.0
       }
     },
@@ -11367,7 +11412,7 @@
         "finance_and_accounting": 38.0,
         "intelligence": 29.0,
         "legal": 37.0,
-        "output_tps": 60.0,
+        "output_tps": 59.0,
         "strategy_and_ops": 42.0
       }
     },
@@ -11544,7 +11589,7 @@
         "healthcare_and_medical": 57.0,
         "intelligence": 62.0,
         "legal": 59.0,
-        "output_tps": 38.0,
+        "output_tps": 39.0,
         "strategy_and_ops": 63.0
       }
     },
@@ -11581,7 +11626,7 @@
         "healthcare_and_medical": 54.0,
         "intelligence": 60.0,
         "legal": 56.0,
-        "output_tps": 38.0,
+        "output_tps": 37.0,
         "strategy_and_ops": 62.0
       }
     },
@@ -11619,7 +11664,7 @@
         "healthcare_and_medical": 42.0,
         "intelligence": 46.0,
         "legal": 46.0,
-        "output_tps": 36.0,
+        "output_tps": 37.0,
         "strategy_and_ops": 49.0
       }
     },
@@ -11655,7 +11700,7 @@
         "healthcare_and_medical": 50.0,
         "intelligence": 57.0,
         "legal": 53.0,
-        "output_tps": 39.0,
+        "output_tps": 38.0,
         "strategy_and_ops": 57.0
       }
     },
@@ -11721,7 +11766,7 @@
         "healthcare_and_medical": 55.0,
         "intelligence": 62.0,
         "legal": 57.0,
-        "output_tps": 37.0,
+        "output_tps": 38.0,
         "strategy_and_ops": 62.0
       }
     },
@@ -11763,7 +11808,7 @@
         "healthcare_and_medical": 53.0,
         "intelligence": 57.0,
         "legal": 55.0,
-        "output_tps": 62.0,
+        "output_tps": 60.0,
         "strategy_and_ops": 59.0
       }
     },
@@ -11799,7 +11844,7 @@
         "healthcare_and_medical": 51.0,
         "intelligence": 55.0,
         "legal": 51.0,
-        "output_tps": 62.0,
+        "output_tps": 61.0,
         "strategy_and_ops": 58.0
       }
     },
@@ -11836,7 +11881,7 @@
         "healthcare_and_medical": 41.0,
         "intelligence": 41.0,
         "legal": 40.0,
-        "output_tps": 61.0,
+        "output_tps": 60.0,
         "strategy_and_ops": 48.0
       }
     },
@@ -11872,7 +11917,7 @@
         "healthcare_and_medical": 48.0,
         "intelligence": 52.0,
         "legal": 49.0,
-        "output_tps": 62.0,
+        "output_tps": 61.0,
         "strategy_and_ops": 56.0
       }
     },
@@ -11939,7 +11984,7 @@
         "healthcare_and_medical": 52.0,
         "intelligence": 56.0,
         "legal": 53.0,
-        "output_tps": 63.0,
+        "output_tps": 62.0,
         "strategy_and_ops": 58.0
       }
     },
@@ -12192,7 +12237,7 @@
         "healthcare_and_medical": 35.0,
         "intelligence": 28.0,
         "legal": 32.0,
-        "output_tps": 156.0,
+        "output_tps": 155.0,
         "strategy_and_ops": 43.0
       }
     },
@@ -12229,7 +12274,7 @@
         "healthcare_and_medical": 29.0,
         "intelligence": 21.0,
         "legal": 27.0,
-        "output_tps": 140.0,
+        "output_tps": 141.0,
         "strategy_and_ops": 38.0
       }
     },
@@ -12266,7 +12311,7 @@
         "healthcare_and_medical": 16.0,
         "intelligence": 10.0,
         "legal": 16.0,
-        "output_tps": 125.0,
+        "output_tps": 124.0,
         "strategy_and_ops": 17.0
       }
     },
@@ -12303,7 +12348,7 @@
         "healthcare_and_medical": 27.0,
         "intelligence": 18.0,
         "legal": 24.0,
-        "output_tps": 133.0,
+        "output_tps": 134.0,
         "strategy_and_ops": 34.0
       }
     },
@@ -12341,7 +12386,7 @@
         "healthcare_and_medical": 16.0,
         "intelligence": 9.0,
         "legal": 17.0,
-        "output_tps": 112.0,
+        "output_tps": 110.0,
         "strategy_and_ops": 17.0
       }
     },
@@ -12399,7 +12444,7 @@
         "healthcare_and_medical": 30.0,
         "intelligence": 23.0,
         "legal": 28.0,
-        "output_tps": 145.0,
+        "output_tps": 144.0,
         "strategy_and_ops": 39.0
       }
     },
@@ -12766,7 +12811,7 @@
         "healthcare_and_medical": 6.0,
         "intelligence": 4.0,
         "legal": 8.0,
-        "output_tps": 204.0,
+        "output_tps": 209.0,
         "strategy_and_ops": 6.0
       }
     },
@@ -12790,7 +12835,7 @@
     "released": "2025-08-05",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 200.0
+        "output_tps": 198.0
       }
     },
     "use_cases": []
@@ -12816,7 +12861,7 @@
     "released": "2025-08-05",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 161.0
+        "output_tps": 162.0
       }
     },
     "use_cases": []
@@ -12839,7 +12884,7 @@
     "released": "2025-08-05",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 161.0
+        "output_tps": 164.0
       }
     },
     "use_cases": []
@@ -13204,7 +13249,7 @@
     "released": "2026-11-23",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 148.5
+        "hf_trending": 139.0
       }
     },
     "use_cases": [
@@ -13786,7 +13831,7 @@
         "healthcare_and_medical": 47.0,
         "intelligence": 35.0,
         "legal": 47.0,
-        "output_tps": 87.0,
+        "output_tps": 88.0,
         "strategy_and_ops": 55.0
       }
     },
@@ -13859,7 +13904,7 @@
         "healthcare_and_medical": 43.0,
         "intelligence": 31.0,
         "legal": 44.0,
-        "output_tps": 84.0,
+        "output_tps": 83.0,
         "strategy_and_ops": 49.0
       }
     },
@@ -14050,7 +14095,7 @@
     "released": "2025-08-27",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 27.0
+        "output_tps": 28.0
       }
     },
     "use_cases": []
@@ -14073,7 +14118,7 @@
     "released": "2025-08-27",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 33.0
+        "output_tps": 34.0
       }
     },
     "use_cases": []
@@ -14474,7 +14519,7 @@
         "healthcare_and_medical": 18.0,
         "intelligence": 13.0,
         "legal": 23.0,
-        "output_tps": 84.0,
+        "output_tps": 81.0,
         "strategy_and_ops": 19.0
       }
     },
@@ -14514,11 +14559,11 @@
         "finance_and_accounting": 35.0,
         "intelligence": 20.0,
         "legal": 31.0,
-        "output_tps": 169.0,
+        "output_tps": 168.0,
         "strategy_and_ops": 35.0
       },
       "huggingface-models": {
-        "hf_trending": 473.0
+        "hf_trending": 432.0
       }
     },
     "use_cases": [
@@ -14599,7 +14644,7 @@
     "released": "2026-11-20",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 76.5
+        "hf_trending": 71.5
       }
     },
     "use_cases": []
@@ -14863,7 +14908,7 @@
         "healthcare_and_medical": 41.0,
         "intelligence": 31.0,
         "legal": 42.0,
-        "output_tps": 121.0,
+        "output_tps": 122.0,
         "strategy_and_ops": 43.0
       },
       "huggingface-models": {
@@ -14901,7 +14946,7 @@
         "finance_and_accounting": 22.0,
         "intelligence": 11.0,
         "legal": 22.0,
-        "output_tps": 98.0,
+        "output_tps": 94.0,
         "strategy_and_ops": 18.0
       }
     },
@@ -15504,7 +15549,7 @@
         "healthcare_and_medical": 29.0,
         "intelligence": 18.0,
         "legal": 29.0,
-        "output_tps": 280.0,
+        "output_tps": 282.0,
         "strategy_and_ops": 33.0
       }
     },
@@ -15965,7 +16010,7 @@
         "healthcare_and_medical": 52.0,
         "intelligence": 47.0,
         "legal": 49.0,
-        "output_tps": 34.0,
+        "output_tps": 33.0,
         "strategy_and_ops": 58.0
       },
       "huggingface-models": {
@@ -16462,7 +16507,7 @@
         "finance_and_accounting": 17.0,
         "intelligence": 6.0,
         "legal": 16.0,
-        "output_tps": 319.0,
+        "output_tps": 317.0,
         "strategy_and_ops": 9.0
       },
       "huggingface-models": {
@@ -16494,7 +16539,7 @@
         "finance_and_accounting": 4.0,
         "intelligence": 2.0,
         "legal": 5.0,
-        "output_tps": 317.0,
+        "output_tps": 318.0,
         "strategy_and_ops": 3.0
       }
     },
@@ -16647,7 +16692,7 @@
     "released": "2026-08-06",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 177.0,
+        "output_tps": 175.0,
         "strategy_and_ops": 10.0
       }
     },
@@ -16786,7 +16831,7 @@
         "healthcare_and_medical": 39.0,
         "intelligence": 33.0,
         "legal": 38.0,
-        "output_tps": 111.0,
+        "output_tps": 112.0,
         "strategy_and_ops": 49.0
       }
     },
@@ -17365,7 +17410,7 @@
     "released": "2025-04-05",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 123.0
+        "output_tps": 127.0
       }
     },
     "use_cases": []
@@ -17497,7 +17542,7 @@
     "released": "2026-06-29",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 56.0
+        "output_tps": 55.0
       }
     },
     "use_cases": []
@@ -17569,7 +17614,7 @@
     "released": "2026-12-02",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 195.0
+        "hf_trending": 197.0
       }
     },
     "use_cases": [
@@ -17790,7 +17835,7 @@
     "released": "2026-12-07",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 74.0
+        "hf_trending": 83.0
       }
     },
     "use_cases": [
@@ -17841,7 +17886,7 @@
     "released": "2026-12-01",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 173.0
+        "hf_trending": 176.5
       }
     },
     "use_cases": [
@@ -17869,7 +17914,7 @@
     "released": "2026-12-01",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 251.0
+        "hf_trending": 254.0
       }
     },
     "use_cases": [
@@ -17950,7 +17995,7 @@
     "released": "2026-09-08",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 555.0
+        "output_tps": 558.0
       }
     },
     "use_cases": [
@@ -18265,7 +18310,7 @@
         "healthcare_and_medical": 36.0,
         "intelligence": 30.0,
         "legal": 35.0,
-        "output_tps": 55.0,
+        "output_tps": 54.0,
         "strategy_and_ops": 47.0
       }
     },
@@ -18441,11 +18486,11 @@
         "healthcare_and_medical": 19.0,
         "intelligence": 11.0,
         "legal": 21.0,
-        "output_tps": 122.0,
+        "output_tps": 121.0,
         "strategy_and_ops": 23.0
       },
       "huggingface-models": {
-        "hf_trending": 262.5
+        "hf_trending": 268.0
       }
     },
     "use_cases": [
@@ -18789,7 +18834,7 @@
         "healthcare_and_medical": 47.0,
         "intelligence": 47.0,
         "legal": 46.0,
-        "output_tps": 127.0,
+        "output_tps": 124.0,
         "strategy_and_ops": 55.0
       }
     },
@@ -18838,7 +18883,7 @@
     "released": "2025-12-02",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 64.0
+        "output_tps": 63.0
       }
     },
     "use_cases": []
@@ -18861,7 +18906,7 @@
     "released": "2025-12-02",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 139.0
+        "output_tps": 140.0
       }
     },
     "use_cases": []
@@ -18884,7 +18929,7 @@
     "released": "2025-12-02",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 87.0
+        "output_tps": 88.0
       }
     },
     "use_cases": []
@@ -18951,7 +18996,7 @@
     "released": "2026-11-05",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 142.0
+        "hf_trending": 149.0
       }
     },
     "use_cases": []
@@ -19192,7 +19237,7 @@
         "finance_and_accounting": 35.0,
         "intelligence": 23.0,
         "legal": 31.0,
-        "output_tps": 107.0,
+        "output_tps": 106.0,
         "strategy_and_ops": 39.0
       }
     },
@@ -19600,7 +19645,7 @@
         "healthcare_and_medical": 9.0,
         "intelligence": 4.0,
         "legal": 12.0,
-        "output_tps": 134.0,
+        "output_tps": 135.0,
         "strategy_and_ops": 7.0
       }
     },
@@ -19624,7 +19669,7 @@
     "released": "2026-03-16",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 129.0
+        "output_tps": 130.0
       }
     },
     "use_cases": []
@@ -19903,6 +19948,37 @@
     ]
   },
   {
+    "avoid_for": [],
+    "best_at": [
+      "cost_efficiency"
+    ],
+    "context_window": null,
+    "first_seen": "2026-12-08",
+    "id": "muse-ember-1-1",
+    "links": {
+      "artificial-analysis": "https://artificialanalysis.ai/models/muse-ember-1-1"
+    },
+    "modalities": [],
+    "name": "Muse Ember 1.1 (Max)",
+    "open_weights": false,
+    "price_in": 0.07,
+    "price_out": 0.35,
+    "provider": "Meta",
+    "released": "2026-12-08",
+    "scores": {
+      "artificial-analysis": {
+        "economics": 44.0,
+        "engineering": 46.0,
+        "finance_and_accounting": 47.0,
+        "intelligence": 41.0,
+        "legal": 40.0,
+        "output_tps": 368.0,
+        "strategy_and_ops": 52.0
+      }
+    },
+    "use_cases": []
+  },
+  {
     "avoid_for": [
       "Top-tier reasoning; intelligence is 34.2 versus 44 for the frontier models listed",
       "Expecting a speed ranking: it left the speed category today"
@@ -19960,7 +20036,7 @@
         "finance_and_accounting": 10.0,
         "intelligence": 6.0,
         "legal": 13.0,
-        "output_tps": 87.0,
+        "output_tps": 83.0,
         "strategy_and_ops": 10.0
       }
     },
@@ -20217,7 +20293,7 @@
         "healthcare_and_medical": 39.0,
         "intelligence": 25.0,
         "legal": 40.0,
-        "output_tps": 215.0,
+        "output_tps": 210.0,
         "strategy_and_ops": 43.0
       }
     },
@@ -20261,7 +20337,7 @@
         "healthcare_and_medical": 49.0,
         "intelligence": 44.0,
         "legal": 47.0,
-        "output_tps": 85.0,
+        "output_tps": 84.0,
         "strategy_and_ops": 54.0
       }
     },
@@ -20332,7 +20408,7 @@
         "finance_and_accounting": 50.0,
         "intelligence": 41.0,
         "legal": 46.0,
-        "output_tps": 84.0,
+        "output_tps": 86.0,
         "strategy_and_ops": 54.0
       }
     },
@@ -20566,7 +20642,7 @@
         "healthcare_and_medical": 21.0,
         "intelligence": 14.0,
         "legal": 25.0,
-        "output_tps": 331.0,
+        "output_tps": 332.0,
         "strategy_and_ops": 22.0
       }
     },
@@ -20787,7 +20863,7 @@
         "healthcare_and_medical": 6.0,
         "intelligence": 3.0,
         "legal": 8.0,
-        "output_tps": 266.0,
+        "output_tps": 259.0,
         "strategy_and_ops": 6.0
       }
     },
@@ -20811,7 +20887,7 @@
     "released": "2025-10-29",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 111.0
+        "output_tps": 112.0
       }
     },
     "use_cases": []
@@ -20857,7 +20933,7 @@
     "released": "2025-10-29",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 137.0
+        "output_tps": 138.0
       }
     },
     "use_cases": []
@@ -20880,7 +20956,7 @@
     "released": "2025-10-29",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 143.0
+        "output_tps": 144.0
       }
     },
     "use_cases": []
@@ -20983,7 +21059,7 @@
     "released": "2025-11-27",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 92.0
+        "output_tps": 91.0
       }
     },
     "use_cases": []
@@ -21251,7 +21327,7 @@
     "released": "2025-12-15",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 178.0
+        "output_tps": 179.0
       }
     },
     "use_cases": []
@@ -21274,7 +21350,7 @@
     "released": "2025-12-15",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 183.0
+        "output_tps": 181.0
       }
     },
     "use_cases": []
@@ -21359,7 +21435,7 @@
         "healthcare_and_medical": 18.0,
         "intelligence": 12.0,
         "legal": 23.0,
-        "output_tps": 169.0,
+        "output_tps": 167.0,
         "strategy_and_ops": 15.0
       }
     },
@@ -21555,7 +21631,7 @@
     "released": "2025-04-16",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 126.0
+        "output_tps": 124.0
       }
     },
     "use_cases": []
@@ -21882,7 +21958,7 @@
     "released": "2026-08-31",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 113.5
+        "hf_trending": 114.0
       }
     },
     "use_cases": [
@@ -22271,7 +22347,7 @@
         "finance_and_accounting": 31.0,
         "intelligence": 23.0,
         "legal": 26.0,
-        "output_tps": 132.0,
+        "output_tps": 134.0,
         "strategy_and_ops": 39.0
       }
     },
@@ -23177,7 +23253,7 @@
     "released": "2026-02-24",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 114.0
+        "output_tps": 113.0
       }
     },
     "use_cases": []
@@ -23457,7 +23533,7 @@
     "released": "2026-03-02",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 86.0
+        "output_tps": 85.0
       }
     },
     "use_cases": []
@@ -23480,7 +23556,7 @@
     "released": "2026-03-02",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 136.0
+        "output_tps": 135.0
       }
     },
     "use_cases": []
@@ -23939,7 +24015,7 @@
         "strategy_and_ops": 39.0
       },
       "huggingface-models": {
-        "hf_trending": 86.5
+        "hf_trending": 80.0
       }
     },
     "use_cases": [
@@ -24218,7 +24294,7 @@
         "healthcare_and_medical": 36.0,
         "intelligence": 28.0,
         "legal": 35.0,
-        "output_tps": 95.0,
+        "output_tps": 96.0,
         "strategy_and_ops": 44.0
       },
       "huggingface-models": {
@@ -24536,7 +24612,7 @@
     "released": "2026-02-03",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 61.0
+        "output_tps": 60.0
       }
     },
     "use_cases": []
@@ -24703,7 +24779,7 @@
     "released": "2025-09-22",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 84.0
+        "output_tps": 85.0
       }
     },
     "use_cases": []
@@ -24923,9 +24999,7 @@
       "Hard reasoning: intelligence score is 25",
       "Engineering tasks that need top accuracy (32)"
     ],
-    "best_at": [
-      "cost_efficiency"
-    ],
+    "best_at": [],
     "context_window": 1048576,
     "first_seen": "2026-12-04",
     "id": "qwen4-35b-a3b",
@@ -24953,11 +25027,11 @@
         "healthcare_and_medical": 34.0,
         "intelligence": 25.0,
         "legal": 35.0,
-        "output_tps": 201.0,
+        "output_tps": 198.0,
         "strategy_and_ops": 44.0
       },
       "huggingface-models": {
-        "hf_trending": 5785.0
+        "hf_trending": 5871.0
       }
     },
     "use_cases": [
@@ -24988,7 +25062,7 @@
     "released": "2026-12-04",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 210.5
+        "hf_trending": 217.5
       }
     },
     "use_cases": [
@@ -25017,7 +25091,7 @@
     "released": "2026-12-04",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 135.1
+        "hf_trending": 98.0
       }
     },
     "use_cases": [
@@ -25045,7 +25119,7 @@
     "released": "2026-12-04",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 179.2
+        "hf_trending": 188.29999999999998
       }
     },
     "use_cases": [
@@ -25102,7 +25176,7 @@
     "released": "2026-12-03",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 216.0
+        "hf_trending": 217.5
       }
     },
     "use_cases": [
@@ -25129,7 +25203,7 @@
     "released": "2026-12-03",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 2223.0
+        "hf_trending": 2277.0
       }
     },
     "use_cases": [
@@ -25157,7 +25231,7 @@
     "released": "2026-12-05",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 737.0
+        "hf_trending": 783.0
       }
     },
     "use_cases": [
@@ -25185,7 +25259,7 @@
     "released": "2026-12-06",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 72.1
+        "hf_trending": 74.19999999999999
       }
     },
     "use_cases": [
@@ -25214,7 +25288,7 @@
     "released": "2026-12-04",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 129.0
+        "hf_trending": 137.0
       }
     },
     "use_cases": [
@@ -25273,7 +25347,7 @@
     "released": "2026-12-04",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 190.39999999999998
+        "hf_trending": 139.0
       }
     },
     "use_cases": [
@@ -25331,7 +25405,7 @@
     "released": "2026-12-04",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 157.5
+        "hf_trending": 160.5
       }
     },
     "use_cases": [
@@ -25360,7 +25434,7 @@
     "released": "2026-12-04",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 200.89999999999998
+        "hf_trending": 212.79999999999998
       }
     },
     "use_cases": [
@@ -25389,7 +25463,7 @@
     "released": "2026-12-04",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 80.0
+        "hf_trending": 80.5
       }
     },
     "use_cases": [
@@ -25429,7 +25503,7 @@
         "healthcare_and_medical": 48.0,
         "intelligence": 43.0,
         "legal": 50.0,
-        "output_tps": 91.0,
+        "output_tps": 92.0,
         "strategy_and_ops": 57.0
       }
     },
@@ -25554,7 +25628,7 @@
         "healthcare_and_medical": 31.0,
         "intelligence": 18.0,
         "legal": 28.0,
-        "output_tps": 369.0,
+        "output_tps": 372.0,
         "strategy_and_ops": 34.0
       }
     },
@@ -25627,7 +25701,7 @@
     "released": "2025-03-10",
     "scores": {
       "artificial-analysis": {
-        "output_tps": 74.0
+        "output_tps": 78.0
       }
     },
     "use_cases": []
@@ -26608,7 +26682,7 @@
         "healthcare_and_medical": 47.0,
         "intelligence": 40.0,
         "legal": 47.0,
-        "output_tps": 115.0,
+        "output_tps": 116.0,
         "strategy_and_ops": 53.0
       }
     },
@@ -26797,7 +26871,7 @@
         "finance_and_accounting": 30.0,
         "intelligence": 24.0,
         "legal": 25.0,
-        "output_tps": 152.0,
+        "output_tps": 151.0,
         "strategy_and_ops": 42.0
       }
     },
@@ -26850,7 +26924,7 @@
     "released": "2026-11-24",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 123.0
+        "hf_trending": 113.0
       }
     },
     "use_cases": [
@@ -27111,7 +27185,7 @@
     "released": "2026-11-25",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 700.5
+        "hf_trending": 647.0
       }
     },
     "use_cases": [
