@@ -11,14 +11,15 @@
       "model_id": "qwen4-35b-a3b"
     }
   ],
-  "day": "2026-12-08",
+  "day": "2026-12-09",
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
   "new_models": [
     "cadence-9b",
     "gemini-nano-banana-3",
-    "muse-ember-1-1"
+    "muse-ember-1-1",
+    "qwen4-35b-a3b-cyber-gguf"
   ],
   "people_work": [
     {
@@ -128,14 +129,170 @@
       "published": "2026-12-07T17:55:05Z",
       "title": "Active in erkamyaman/capacitor-foldable",
       "url": "https://github.com/erkamyaman/capacitor-foldable"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-09T06:08:18Z",
+      "title": "Active in omdsh-dev/DSH-better-sidebar",
+      "url": "https://github.com/omdsh-dev/DSH-better-sidebar"
+    },
+    {
+      "person_id": "jesse-vincent",
+      "published": "2026-12-09T05:55:07Z",
+      "title": "Active in crosspoint-reader/crosspoint-reader",
+      "url": "https://github.com/crosspoint-reader/crosspoint-reader"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-09T05:26:28Z",
+      "title": "Active in nortikin/sverchok",
+      "url": "https://github.com/nortikin/sverchok"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-09T05:12:06Z",
+      "title": "Active in errhythm/ccswap",
+      "url": "https://github.com/errhythm/ccswap"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-09T04:43:08Z",
+      "title": "Active in Freika/dawarich",
+      "url": "https://github.com/Freika/dawarich"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-09T04:01:29Z",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-08T23:58:28Z",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-08T22:38:00Z",
+      "title": "Earshot: speech to text that stays on your device",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-08T20:52:13Z",
+      "title": "Active in mvanhorn/SkillEvaluator",
+      "url": "https://github.com/mvanhorn/SkillEvaluator"
+    },
+    {
+      "person_id": "alesha-pro",
+      "published": "2026-12-08T19:26:05Z",
+      "title": "Active in Vistawizard/llm.asm",
+      "url": "https://github.com/Vistawizard/llm.asm"
+    },
+    {
+      "person_id": "wrong-nebula",
+      "published": "2026-12-08T17:49:07Z",
+      "title": "Active in wrong-nebula/snow3d",
+      "url": "https://github.com/wrong-nebula/snow3d"
+    },
+    {
+      "person_id": "wrong-nebula",
+      "published": "2026-12-08T17:11:49Z",
+      "title": "Active in wrong-nebula/fastlibjpeg",
+      "url": "https://github.com/wrong-nebula/fastlibjpeg"
+    },
+    {
+      "person_id": "wrong-nebula",
+      "published": "2026-12-08T06:25:09Z",
+      "title": "Active in thebestbradley/forma",
+      "url": "https://github.com/thebestbradley/forma"
+    },
+    {
+      "person_id": "wrong-nebula",
+      "published": "2026-12-08T05:52:35Z",
+      "title": "Active in morelandjo/forma",
+      "url": "https://github.com/morelandjo/forma"
+    },
+    {
+      "person_id": "alchaincyf",
+      "published": "2026-12-08T04:46:06Z",
+      "title": "Active in alchaincyf/antigravity-orange-book",
+      "url": "https://github.com/alchaincyf/antigravity-orange-book"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-08T04:34:40Z",
+      "title": "Active in mvanhorn/strix",
+      "url": "https://github.com/mvanhorn/strix"
+    },
+    {
+      "person_id": "wrong-nebula",
+      "published": "2026-12-08T04:02:09Z",
+      "title": "Active in wrong-nebula/wrong-nebula",
+      "url": "https://github.com/wrong-nebula/wrong-nebula"
+    },
+    {
+      "person_id": "alchaincyf",
+      "published": "2026-12-08T04:00:33Z",
+      "title": "Active in alchaincyf/openclaw-orange-book",
+      "url": "https://github.com/alchaincyf/openclaw-orange-book"
+    },
+    {
+      "person_id": "alchaincyf",
+      "published": "2026-12-08T04:00:19Z",
+      "title": "Active in alchaincyf/seedance-skill",
+      "url": "https://github.com/alchaincyf/seedance-skill"
+    },
+    {
+      "person_id": "alchaincyf",
+      "published": "2026-12-08T03:59:56Z",
+      "title": "Active in alchaincyf/obsidian-ai-orange-book",
+      "url": "https://github.com/alchaincyf/obsidian-ai-orange-book"
+    },
+    {
+      "person_id": "alchaincyf",
+      "published": "2026-12-08T03:59:50Z",
+      "title": "Active in alchaincyf/deepseek-harness-orange-book",
+      "url": "https://github.com/alchaincyf/deepseek-harness-orange-book"
+    },
+    {
+      "person_id": "alchaincyf",
+      "published": "2026-12-08T03:59:44Z",
+      "title": "Active in alchaincyf/loop-engineering-orange-book",
+      "url": "https://github.com/alchaincyf/loop-engineering-orange-book"
+    },
+    {
+      "person_id": "alchaincyf",
+      "published": "2026-12-08T03:59:27Z",
+      "title": "Active in alchaincyf/claude-code-source-analysis-orange-book",
+      "url": "https://github.com/alchaincyf/claude-code-source-analysis-orange-book"
+    },
+    {
+      "person_id": "alchaincyf",
+      "published": "2026-12-08T03:58:27Z",
+      "title": "Active in alchaincyf/huashu-excel",
+      "url": "https://github.com/alchaincyf/huashu-excel"
+    },
+    {
+      "person_id": "alchaincyf",
+      "published": "2026-12-08T03:58:12Z",
+      "title": "Active in alchaincyf/huashu-mac-use",
+      "url": "https://github.com/alchaincyf/huashu-mac-use"
+    },
+    {
+      "person_id": "wrong-nebula",
+      "published": "2026-12-08T03:56:10Z",
+      "title": "Active in oliverknight2/sculta",
+      "url": "https://github.com/oliverknight2/sculta"
     }
   ],
   "promoted": [],
   "rising": {
     "agent": [
       "d98472028de2b0d2",
-      "e327d0bf7b2bd2db",
       "5a5425d0a25e4649",
+      "e327d0bf7b2bd2db",
       "8f4aa0deafacda07",
       "9a2d977585a641d4",
       "3400785e003329cf",
@@ -145,6 +302,7 @@
       "33e2797ed5541024"
     ],
     "mcp": [
+      "5c40fc23dadff015",
       "84cf252ee074958d",
       "9a7d8b0d2ebe82f1",
       "a9c70316e86a1bd3",
@@ -153,27 +311,26 @@
       "0751f3e8077b6475",
       "6beb896b04ed860a",
       "fb6d5750c4059b27",
-      "495cb1fb98d6ac6a",
-      "80175b4be7a8281f"
+      "495cb1fb98d6ac6a"
     ],
     "repo": [
       "a8957376c9b4a00f",
-      "1a32b15ab864b13e",
-      "e204919d55639b1d",
-      "68eaf2d5c550b330",
       "9e60e4b04a0ec494",
+      "7c1b1efc03e2ab42",
       "8129f68e260304e7",
       "a519f60a21707bce",
+      "68eaf2d5c550b330",
+      "13935a87102cd763",
+      "8b4b8bbecfaf4cae",
       "d4ffde521bcdb806",
-      "7c1b1efc03e2ab42",
       "91b0d57339c90199"
     ],
     "skill": [
       "92705331275526a8",
       "dbd5adafc4073948",
-      "14f321c495182c59",
-      "fa4361846156ed46",
       "c9baa337d843cc05",
+      "fa4361846156ed46",
+      "14f321c495182c59",
       "01e478ba125afa0c",
       "8898dc1fb352feb7",
       "e331123fcba6ff57",
@@ -194,15 +351,15 @@
     "6652f09148e545f9"
   ],
   "top_papers": [
-    "9ccc705138b7139f",
-    "dcfcaabde7b444af",
-    "dcd5cf6e40d99849",
-    "65bdf347141fb30c",
-    "7f110cc7af109fd6",
-    "9e32ff95a6a88d36",
-    "0c68acc7432891cd",
-    "c7aeeb9ef64795f2",
-    "e3bb89076d3e26c6",
-    "9eabfcf242b7d778"
+    "5d1c21f2d830b158",
+    "866537f71701c3c7",
+    "11905cffa9806a75",
+    "152e8fcdfd820291",
+    "dd32cc42d15ab615",
+    "0a9233d939a5a1cf",
+    "b6c117968a3e4fe7",
+    "7022f6f19df5e431",
+    "e92b1c34c878199f",
+    "0a5038fa93a499e9"
   ]
 }
