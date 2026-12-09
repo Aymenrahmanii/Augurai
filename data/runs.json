@@ -1558,5 +1558,31 @@
       "jobs-adzuna"
     ],
     "started": "2026-12-09T06:18:37.412641Z"
+  },
+  {
+    "briefing_written": true,
+    "enrichment": "failed",
+    "enrichment_note": "Claude step did not produce output",
+    "id": "2026-12-09T18:20:03.898598+00:00",
+    "mode": "morning",
+    "sources_failed": [],
+    "sources_ok": [
+      "openrouter",
+      "huggingface-models",
+      "artificial-analysis",
+      "github-repos",
+      "github-skills",
+      "mcp-registry",
+      "hackernews",
+      "feeds",
+      "hf-papers",
+      "github-people",
+      "jobs-hn",
+      "jobs-remoteok"
+    ],
+    "sources_skipped": [
+      "jobs-adzuna"
+    ],
+    "started": "2026-12-09T18:20:03.898598Z"
   }
 ]
