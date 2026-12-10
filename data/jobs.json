@@ -28,13 +28,13 @@
   {
     "id": "global-jobs-hn-2026-12",
     "keyword_counts": {
-      "LLM": 22,
+      "LLM": 24,
       "LangChain": 1,
-      "MCP": 9,
+      "MCP": 10,
       "MLOps": 2,
       "PyTorch": 3,
       "RAG": 4,
-      "agents": 39,
+      "agents": 43,
       "evals": 10,
       "fine-tuning": 1,
       "vector database": 0
@@ -42,14 +42,14 @@
     "market": "global",
     "month": "2026-12",
     "notable_roles": [
-      "seeking work | remote (cet / utc+1) | async-first",
-      "machina | software engineer | san francisco, ca | onsite | full-time | https://machina.how/hiring",
-      "netbird | senior/staff software engineers (backend, networking, frontend w/ design background), technical support engine",
-      "seeking work | 100% remote (gmt+3) | async-first",
-      "hi james,"
+      "albert | remote, almost anywhere | new grads who’ve shipped ai features (max 2 years out of school) + principal/distingu",
+      "footprint | onefootprint.com | san francisco, ca (onsite, presidio office)",
+      "taskdesk | software engineer, student software engineer (part-time), open source developer advocate (part-time) | remote",
+      "stealth ai agents startup (brazil) | technical co-founder | remote | equity + r$ 30,000 (~us$ 5,280) contest prize | htt",
+      "mlt business consulting | commission-only closer / setter | remote (worldwide) | commission only, 40% per sale"
     ],
     "source": "jobs-hn",
-    "total_posts": 203
+    "total_posts": 212
   },
   {
     "id": "global-jobs-remoteok-2026-11",
@@ -80,13 +80,13 @@
   {
     "id": "global-jobs-remoteok-2026-12",
     "keyword_counts": {
-      "LLM": 1,
+      "LLM": 2,
       "LangChain": 0,
       "MCP": 0,
-      "MLOps": 0,
+      "MLOps": 1,
       "PyTorch": 0,
       "RAG": 0,
-      "agents": 8,
+      "agents": 10,
       "evals": 0,
       "fine-tuning": 0,
       "vector database": 0
@@ -94,11 +94,11 @@
     "market": "global",
     "month": "2026-12",
     "notable_roles": [
-      "director of partner engagement",
-      "compliance analyst licensing & records",
-      "people & organizational researcher",
-      "partnerships manager",
-      "head of design growth"
+      "senior platform engineer, postgres branching",
+      "senior detection engineer",
+      "senior product engineer",
+      "seo content manager (contract)",
+      "field marketing associate"
     ],
     "source": "jobs-remoteok",
     "total_posts": 100
