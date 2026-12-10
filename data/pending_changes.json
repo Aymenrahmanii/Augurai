@@ -1,13 +1,212 @@
 {
   "benchmark_moves": [],
-  "day": "2026-12-09",
+  "day": "2026-12-10",
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
-  "new_models": [],
-  "people_work": [],
-  "promoted": [],
-  "rising": {},
-  "top_hn": [],
-  "top_papers": []
+  "new_models": [
+    "minimax-m4-high",
+    "minimax-m4-low",
+    "minimax-m4-medium",
+    "minimax-m4-xhigh"
+  ],
+  "people_work": [
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-10T00:26:15Z",
+      "title": "Active in mvanhorn/ccswap",
+      "url": "https://github.com/mvanhorn/ccswap"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-09T22:58:54Z",
+      "title": "Released datasette/datasette-llama-server-mac",
+      "url": "https://github.com/datasette/datasette-llama-server-mac"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-09T22:49:53Z",
+      "title": "Released datasette/datasette-llama-server",
+      "url": "https://github.com/datasette/datasette-llama-server"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-09T22:45:17Z",
+      "title": "Active in datasette/datasette-agent",
+      "url": "https://github.com/datasette/datasette-agent"
+    },
+    {
+      "person_id": "KKKKhazix",
+      "published": "2026-12-09T21:43:54Z",
+      "title": "Released KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-09T15:00:27Z",
+      "title": "Active in jakezwang/rust-anything",
+      "url": "https://github.com/jakezwang/rust-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-09T14:56:34Z",
+      "title": "Active in rjaysolamo/rust-anything",
+      "url": "https://github.com/rjaysolamo/rust-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-09T09:37:28Z",
+      "title": "Active in Slayerp1/unslop-anything",
+      "url": "https://github.com/Slayerp1/unslop-anything"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-09T08:22:24Z",
+      "title": "Active in Rontaro/phonebox-1",
+      "url": "https://github.com/Rontaro/phonebox-1"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-09T08:18:18Z",
+      "title": "Active in elong365/phonebox",
+      "url": "https://github.com/elong365/phonebox"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-09T08:13:33Z",
+      "title": "Active in Pacoaldev/phonebox",
+      "url": "https://github.com/Pacoaldev/phonebox"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-09T07:22:48Z",
+      "title": "Active in erkamyaman/ngmd",
+      "url": "https://github.com/erkamyaman/ngmd"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-09T06:40:47Z",
+      "title": "Active in m3lonxd/rust-anything",
+      "url": "https://github.com/m3lonxd/rust-anything"
+    },
+    {
+      "person_id": "kubai087",
+      "published": "2026-12-09T06:20:08Z",
+      "title": "Active in kubai087/demo-soundtrack",
+      "url": "https://github.com/kubai087/demo-soundtrack"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-09T06:10:37Z",
+      "title": "Active in 2648782102/safe-anything",
+      "url": "https://github.com/2648782102/safe-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-09T06:05:44Z",
+      "title": "Active in ege-arhan/safe-anything",
+      "url": "https://github.com/ege-arhan/safe-anything"
+    },
+    {
+      "person_id": "wrong-nebula",
+      "published": "2026-12-08T18:00:20Z",
+      "title": "Active in wrong-nebula/texelatlas",
+      "url": "https://github.com/wrong-nebula/texelatlas"
+    },
+    {
+      "person_id": "wrong-nebula",
+      "published": "2026-12-08T13:57:47Z",
+      "title": "Active in HEOJUNFO/sculta",
+      "url": "https://github.com/HEOJUNFO/sculta"
+    },
+    {
+      "person_id": "alchaincyf",
+      "published": "2026-12-08T09:09:04Z",
+      "title": "Active in alchaincyf/huashu-chrome",
+      "url": "https://github.com/alchaincyf/huashu-chrome"
+    },
+    {
+      "person_id": "shreya-shankar",
+      "published": "2026-12-06T20:41:00Z",
+      "title": "Open-sourced ai-evals-course/autopsy",
+      "url": "https://github.com/ai-evals-course/autopsy"
+    }
+  ],
+  "promoted": [
+    "aporiafox"
+  ],
+  "rising": {
+    "agent": [
+      "5a5425d0a25e4649",
+      "e327d0bf7b2bd2db",
+      "8f4aa0deafacda07",
+      "9a2d977585a641d4",
+      "3400785e003329cf",
+      "6a4b5293d1c35a53",
+      "4e3134df7e809adb",
+      "33e2797ed5541024",
+      "e74fcf9259b4f324",
+      "799ef6f3056a2456"
+    ],
+    "mcp": [
+      "5c40fc23dadff015",
+      "a0a61970f98a19ca",
+      "84cf252ee074958d",
+      "9a7d8b0d2ebe82f1",
+      "a9c70316e86a1bd3",
+      "f3cb16c39872cffa",
+      "fabad0b471d06cbd",
+      "0751f3e8077b6475",
+      "6beb896b04ed860a",
+      "fb6d5750c4059b27"
+    ],
+    "repo": [
+      "a8957376c9b4a00f",
+      "d930445f967b9849",
+      "7c1b1efc03e2ab42",
+      "8129f68e260304e7",
+      "a519f60a21707bce",
+      "13935a87102cd763",
+      "8b4b8bbecfaf4cae",
+      "68eaf2d5c550b330",
+      "d4ffde521bcdb806",
+      "092c9d192b3ce9ed"
+    ],
+    "skill": [
+      "92705331275526a8",
+      "c9baa337d843cc05",
+      "dbd5adafc4073948",
+      "fa4361846156ed46",
+      "01e478ba125afa0c",
+      "8898dc1fb352feb7",
+      "14f321c495182c59",
+      "e331123fcba6ff57",
+      "10ba719313a0c835",
+      "db09b457282c5683"
+    ]
+  },
+  "top_hn": [
+    "8f12ca9df6ca5059",
+    "fe0f0e23c00a3b98",
+    "067366d28532ac7c",
+    "52478eb1a864ece1",
+    "9f74e3dad3cac5c3",
+    "a7f727232ceb3e30",
+    "c76ae3362f178d35",
+    "3e15a11ee04d484a",
+    "95090c9e725edaf8",
+    "86eb71a1d8c1e5ce"
+  ],
+  "top_papers": [
+    "6b088646dc80efa2",
+    "cbbf4da31c0ef8eb",
+    "0a9233d939a5a1cf",
+    "5d1c21f2d830b158",
+    "866537f71701c3c7",
+    "f59d2a2a2a59a397",
+    "dd32cc42d15ab615",
+    "152e8fcdfd820291",
+    "7022f6f19df5e431",
+    "47b5e902c3f5971a"
+  ]
 }
