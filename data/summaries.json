@@ -8,6 +8,10 @@
     "text": "An MCP server offering pay-per-call x402 tools for a locale cluster, paid in USDC with no API keys."
   },
   {
+    "id": "00ada58e37446d07",
+    "text": "MCP server exposing web and AI traffic analytics, revenue attribution and Search Console SEO data through 41 tools for agents."
+  },
+  {
     "id": "0131b89b3075d16b",
     "text": "An agent-based video studio that deconstructs scripts, replicates their structure, and exports editable projects and costed variants."
   },
@@ -90,6 +94,10 @@
   {
     "id": "08bbe111dca6be09",
     "text": "An MCP directory of merchants accepting agentic payments over Lightning, L402, BOLT12 and USDT, with search, verify and pay functions."
+  },
+  {
+    "id": "092c9d192b3ce9ed",
+    "text": "NVlabs/nanolize is a tool for reducing a repository to a smaller version with about half the code while preserving selected behaviours."
   },
   {
     "id": "095539c5813d82cb",
@@ -204,6 +212,10 @@
     "text": "Recent activity in alchaincyf/huashu-bird-sticker; no further detail was provided."
   },
   {
+    "id": "1715c39d246f16cf",
+    "text": "MiDiVLA pretrains vision-language-action models by learning multi-scale decoupled latent actions from unlabeled Internet videos, reducing reliance on teleoperated trajectories."
+  },
+  {
     "id": "193b0984a93575cd",
     "text": "Proposes planning object motion before generating pixels in image-to-video models, because current models produce realistic frames with wrong motion (for example slow falls on PisaBench)."
   },
@@ -276,6 +288,10 @@
     "text": "Hacker News is discussing a report that Mistral raised €3B. The input has no further detail."
   },
   {
+    "id": "23d9176a6c43fdde",
+    "text": "Studies latent knowledge in large foundation models, meaning information they learned but do not always express reliably, such as factual recall breaking when a question is rephrased."
+  },
+  {
     "id": "244d2e2d102af837",
     "text": "A set of agents for SaaS growth chores: new-term radar, keyword-to-site discovery, competitor backlinks, directory submissions and a social analysis pack. It works with Claude Code, Codex and several other agents."
   },
@@ -286,6 +302,10 @@
   {
     "id": "2519b65e4dae2378",
     "text": "A free, open-source local file launcher that searches documents, code and screenshots using OCR and semantic search, with MCP access for agents."
+  },
+  {
+    "id": "274d9af97cd7da89",
+    "text": "PyRUA-Coder 1.0 is a robot-use agent that uses code-based rather than text-based action representation, aiming to combine real-time execution with open-world generalization."
   },
   {
     "id": "284a8b8a895b029a",
@@ -328,6 +348,10 @@
     "text": "DyLoMo-DiT proposes dynamic looped mixture-of-experts diffusion transformers. The aim is to cut the parameter storage that MoE variants still need."
   },
   {
+    "id": "2f727dd0be8d4a26",
+    "text": "Qwen-SVG proposes unified vision-language-audio generation through a pure code representation instead of compressing visual and acoustic signals separately."
+  },
+  {
     "id": "302755d56c3e0872",
     "text": "Recent activity in alchaincyf/nuwa-skill; no further detail was provided."
   },
@@ -362,6 +386,10 @@
   {
     "id": "35a09eb51a8730a1",
     "text": "Hacker News is discussing Nvdriver, a clean-room open-source Rust Linux kernel driver for Nvidia GPUs."
+  },
+  {
+    "id": "367271d1332f4e26",
+    "text": "MCP server for global sanctions screening, corporate registries and beneficial ownership, offering a six-source company dossier for KYB checks."
   },
   {
     "id": "380aaa433b99dcc7",
@@ -414,6 +442,10 @@
   {
     "id": "3ca74cf96ba64fd7",
     "text": "datasette-llm 0.3a0 adds a manage-llm-models permission. Users with it can set the default model per purpose and allow or block models at /-/llm, with a change history stored in Datasette's internal database."
+  },
+  {
+    "id": "3e15a11ee04d484a",
+    "text": "Hacker News discussion of a response to Donald Knuth's lecture 'Claude and The Art of Computer Programming'."
   },
   {
     "id": "3e6b13f898f63172",
@@ -492,6 +524,10 @@
     "text": "EasySwitch lets streaming avatars switch between reference subjects and reproduce them faithfully when revisited, for uses like e-commerce advertising."
   },
   {
+    "id": "4ca305deafd761e5",
+    "text": "Trail of Bits reported critical vulnerabilities in the orjson JSON library and could not get the maintainer to ship a patch. Simon Willison advises removing it or switching to the meteorjson fork if you parse untrusted JSON, and checking dependents such as vLLM, AutoGPT, Streamlit and DSPy."
+  },
+  {
     "id": "4cea9c3438543d37",
     "text": "An MCP server that tracks brand mentions, citations and competitor visibility across ChatGPT, Gemini, Perplexity and similar assistants."
   },
@@ -560,6 +596,10 @@
     "text": "Hacker News thread on post-quantum WireGuard, WireGuard v2 and ongoing AI-assisted discoveries. The feed gave only the title."
   },
   {
+    "id": "56a49036109c7ae4",
+    "text": "Hacker News discussion questioning whether Dario Amodei backs the TRACE Act and what it would mean for open LLMs."
+  },
+  {
     "id": "58d1747af8d3cb55",
     "text": "CodingDINO represents images and videos as executable code, using agentic reinforcement learning. The aim is to make appearance, geometry and temporal dynamics explicit in the same medium LLMs use to solve tasks."
   },
@@ -570,6 +610,10 @@
   {
     "id": "5b692648d95a7e00",
     "text": "Recent activity in the JuneYaooo/medical-jev-train repository; no description was given."
+  },
+  {
+    "id": "5c40fc23dadff015",
+    "text": "MCP server that rewrites academic text and DOCX/HWPX files in the user's own writing style and shows AI-detection results before and after."
   },
   {
     "id": "5c77c8b3affe173f",
@@ -688,6 +732,10 @@
     "text": "Recent activity in the mattpocock/skills repository; no further detail was provided."
   },
   {
+    "id": "7770b59772f6d6ed",
+    "text": "MIT-licensed pytrends alternative for agents, available as CLI and MCP. It estimates daily search volume calibrated against 59 Google Ads anchors."
+  },
+  {
     "id": "77e0a0e89a0e9524",
     "text": "EgoCaptioner targets fine-grained egocentric video captioning, addressing missed brief actions, wrong ordering and misread wearer motion in current MLLMs."
   },
@@ -704,6 +752,14 @@
     "text": "Provides iOS simulators for AI agents on Linux, as the agent layer for x86Sim."
   },
   {
+    "id": "791be3e0a3506658",
+    "text": "Object Anchor addresses instance-centric generative video rendering, where coarse 3D renderings are turned into photorealistic video. It aims to tie objects to explicit correspondence rather than only conditioning on where they appear."
+  },
+  {
+    "id": "7952a47afb6105de",
+    "text": "Hacker News thread about GitHub Sponsors taking a $1k fee on a $1k donation."
+  },
+  {
     "id": "79680f2490d690a7",
     "text": "Recent activity in cathrynlavery/yap-studio; no further detail was provided."
   },
@@ -714,6 +770,10 @@
   {
     "id": "79b8f27116994616",
     "text": "This paper tries to transfer image-editing capabilities to video editors without collecting new paired source and edited videos."
+  },
+  {
+    "id": "7b9c5c8b7e8080b7",
+    "text": "Survey of 3D coding, which represents spatial and dynamic content as executable programs rather than meshes or splats so it stays editable, simulatable and manufacturable. Covers representations, methods, benchmarks and applications."
   },
   {
     "id": "7c1b1efc03e2ab42",
@@ -800,6 +860,10 @@
     "text": "AnyFlow 2.0 is a distillation method for few-step video diffusion models. It targets the loss of diversity seen in the earlier AnyFlow joint trajectory and distribution distillation."
   },
   {
+    "id": "8753a3875386d64c",
+    "text": "MCP server giving agents access to a backlink graph of 1.66B edges, competitor link-gap analysis, 250M+ subdomains and organic traffic data."
+  },
+  {
     "id": "87ea9f6b57b108f2",
     "text": "A Hacker News item reports that Goldman Sachs is pulling Claude Code from its bankers and traders. The feed gives only the headline."
   },
@@ -826,6 +890,14 @@
   {
     "id": "8cc270b184708c4b",
     "text": "Simon Willison had Claude Fable 5.2 build a page showing every way an HTML select box can be styled, so he could screenshot it in desktop and mobile browsers. He settled on a CSS recipe using appearance: none, a thin border, rounded corners and an inline SVG arrow."
+  },
+  {
+    "id": "8cfcb627dfb8ccb6",
+    "text": "sqlite-utils 4.3 adds a --record (-R) flag so create-table and add-column write the change to a migrations.py file instead of applying it. Running sqlite-utils migrate then applies the recorded migrations to a database."
+  },
+  {
+    "id": "8d7e6c01585350c6",
+    "text": "Advent Day 10 video on sqlite-utils migrations, which were added in version 4 and now have CLI commands for creating them in 4.3. Changes are recorded in a migrations.py file that can be applied to other copies of the same database."
   },
   {
     "id": "8db25d470a205cd7",
@@ -944,6 +1016,10 @@
     "text": "An MCP server that returns fixed all-in prices for transfers, chauffeur, car hire and tours across Africa, with a booking link."
   },
   {
+    "id": "9b852a11d62baa7c",
+    "text": "MCP server for generating marketing content: images, captioned video, voice and music, with Studio editing."
+  },
+  {
     "id": "9c65820108af3eb4",
     "text": "Copanion is an autonomous research agent designed to avoid stagnating in local exploration and to reduce hallucinated or poorly validated findings."
   },
@@ -978,6 +1054,10 @@
   {
     "id": "a02a79030c2a0d11",
     "text": "Kanzo is a self-hosted, sharable kanban board for humans and agents, shipped as a 4.7 MB binary. Its author claims 5 MB of RAM, 3 ms startup and 10 to 60 tokens per agent reply."
+  },
+  {
+    "id": "a0a61970f98a19ca",
+    "text": "MCP server for Dubai off-plan property projects: search, comparison, bedroom pricing, Metro insights and call requests."
   },
   {
     "id": "a238dcdd8d9bf03c",
@@ -1068,6 +1148,10 @@
     "text": "A Rust vulnerability scanner covering XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups."
   },
   {
+    "id": "b169228a1517765d",
+    "text": "MRNote is an AI workspace combining writing, drawing, planning and editing of Word, Excel, PowerPoint and PDF files, built on open-source editors. It grew out of MR Office."
+  },
+  {
     "id": "b1b0a02e118dea12",
     "text": "An MCP server exposing US air conditioner, heat pump and space heater listings with dated store prices and room sizing."
   },
@@ -1138,6 +1222,10 @@
   {
     "id": "c1554ceee74e45d1",
     "text": "Release 0.1a0 of datasette-charts-pie, a plugin adding Pie, Donut, Sunburst and Rose chart types to datasette-charts. The author says he built it mainly to exercise the chart-type plugin API."
+  },
+  {
+    "id": "c42ae781d050f156",
+    "text": "Turns text into vertical 9:16 MP4 video in 100+ styles, with an AI writing each scene as HTML/SVG/WebGL, plus music and English or Vietnamese voice. Exposes MCP, CLI and REST interfaces."
   },
   {
     "id": "c5b9ab69afd6a715",
@@ -1446,6 +1534,10 @@
   {
     "id": "fdd45df45b7d7ead",
     "text": "Presents S-Mind, a method for giving multimodal LLMs spatial intelligence by internalizing multi-view geometry."
+  },
+  {
+    "id": "fdf1f4db825e20e8",
+    "text": "MCP server for comparing TON DEX routes and getting swap quotes. It prepares unsigned transactions for wallet approval."
   },
   {
     "id": "fef43d1d57158a2c",

@@ -171,6 +171,23 @@
     "title": "Keep shareable UI state in the URL fragment"
   },
   {
+    "exercise": "Take a small SQLite file you own and make two schema changes (add a table, add a column). Write them as numbered migration scripts by hand, then apply both to a fresh copy of the database and check that the schemas match.",
+    "first_seen": "2026-12-11",
+    "how_to_apply": "1. When you change a schema or config by hand, write the change as a script or migration file at the same moment. 2. Keep that file in version control. 3. Apply it to other environments by running the file, not by repeating the manual steps. 4. If a tool offers a record flag (sqlite-utils 4.3 has -R), use it so the file is generated as you work.",
+    "id": "record-a-change-as-a-replayable-file-instead-of-applying-it-",
+    "person_id": "simon-willison",
+    "principle": "A change made directly to a database exists only in that one copy, so nobody can reproduce it. If the same change is written to a file as it is made, the file becomes the source of truth and can be reviewed, versioned and replayed on any other copy.",
+    "reinforced_by": [],
+    "related_skill": null,
+    "source_url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+    "tags": [
+      "reproducibility",
+      "databases",
+      "tooling"
+    ],
+    "title": "Record a change as a replayable file instead of applying it once"
+  },
+  {
     "exercise": "Without an AI tool, sketch on paper (or in pseudocode) how you would show live results from a function that only accepts a complete file. Decide the boundary, the window cap, and what happens when a result changes. Then compare with the approach Simon describes.",
     "first_seen": "2026-12-08",
     "how_to_apply": "1. Write down what the model can't do (here: streaming input). 2. Find a natural boundary in the data (pauses, sentence ends, line breaks). 3. Run the model from the last committed boundary to the present, and re-run as the input grows. 4. Set a maximum window so cost and delay stay bounded. 5. Make the UI tolerate corrections to recent output.",
