@@ -1,13 +1,172 @@
 {
   "benchmark_moves": [],
-  "day": "2026-12-11",
+  "day": "2026-12-12",
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
-  "new_models": [],
-  "people_work": [],
+  "new_models": [
+    "nex-n3-flash-preview",
+    "swift-qwen4-35b-a3b"
+  ],
+  "people_work": [
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-12T02:59:13Z",
+      "title": "Active in dadoonet/fscrawler",
+      "url": "https://github.com/dadoonet/fscrawler"
+    },
+    {
+      "person_id": "sherwinvishesh",
+      "published": "2026-12-12T02:40:55Z",
+      "title": "Released sherwinvishesh/Intelligent-Model-Router",
+      "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-12T01:57:56Z",
+      "title": "Active in ardia-browser/ardia",
+      "url": "https://github.com/ardia-browser/ardia"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-12T01:40:15Z",
+      "title": "Active in MHSanaei/3x-ui",
+      "url": "https://github.com/MHSanaei/3x-ui"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-11T23:52:35Z",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-11T22:30:41Z",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+    },
+    {
+      "person_id": "sloemo01",
+      "published": "2026-12-11T21:34:13Z",
+      "title": "Active in calkit/calkit",
+      "url": "https://github.com/calkit/calkit"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-11T21:16:05Z",
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-11T15:33:51Z",
+      "title": "Active in mvanhorn/PrivateBin",
+      "url": "https://github.com/mvanhorn/PrivateBin"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-11T15:24:17Z",
+      "title": "Active in ninedeploy/ninedeploy",
+      "url": "https://github.com/ninedeploy/ninedeploy"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-11T15:18:37Z",
+      "title": "Active in mvanhorn/concord",
+      "url": "https://github.com/mvanhorn/concord"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-11T13:30:46Z",
+      "title": "Active in erkamyaman/rustjx-erkam",
+      "url": "https://github.com/erkamyaman/rustjx-erkam"
+    },
+    {
+      "person_id": "DietrichGebert",
+      "published": "2026-12-10T11:50:17Z",
+      "title": "Active in Vaibhav2824/ponytail",
+      "url": "https://github.com/Vaibhav2824/ponytail"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-10T11:06:18Z",
+      "title": "Active in qinghuanandejiangshi/sleepytoken",
+      "url": "https://github.com/qinghuanandejiangshi/sleepytoken"
+    }
+  ],
   "promoted": [],
-  "rising": {},
-  "top_hn": [],
-  "top_papers": []
+  "rising": {
+    "agent": [
+      "e327d0bf7b2bd2db",
+      "5a5425d0a25e4649",
+      "8f4aa0deafacda07",
+      "9a2d977585a641d4",
+      "42fdbdb8a4195ef4",
+      "6a4b5293d1c35a53",
+      "3400785e003329cf",
+      "4e3134df7e809adb",
+      "33e2797ed5541024",
+      "7770b59772f6d6ed"
+    ],
+    "mcp": [
+      "6c1467de5d38c2d9",
+      "fdf1f4db825e20e8",
+      "00ada58e37446d07",
+      "367271d1332f4e26",
+      "8753a3875386d64c",
+      "9b852a11d62baa7c",
+      "5c40fc23dadff015",
+      "a0a61970f98a19ca",
+      "84cf252ee074958d",
+      "9a7d8b0d2ebe82f1"
+    ],
+    "repo": [
+      "a8957376c9b4a00f",
+      "34d40a7d42d25467",
+      "b169228a1517765d",
+      "8129f68e260304e7",
+      "d930445f967b9849",
+      "71afd393c6af2f16",
+      "68eaf2d5c550b330",
+      "8b4b8bbecfaf4cae",
+      "092c9d192b3ce9ed",
+      "a519f60a21707bce"
+    ],
+    "skill": [
+      "92705331275526a8",
+      "c9baa337d843cc05",
+      "dbd5adafc4073948",
+      "fa4361846156ed46",
+      "8898dc1fb352feb7",
+      "01e478ba125afa0c",
+      "e331123fcba6ff57",
+      "10ba719313a0c835",
+      "db09b457282c5683",
+      "14f321c495182c59"
+    ]
+  },
+  "top_hn": [
+    "7952a47afb6105de",
+    "56a49036109c7ae4",
+    "8f12ca9df6ca5059",
+    "fe0f0e23c00a3b98",
+    "067366d28532ac7c",
+    "36c0ececb563e8a6",
+    "9f74e3dad3cac5c3",
+    "c76ae3362f178d35",
+    "a7f727232ceb3e30",
+    "3e15a11ee04d484a"
+  ],
+  "top_papers": [
+    "7b9c5c8b7e8080b7",
+    "791be3e0a3506658",
+    "23d9176a6c43fdde",
+    "274d9af97cd7da89",
+    "2f727dd0be8d4a26",
+    "1715c39d246f16cf",
+    "1c41b25bed383dfc",
+    "6049d945e9c9f00d",
+    "5972ad294a2a0001",
+    "d339d76c9ee8e5e8"
+  ]
 }
