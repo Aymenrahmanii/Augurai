@@ -92,6 +92,10 @@
     "text": "ABot-World-0.5 is an interactive world model that prioritizes physically reliable consequences over visual realism. It pairs Iris-5B for action-conditioned generation with a further component, framed around an unbroken Chain of Causation."
   },
   {
+    "id": "08928c042022e31c",
+    "text": "A stateless Rust CLI with HTTP and gRPC engines that turns text, PDFs, Office files, images, audio and video into a schema-grounded ontology with provenance."
+  },
+  {
     "id": "08bbe111dca6be09",
     "text": "An MCP directory of merchants accepting agentic payments over Lightning, L402, BOLT12 and USDT, with search, verify and pay functions."
   },
@@ -252,6 +256,10 @@
     "text": "A skill that encodes a public figure's thinking framework for university-application, graduate-exam and career-planning advice. It was generated with another skill called Nuwa."
   },
   {
+    "id": "1c41b25bed383dfc",
+    "text": "StruC generates editable SVG from a raster image, learning shapes, paint and drawing order together in a spatially structured contour latent flow."
+  },
+  {
     "id": "1ca33c19196eeada",
     "text": "WeGen2 is a native unified foundation model for multimodal creation from text, images and their context, with a flexible model structure and a concise training paradigm."
   },
@@ -380,6 +388,10 @@
     "text": "A set of 45 agent skills from three shipped products, covering deciding what to build, building with Claude Code or Codex, review by a second model, and release."
   },
   {
+    "id": "34d40a7d42d25467",
+    "text": "A repo that checks your device, picks a ranked model, and installs and tunes it in Ollama for offline use. It is marketed as uncensored."
+  },
+  {
     "id": "34ef841fbb5f7fd2",
     "text": "Simon Willison posts a video introduction to Datasette Agent, an assistant for exploring and analyzing data in a SQLite database. The demo includes the Datasette Charts integration, where the agent adds annotations to a chart to explain a gap in the data."
   },
@@ -390,6 +402,10 @@
   {
     "id": "367271d1332f4e26",
     "text": "MCP server for global sanctions screening, corporate registries and beneficial ownership, offering a six-source company dossier for KYB checks."
+  },
+  {
+    "id": "36c0ececb563e8a6",
+    "text": "Hacker News discussion thread for the GPT-6.3 Astra release."
   },
   {
     "id": "380aaa433b99dcc7",
@@ -472,6 +488,10 @@
     "text": "An MCP server for the Adaption platform. It imports, adapts and evaluates datasets, generates new ones, and runs AutoScientist training."
   },
   {
+    "id": "42fdbdb8a4195ef4",
+    "text": "Warp's Open Factory Spec is an open, declarative specification for building software factories."
+  },
+  {
     "id": "4342d45f5c91eb55",
     "text": "ProxyGenBench is a benchmark for video generation guided by structural proxies such as animated 3D blockouts that fix layout, motion, camera and event order."
   },
@@ -552,6 +572,10 @@
     "text": "Recent activity in the heymrun/heym repository; no description was given."
   },
   {
+    "id": "4f417a18393653e6",
+    "text": "sherwinvishesh released Intelligent-Model-Router. The feed gives no description beyond the name."
+  },
+  {
     "id": "4faaa3acd738f3c5",
     "text": "Simon Willison's Hacker News comment on the NYT's warning about Photoshop AI features. A NYT photographer who shot his portrait refused to retouch a possible shirt stain, saying the paper allows only cropping and balancing."
   },
@@ -604,12 +628,20 @@
     "text": "CodingDINO represents images and videos as executable code, using agentic reinforcement learning. The aim is to make appearance, geometry and temporal dynamics explicit in the same medium LLMs use to solve tasks."
   },
   {
+    "id": "5972ad294a2a0001",
+    "text": "A paper proposing that language models write programs that render scenes, to give image diffusion models exact text, layout and structure that prompts alone cannot specify."
+  },
+  {
     "id": "5a5425d0a25e4649",
     "text": "Microsoft's FreeHand is an agent harness built from a roughly 200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. Its authors claim it scores highest at lowest cost against Codex, Claude Code, Gemini CLI and others with frontier models; this is t"
   },
   {
     "id": "5b692648d95a7e00",
     "text": "Recent activity in the JuneYaooo/medical-jev-train repository; no description was given."
+  },
+  {
+    "id": "5b8d26726f230bc7",
+    "text": "gary23w released a repository named agent-garrett-linux. The feed gives no description."
   },
   {
     "id": "5c40fc23dadff015",
@@ -640,8 +672,16 @@
     "text": "datasette-graphql 3.1a0 runs GraphQL queries as the signed-in actor (cookie or API token), upgrades GraphiQL from 1.5.1 to 4.1.2, and fixes the endpoint when Datasette runs with a base_url, including in Datasette Lite. It now requires Datasette 1.0a47 or later."
   },
   {
+    "id": "6049d945e9c9f00d",
+    "text": "A paper on improving open-web search agents by evolving their harness (not the weights) through test-time recursive self-improvement, addressing verification, attribution and editing challenges."
+  },
+  {
     "id": "61e15db8fd33eda9",
     "text": "Hacker News thread titled 'Lean verification of the Riemann Hypothesis'; only the title was provided."
+  },
+  {
+    "id": "61fc7bf24b0f81f2",
+    "text": "ActionPlane is an MCP server for previewing, approving, executing, auditing and rolling back AI agent writes to CRM, ITSM and ERP systems."
   },
   {
     "id": "6263b7b450e8ec9c",
@@ -656,12 +696,24 @@
     "text": "AgentAPIGate MCP server exposes real-time Google SERP, News, Autocomplete, Scholar and URL-to-Markdown lookups to agents."
   },
   {
+    "id": "65043aa2e83b48a2",
+    "text": "Simon Willison was active in his simonw/llm-prices repository. The feed gives no detail on the change."
+  },
+  {
     "id": "65bdf347141fb30c",
     "text": "ReEmbody transfers existing robot demonstration data to new embodiments zero-shot, despite differences in mechanics, action interfaces and cameras."
   },
   {
+    "id": "65d9fa73708de2a0",
+    "text": "OpenAI's GPT-6.3 Astra reportedly beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 (self-reported) at a lower cost per task. Usage limits rise 3x for ChatGPT Plus, Pro and Business, API serving is 25% faster, and the model accepts audio and tool-based video input."
+  },
+  {
     "id": "6652f09148e545f9",
     "text": "Hacker News post about a preliminary study of whether task framing changes how Claude Code works; only the title is available."
+  },
+  {
+    "id": "66c2094b5dfaef06",
+    "text": "Armin Ronacher describes using the Pi terminal agent for troubleshooting non-coding problems, such as finding ISP modem credentials on a router status page and diagnosing a 500 error on a Netgear Orbi. He notes the agent needs a USB-tethered phone prioritised over Wi-Fi so it keeps its connection wh"
   },
   {
     "id": "6717576b9778057c",
@@ -692,6 +744,10 @@
     "text": "An MCP server for structural and energy checks (Eurocodes, national rules) that returns clause-cited audit trails. Its outputs are marked as drafts."
   },
   {
+    "id": "6c1467de5d38c2d9",
+    "text": "An organisation-scoped MCP server for Axolotl pipelines and reports from ADEQUATA, using OAuth client credentials and requiring an Advanced+ plan."
+  },
+  {
     "id": "6c663db1342ce329",
     "text": "ANON is a fine-tuned vision-language model that predicts how much to extend each side of a photo, as four percentages plus a short rationale, so outpainting no longer relies on user-set margins."
   },
@@ -720,6 +776,10 @@
     "text": "Simon Willison argues LLM coding agents hit three inflection points in twelve months, starting with Claude Opus 4.5 a year ago. He says it was the first model where Claude Code's default result was usually right, so he stopped having to correct it often."
   },
   {
+    "id": "71afd393c6af2f16",
+    "text": "A tool that uses leftover AI tokens overnight to turn ideas in your notes into projects."
+  },
+  {
     "id": "71b44e26c3dc5427",
     "text": "EmbodiVerse is presented as the first large-scale benchmark for open-world embodiments, aimed at testing physical AI on unfamiliar robot platforms and unexpected conditions."
   },
@@ -728,12 +788,20 @@
     "text": "Simon Willison argues that recent frontier text models are good enough at visual design that asking them for SVG or other code-defined images beats dedicated image models, because the result stays editable. He demonstrates with a 1970s-style Kakapo poster made in Google AI Studio over several rounds"
   },
   {
+    "id": "736ec04c41408deb",
+    "text": "Sebastian Raschka traces how architectural components in modern LLMs moved between US and Chinese labs, using a timeline of cited or documented reuse. He argues open-weight models on each side depend on the other, and covers European models too; training techniques are left out."
+  },
+  {
     "id": "76608378b6647553",
     "text": "Recent activity in the mattpocock/skills repository; no further detail was provided."
   },
   {
     "id": "7770b59772f6d6ed",
     "text": "MIT-licensed pytrends alternative for agents, available as CLI and MCP. It estimates daily search volume calibrated against 59 Google Ads anchors."
+  },
+  {
+    "id": "77afa62e45992332",
+    "text": "Simon Willison open-sourced a repository called simonw/zero-likes. The feed gives no description."
   },
   {
     "id": "77e0a0e89a0e9524",
@@ -852,6 +920,10 @@
     "text": "Recent activity in the JuneYaooo/awesome-ai-media repository; no description was given."
   },
   {
+    "id": "8582da8610c6bbb2",
+    "text": "Simon Willison's Advent Day 11 video shows the datasette-graphql plugin serving GraphQL queries over SQLite data, with Datasette Agent helping assemble the queries. In the demo GPT-6.3 Astra finds a workaround for a mistakenly denormalized pelican dataset."
+  },
+  {
     "id": "8627cf47ea514620",
     "text": "MiniMax Sparse Attention 2 argues that cutting theoretical FLOPs with sparse attention does not by itself give end-to-end speedups on modern GPUs. It targets hardware-efficient long-context modelling."
   },
@@ -910,6 +982,10 @@
   {
     "id": "8e37b2ac3715289c",
     "text": "This paper asks whether GUI grounding can match human efficiency. It notes that high-performing agents often reach accuracy through extended reasoning, zooming and cropping, at substantial latency cost."
+  },
+  {
+    "id": "8e9429aaad472c3e",
+    "text": "A paper on character image animation that lets users change specific motion attributes from a reference video, via instruction contrast, rather than only copying the motion faithfully."
   },
   {
     "id": "8f12ca9df6ca5059",
@@ -1062,6 +1138,10 @@
   {
     "id": "a238dcdd8d9bf03c",
     "text": "A read-only MCP server with UAE Corporate Tax, VAT and e-invoicing calculators that cite official legal sources."
+  },
+  {
+    "id": "a23d0fd29f3078f1",
+    "text": "datasette-graphql 3.2a0 adds optional integration with Datasette Agent. When both are installed, the agent gains tools to compose and test GraphQL queries."
   },
   {
     "id": "a306cf002b916499",
@@ -1230,6 +1310,10 @@
   {
     "id": "c5b9ab69afd6a715",
     "text": "Recent activity in the ersinkoc/Agora repository; no description was given."
+  },
+  {
+    "id": "c76ae3362f178d35",
+    "text": "Hacker News 'Ask HN' thread where the poster says they are burned out. It is not AI-specific."
   },
   {
     "id": "c7b309ef481b15bd",
@@ -1538,6 +1622,10 @@
   {
     "id": "fdf1f4db825e20e8",
     "text": "MCP server for comparing TON DEX routes and getting swap quotes. It prepares unsigned transactions for wallet approval."
+  },
+  {
+    "id": "fe0f0e23c00a3b98",
+    "text": "Hacker News 'Tell HN' post in which the author follows up on a request for help made ten years ago. It is not AI-specific."
   },
   {
     "id": "fef43d1d57158a2c",

@@ -39,7 +39,9 @@
     "id": "compare-settings-by-cost-and-output-not-by-name",
     "person_id": "simon-willison",
     "principle": "A model's settings, such as reasoning level, trade quality against cost and tokens in ways the names do not reveal. Running the same prompt across settings and recording tokens, cost and result shows where extra spend stops paying off.",
-    "reinforced_by": [],
+    "reinforced_by": [
+      "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+    ],
     "related_skill": null,
     "source_url": "https://simonwillison.net/2026/Nov/20/llm-gemini/",
     "tags": [
