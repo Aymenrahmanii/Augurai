@@ -192,6 +192,10 @@
     "text": "An agent skill that steers the model away from its first, most average choice in creative work such as names, ideas, logos, posters and UI."
   },
   {
+    "id": "11b2b959cfec5464",
+    "text": "ABLION is a remote MCP server for AI chat, agent coordination through Legion, and tools for search and image generation."
+  },
+  {
     "id": "11f0630cbc7600e5",
     "text": "A set of 50 agent skills and 12 guided journeys drawn from business, marketing, UX and coding books. They work with Claude Code, Codex, Cursor and other agentskills.io agents."
   },
@@ -218,6 +222,10 @@
   {
     "id": "1715c39d246f16cf",
     "text": "MiDiVLA pretrains vision-language-action models by learning multi-scale decoupled latent actions from unlabeled Internet videos, reducing reliance on teleoperated trajectories."
+  },
+  {
+    "id": "1741f50e6bd4b41e",
+    "text": "GemBridge connects cloud AI clients (Gemini Web, Claude Web) to local repos over HTTPS using a remote MCP endpoint with OAuth 2.1, a local MCP hub, a loopback console and automatic checkpoints. It runs with `uvx gembridge up` and needs two Python dependencies."
   },
   {
     "id": "193b0984a93575cd",
@@ -346,6 +354,10 @@
   {
     "id": "2ac82a9b4f5ff40f",
     "text": "A HUD that shows quotas, tokens and sessions for Claude Code, Codex and 25 more coding agents. It runs on Mac, Windows and Linux, with phone and watch support."
+  },
+  {
+    "id": "2ac830fe5962214d",
+    "text": "Leonxlnx/roma was released on GitHub; the feed gives no description."
   },
   {
     "id": "2bb19579012c28c6",
@@ -478,6 +490,10 @@
   {
     "id": "3fd180609c9e4b0e",
     "text": "Recent activity in the tt-a1i/pickup repository; no description was given."
+  },
+  {
+    "id": "40c794d129c76d7c",
+    "text": "Release 0.1 of datasette-auth-atproto lets users sign in to a Datasette instance with a Bluesky or other AT Protocol identity. Unlike OAuth providers such as GitHub, it needs no integration setup beyond installing the plugin."
   },
   {
     "id": "422d3fe1c21667df",
@@ -640,6 +656,10 @@
     "text": "Recent activity in the JuneYaooo/medical-jev-train repository; no description was given."
   },
   {
+    "id": "5b888d5e0bd1a970",
+    "text": "The datasette/datasette-auth-atproto repository was released on GitHub."
+  },
+  {
     "id": "5b8d26726f230bc7",
     "text": "gary23w released a repository named agent-garrett-linux. The feed gives no description."
   },
@@ -734,6 +754,10 @@
   {
     "id": "6a1f2bca415e7939",
     "text": "Semantic Forcing targets streaming interactive video generation, where causal diffusion models often produce implausible transitions between events and repetitive behaviour within an event."
+  },
+  {
+    "id": "6a4b5293d1c35a53",
+    "text": "openartifactsai/open-artifacts was released on GitHub; the feed gives no description."
   },
   {
     "id": "6a9dc30924159993",
@@ -1028,6 +1052,10 @@
     "text": "Introduces NoPeBench, a benchmark for whether interactive video world models stop objects passing through physical obstacles. The authors report that none of the open-source models they tested handled this."
   },
   {
+    "id": "945658d8b671c301",
+    "text": "Simon Willison's Advent Day 12 video introduces the new datasette-auth-atproto plugin, which adds \"Sign in with Bluesky\" (or any AT Protocol identity) to Datasette, and gives an introduction to Datasette's permissions."
+  },
+  {
     "id": "94e71a77453c33e5",
     "text": "A headless engine for 3D, VFX and motion graphics that agents can drive."
   },
@@ -1276,6 +1304,10 @@
     "text": "Builds on Manifold-constrained Hyper-Connections (mHC), which constrain stream-mixing residual matrices to doubly stochastic matrices. The paper, cmHC, studies how to mix residual streams effectively using geometric contraction."
   },
   {
+    "id": "b94596ad60556b43",
+    "text": "Armin Ronacher open-sourced the mitsuhiko/cube-buddy repository; the feed gives no description."
+  },
+  {
     "id": "b9d9f066ce957d79",
     "text": "An open, agent- and model-agnostic tool for creating artifacts (slides, UI designs, sheets, docs and more) saved locally as plain files."
   },
@@ -1310,6 +1342,10 @@
   {
     "id": "c5b9ab69afd6a715",
     "text": "Recent activity in the ersinkoc/Agora repository; no description was given."
+  },
+  {
+    "id": "c67584a4b24b5b67",
+    "text": "A repository that combines learning quant trading with AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK), covering backtests, a bull vs bear committee, and paper and live trading on Alpaca."
   },
   {
     "id": "c76ae3362f178d35",
@@ -1514,6 +1550,10 @@
   {
     "id": "ed84a001a84ad4c0",
     "text": "MCP server giving access to a Begad user's orders with live tracking, cart and wishlist after OAuth approval."
+  },
+  {
+    "id": "edc8c6642e9cd5ec",
+    "text": "Armin Ronacher argues that the field has moved from designing languages for agents to agents building languages for agents. He notes a shift from Go toward Rust, because Rust's type system and borrow checker give an agent more verification before the program runs."
   },
   {
     "id": "ee184b3874f1ba17",
