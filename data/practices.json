@@ -6,7 +6,9 @@
     "id": "ask-for-images-as-code-so-every-fix-is-a-targeted-edit",
     "person_id": "simon-willison",
     "principle": "When a model produces an image directly, each change regenerates the whole picture and unrelated parts drift. When the image is code (such as SVG), it is a text artifact with stable structure: you can change one element and leave the rest alone, and you can read or diff it.",
-    "reinforced_by": [],
+    "reinforced_by": [
+      "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    ],
     "related_skill": null,
     "source_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
     "tags": [
@@ -23,7 +25,9 @@
     "id": "close-the-loop-give-the-model-a-way-to-see-its-own-output",
     "person_id": "simon-willison",
     "principle": "A model cannot fix visual mistakes it cannot observe. In the AI Studio session the SVG was not rendered, so errors like overflowing text were only found when the human pasted screenshots back. Feedback from the real result is what makes iteration converge.",
-    "reinforced_by": [],
+    "reinforced_by": [
+      "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+    ],
     "related_skill": null,
     "source_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
     "tags": [
@@ -171,6 +175,23 @@
       "agents"
     ],
     "title": "Keep shareable UI state in the URL fragment"
+  },
+  {
+    "exercise": "Pick a CLI tool you use. Without AI, read its --help and write one working input by hand (10 minutes). Only then ask an agent to do the same and compare.",
+    "first_seen": "2026-12-14",
+    "how_to_apply": "1. Give your tool a clear --help that lists every option and shows the input format. 2. Prefer a declarative format (such as a YAML list of steps) over code for describing actions. 3. Tell the agent to read --help first, then write the file. 4. Run the output and fix the help text wherever the agent got it wrong.",
+    "id": "let-the-agent-learn-your-tool-from-its-own-help-output",
+    "person_id": "simon-willison",
+    "principle": "A command-line tool's help text is a compact, always-current specification. If the tool's input format is simple and declarative, an agent can read that spec once and write correct inputs, so you don't have to write documentation or examples separately.",
+    "reinforced_by": [],
+    "related_skill": null,
+    "source_url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+    "tags": [
+      "agents",
+      "cli",
+      "documentation"
+    ],
+    "title": "Let the agent learn your tool from its own --help output"
   },
   {
     "exercise": "Take a small SQLite file you own and make two schema changes (add a table, add a column). Write them as numbered migration scripts by hand, then apply both to a fresh copy of the database and check that the schemas match.",

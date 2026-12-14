@@ -156,6 +156,10 @@
     "text": "A self-hosted search and chat platform on Typesense and FastAPI, using hybrid BM25 plus vector search and RAG product chat. Rule-based query understanding skips the LLM when it is not needed, and it works with OpenAI, Claude, Gemini, Groq, Ollama or LiteLLM."
   },
   {
+    "id": "0e06994adc4aedda",
+    "text": "SuperArt decomposes articulated 3D objects into consistent superquadrics using a feed-forward method rather than per-instance optimization."
+  },
+  {
     "id": "0ef6e87ef14bb6a8",
     "text": "Recent activity in the alexeyw/alexeyw repository; no description was given."
   },
@@ -190,6 +194,10 @@
   {
     "id": "116dad2ea71e5d74",
     "text": "An agent skill that steers the model away from its first, most average choice in creative work such as names, ideas, logos, posters and UI."
+  },
+  {
+    "id": "11a9b39d0e7dd19d",
+    "text": "Argues that causal teachers, not bidirectional ones, should be used when distilling few-step autoregressive video world models with Distribution Matching Distillation, because the architectures then match."
   },
   {
     "id": "11b2b959cfec5464",
@@ -444,6 +452,10 @@
     "text": "Proposes AltRA-Test, an extension of the Alternative Annotator Test for deciding when an LLM judge can replace human annotators. It targets settings where annotators do not share the same items."
   },
   {
+    "id": "3a773297d4b814d6",
+    "text": "CoWISE jointly trains LLM agents and world models so the world model expresses information useful for decisions instead of reproducing every detail of the next observation."
+  },
+  {
     "id": "3abc31c9034e0ad4",
     "text": "Recent activity in the KKKKhazix/AIHOT repository; no description was given."
   },
@@ -518,6 +530,10 @@
   {
     "id": "45ba5dedc16a0bee",
     "text": "NL2Repo-Pro is a benchmark for coding agents that build production-scale, multilingual libraries from natural-language requirements, evaluated feature by feature."
+  },
+  {
+    "id": "45d1369b7d70a6b2",
+    "text": "Echo-RoboWorld adapts an action-conditioned video world model to head-camera views to produce robot video with synchronized end-effector targets, as a data platform for generalist robots."
   },
   {
     "id": "4602fd7deb91490d",
@@ -624,6 +640,10 @@
     "text": "A Hacker News thread alleging Nvidia engineered GPU scarcity by funding AI startups to buy its GPUs; only the title is available."
   },
   {
+    "id": "555207afb3c1465b",
+    "text": "Introduces CollaParte, a benchmark for whether robot policies learned from demonstrations can keep pace with a partner whose timing differs from the demonstrations, and a way to improve them."
+  },
+  {
     "id": "556b896c5d6158d0",
     "text": "Recent activity in phuryn/staygreen; no further detail was provided."
   },
@@ -690,6 +710,10 @@
   {
     "id": "5f7e4623a482e936",
     "text": "datasette-graphql 3.1a0 runs GraphQL queries as the signed-in actor (cookie or API token), upgrades GraphiQL from 1.5.1 to 4.1.2, and fixes the endpoint when Datasette runs with a base_url, including in Datasette Lite. It now requires Datasette 1.0a47 or later."
+  },
+  {
+    "id": "5f9821832749f2b3",
+    "text": "Geoffrey Huntley introduces an 'agony box' approach to automatically verifying AI-generated software, and warns that few people have real formal-verification experience. The excerpt is truncated before the method is described."
   },
   {
     "id": "6049d945e9c9f00d",
@@ -816,6 +840,10 @@
     "text": "Sebastian Raschka traces how architectural components in modern LLMs moved between US and Chinese labs, using a timeline of cited or documented reuse. He argues open-weight models on each side depend on the other, and covers European models too; training techniques are left out."
   },
   {
+    "id": "75f4c14e1a5436c8",
+    "text": "Eugene Yan's NeurIPS 2026 keynote on evals covers the nuance hidden behind an aggregated eval score and where evals go next."
+  },
+  {
     "id": "76608378b6647553",
     "text": "Recent activity in the mattpocock/skills repository; no further detail was provided."
   },
@@ -882,6 +910,10 @@
   {
     "id": "7f110cc7af109fd6",
     "text": "Argues that unified multimodal models mix autoregressive language and diffusion vision objectives that compete in joint training, and proposes unifying them with continuous diffusion."
+  },
+  {
+    "id": "7f76f28182d155b9",
+    "text": "A Hacker News thread says GitHub Sponsors is still not paying thousands of dollars owed to open source developers."
   },
   {
     "id": "7fc61acd4d15604b",
@@ -1026,6 +1058,10 @@
   {
     "id": "90780b0321ef5a02",
     "text": "An MCP server that stages Meta ads from an AI assistant. Ads are launched paused with every Advantage+ enhancement turned off."
+  },
+  {
+    "id": "90b00035d014ef45",
+    "text": "Qwen-Image-2.1 is an open image generation foundation model aimed at being general-purpose, fast and strong, in contrast to opaque, agentic proprietary pipelines."
   },
   {
     "id": "90de7143b2f410b4",
@@ -1240,6 +1276,10 @@
     "text": "Reports Antom 3-in-1 Transformer, a roughly 7B-parameter payment foundation model (about 1.7B active per task route) combining sequence, tabular and graph representations for payment risk detection."
   },
   {
+    "id": "a9e5f10c064e3b21",
+    "text": "Lento 1.0 targets real-time robot-use agents by replacing slow remote proprietary VLM APIs with faster compact open-weight VLMs behind minimal interfaces."
+  },
+  {
     "id": "ae962e80f83e35a3",
     "text": "Recent activity in alchaincyf/claude-code-orange-book; no further detail was provided."
   },
@@ -1384,6 +1424,10 @@
     "text": "StateWeaver is a multi-agent system that coordinates story-state transitions to keep long generated videos consistent as events change the scene."
   },
   {
+    "id": "d0aba22eec9f4278",
+    "text": "Investigates whether coding agents can distill a robot developer's local implementation and debugging experience into transferable skills, without new data or retraining model weights."
+  },
+  {
     "id": "d136c62c7f61e638",
     "text": "Hacker News post arguing that LLM agents work for their parent companies rather than for the user. No further text was provided."
   },
@@ -1452,6 +1496,10 @@
     "text": "Armin Ronacher's fictional story of Bob, a small software company owner who fires all but three engineers after becoming obsessed with Claude and Codex. The remaining engineers spend their days reviewing the pull requests Bob generates with his agent."
   },
   {
+    "id": "dcc27e5ec751b187",
+    "text": "Simon Willison describes the shot-scraper video command, which records a video of a sequence of browser actions written in a YAML format. The format is designed so an agent can learn the syntax from the --help output and write the scripts itself."
+  },
+  {
     "id": "dcd5cf6e40d99849",
     "text": "ManyUp upsamples 2D features from vision foundation models across multiple views, targeting coarse patch resolution and cross-view inconsistency in 3D scene understanding."
   },
@@ -1470,6 +1518,10 @@
   {
     "id": "de55fe526105de3b",
     "text": "Real2SimLab is a unified platform for real-to-simulation transfer. It targets coding agents that generate simulation programs from video recordings, an area with several existing benchmarks."
+  },
+  {
+    "id": "df11dd00bf2a2d8b",
+    "text": "StreamJIT proposes duplex inference for proactive streaming video interaction, aiming to take answer generation off the critical path after a trigger event."
   },
   {
     "id": "df65b8fdaef0e2e4",
@@ -1540,6 +1592,10 @@
     "text": "Paper on recurrent state instability in Gated DeltaNet-2, a linear-attention model with separate channel-wise erase and write control. It proposes ways to mitigate the instability (the feed text is truncated)."
   },
   {
+    "id": "ecfc2e1d2206beb9",
+    "text": "LingSante-3.1-flash is an open-weight mixture-of-experts model with 560B total and 25B active parameters per token. It targets medical reasoning and professional judgment while keeping general capabilities."
+  },
+  {
     "id": "ed1723e8570bbc24",
     "text": "Recent activity in sloemo01/wakely; no further detail was provided."
   },
@@ -1558,6 +1614,10 @@
   {
     "id": "ee184b3874f1ba17",
     "text": "An MCP server for AdLab to track paid traffic and run campaigns, routing, postbacks and optimization rules."
+  },
+  {
+    "id": "ee9a46c1cdcaac1c",
+    "text": "Simon Willison reports that OpenAI's GPT-6.3 Astra produces 2D and 3D animations. It does this by writing code and combining it with reference images from the image_gen tool, since Sora was retired earlier this year."
   },
   {
     "id": "ef3910f6a7af585b",

@@ -28,13 +28,13 @@
   {
     "id": "global-jobs-hn-2026-12",
     "keyword_counts": {
-      "LLM": 25,
+      "LLM": 27,
       "LangChain": 1,
-      "MCP": 10,
+      "MCP": 12,
       "MLOps": 2,
       "PyTorch": 3,
       "RAG": 4,
-      "agents": 46,
+      "agents": 47,
       "evals": 9,
       "fine-tuning": 1,
       "vector database": 0
@@ -42,14 +42,14 @@
     "market": "global",
     "month": "2026-12",
     "notable_roles": [
+      "mani | founding software architect, ot cybersecurity engineer, ui/ux design fellow | remote ([eligible countries])",
+      "half radiation llc | offensive security / red team engineer (full-time or fractional) | remote (global)",
+      "revieve | senior infrastructure engineer | remote | full-time |",
       "habi labs | ai writing specialist | remote (us/canada) | part-time | $25 usd/hour",
-      "agenthub | customer support specialist | remote (us only) | contract, hourly $27-34/hr, 20-25 h/week",
-      "applications closed",
-      "contact: ejajoqoke12@gmail.com. remote (china), comfortable overlapping us east coast afternoons/evenings.",
-      "global development incubator (gdi) | head of engineering, head of applied ai, lead full stack engineer | remote (global;"
+      "applications closed"
     ],
     "source": "jobs-hn",
-    "total_posts": 223
+    "total_posts": 225
   },
   {
     "id": "global-jobs-remoteok-2026-11",
@@ -86,7 +86,7 @@
       "MLOps": 1,
       "PyTorch": 0,
       "RAG": 0,
-      "agents": 12,
+      "agents": 11,
       "evals": 0,
       "fine-tuning": 0,
       "vector database": 0
@@ -95,10 +95,10 @@
     "month": "2026-12",
     "notable_roles": [
       "senior product marketing manager",
-      "associate mainframe systems programmer - network",
+      "regional sales director - commercial, new york",
+      "staff backend engineer, unified search and query api",
       "senior backend engineer, gitlab orbit",
-      "senior it systems engineer",
-      "senior technical program manager, cdp & coinbase for agents"
+      "senior it systems engineer"
     ],
     "source": "jobs-remoteok",
     "total_posts": 100
