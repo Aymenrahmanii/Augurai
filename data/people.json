@@ -1,6 +1,6 @@
 [
   {
-    "above_threshold_runs": 1,
+    "above_threshold_runs": 2,
     "id": "51bodila",
     "last_active": null,
     "links": {
@@ -8,7 +8,7 @@
     },
     "name": "51bodila",
     "recent_work": [],
-    "score": 9.0,
+    "score": 12.0,
     "score_history": [
       {
         "day": "2026-12-12",
@@ -17,16 +17,20 @@
       {
         "day": "2026-12-13",
         "score": 6.0
+      },
+      {
+        "day": "2026-12-14",
+        "score": 3.0
       }
     ],
-    "status": "rising",
+    "status": "followed",
     "what_to_learn": "",
     "why_follow": ""
   },
   {
-    "above_threshold_runs": 15,
+    "above_threshold_runs": 0,
     "id": "DeadInternetStudios",
-    "last_active": "2026-12-12",
+    "last_active": "2026-12-13",
     "links": {
       "github": "https://github.com/DeadInternetStudios"
     },
@@ -34,7 +38,7 @@
     "recent_work": [
       {
         "person_id": "DeadInternetStudios",
-        "published": "2026-12-12T17:05:24Z",
+        "published": "2026-12-13T10:11:14Z",
         "title": "Active in DeadInternetStudios/100x-engineer-skill",
         "url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
       },
@@ -235,15 +239,15 @@
     "recent_work": [
       {
         "person_id": "Developing-Gamer",
-        "published": "2026-12-13T00:59:33Z",
-        "title": "Active in Developing-Gamer/agent-sim",
-        "url": "https://github.com/Developing-Gamer/agent-sim"
-      },
-      {
-        "person_id": "Developing-Gamer",
         "published": "2026-12-13T00:09:02Z",
         "title": "Active in chiroro-jr/agent-sim",
         "url": "https://github.com/chiroro-jr/agent-sim"
+      },
+      {
+        "person_id": "Developing-Gamer",
+        "published": "2026-12-12T21:35:43Z",
+        "title": "Active in Developing-Gamer/agent-sim",
+        "url": "https://github.com/Developing-Gamer/agent-sim"
       },
       {
         "person_id": "Developing-Gamer",
@@ -276,7 +280,7 @@
     "why_follow": ""
   },
   {
-    "above_threshold_runs": 22,
+    "above_threshold_runs": 23,
     "id": "DietrichGebert",
     "last_active": "2026-12-13",
     "links": {
@@ -286,7 +290,7 @@
     "recent_work": [
       {
         "person_id": "DietrichGebert",
-        "published": "2026-12-13T04:58:40Z",
+        "published": "2026-12-13T02:27:58Z",
         "title": "Active in DietrichGebert/ponytail",
         "url": "https://github.com/DietrichGebert/ponytail"
       },
@@ -321,7 +325,7 @@
         "url": "https://github.com/Vaibhav2824/ponytail"
       }
     ],
-    "score": 69.0,
+    "score": 72.0,
     "score_history": [
       {
         "day": "2026-11-21",
@@ -414,6 +418,10 @@
       {
         "day": "2026-12-13",
         "score": 3.0
+      },
+      {
+        "day": "2026-12-14",
+        "score": 3.0
       }
     ],
     "status": "followed",
@@ -441,14 +449,20 @@
     "why_follow": ""
   },
   {
-    "above_threshold_runs": 20,
+    "above_threshold_runs": 21,
     "id": "EL4CTEO",
-    "last_active": "2026-12-13",
+    "last_active": "2026-12-14",
     "links": {
       "github": "https://github.com/EL4CTEO"
     },
     "name": "EL4CTEO",
     "recent_work": [
+      {
+        "person_id": "EL4CTEO",
+        "published": "2026-12-14T01:08:30Z",
+        "title": "Active in EL4CTEO/rust-blender-mcp",
+        "url": "https://github.com/EL4CTEO/rust-blender-mcp"
+      },
       {
         "person_id": "EL4CTEO",
         "published": "2026-12-13T01:03:28Z",
@@ -457,8 +471,8 @@
       },
       {
         "person_id": "EL4CTEO",
-        "published": "2026-12-12T11:33:40Z",
-        "title": "Released EL4CTEO/godot-skills",
+        "published": "2026-12-12T11:33:38Z",
+        "title": "Active in EL4CTEO/godot-skills",
         "url": "https://github.com/EL4CTEO/godot-skills"
       },
       {
@@ -466,12 +480,6 @@
         "published": "2026-12-11T23:59:57Z",
         "title": "Active in EL4CTEO/blender-skills",
         "url": "https://github.com/EL4CTEO/blender-skills"
-      },
-      {
-        "person_id": "EL4CTEO",
-        "published": "2026-12-10T15:33:50Z",
-        "title": "Active in EL4CTEO/rust-blender-mcp",
-        "url": "https://github.com/EL4CTEO/rust-blender-mcp"
       },
       {
         "person_id": "EL4CTEO",
@@ -552,7 +560,7 @@
         "url": "https://github.com/EL4CTEO/.github"
       }
     ],
-    "score": 86.0,
+    "score": 92.0,
     "score_history": [
       {
         "day": "2026-11-23",
@@ -637,6 +645,10 @@
       {
         "day": "2026-12-13",
         "score": 6.0
+      },
+      {
+        "day": "2026-12-14",
+        "score": 6.0
       }
     ],
     "status": "followed",
@@ -644,7 +656,7 @@
     "why_follow": ""
   },
   {
-    "above_threshold_runs": 5,
+    "above_threshold_runs": 6,
     "id": "INK-Q",
     "last_active": "2026-12-13",
     "links": {
@@ -657,6 +669,12 @@
         "published": "2026-12-13T14:21:44Z",
         "title": "Active in INK-Q/agy-fast",
         "url": "https://github.com/INK-Q/agy-fast"
+      },
+      {
+        "person_id": "INK-Q",
+        "published": "2026-12-13T07:24:30Z",
+        "title": "Active in INK-Q/ACE-Music-V1-Flash",
+        "url": "https://github.com/INK-Q/ACE-Music-V1-Flash"
       },
       {
         "person_id": "INK-Q",
@@ -695,7 +713,7 @@
         "url": "https://github.com/INK-Q/paper-seminar-deck"
       }
     ],
-    "score": 57.0,
+    "score": 60.0,
     "score_history": [
       {
         "day": "2026-11-24",
@@ -772,6 +790,10 @@
       {
         "day": "2026-12-13",
         "score": 3.0
+      },
+      {
+        "day": "2026-12-14",
+        "score": 3.0
       }
     ],
     "status": "followed",
@@ -817,21 +839,45 @@
     "recent_work": [
       {
         "person_id": "JimLiu",
-        "published": "2026-12-13T10:03:35Z",
+        "published": "2026-12-13T08:07:56Z",
         "title": "Active in JimLiu/baocut",
         "url": "https://github.com/JimLiu/baocut"
-      },
-      {
-        "person_id": "JimLiu",
-        "published": "2026-12-13T06:04:00Z",
-        "title": "Released openartifactsai/open-artifacts",
-        "url": "https://github.com/openartifactsai/open-artifacts"
       },
       {
         "person_id": "JimLiu",
         "published": "2026-12-13T05:41:30Z",
         "title": "Active in openartifactsai/open-artifacts-orca",
         "url": "https://github.com/openartifactsai/open-artifacts-orca"
+      },
+      {
+        "person_id": "JimLiu",
+        "published": "2026-12-13T05:40:39Z",
+        "title": "Active in openartifactsai/open-artifacts-devin",
+        "url": "https://github.com/openartifactsai/open-artifacts-devin"
+      },
+      {
+        "person_id": "JimLiu",
+        "published": "2026-12-13T05:39:52Z",
+        "title": "Active in openartifactsai/open-artifacts-codex",
+        "url": "https://github.com/openartifactsai/open-artifacts-codex"
+      },
+      {
+        "person_id": "JimLiu",
+        "published": "2026-12-13T05:39:22Z",
+        "title": "Active in openartifactsai/open-artifacts-grok",
+        "url": "https://github.com/openartifactsai/open-artifacts-grok"
+      },
+      {
+        "person_id": "JimLiu",
+        "published": "2026-12-13T05:39:06Z",
+        "title": "Active in openartifactsai/open-artifacts-agy",
+        "url": "https://github.com/openartifactsai/open-artifacts-agy"
+      },
+      {
+        "person_id": "JimLiu",
+        "published": "2026-12-13T03:05:11Z",
+        "title": "Active in openartifactsai/open-artifacts",
+        "url": "https://github.com/openartifactsai/open-artifacts"
       },
       {
         "person_id": "JimLiu",
@@ -859,21 +905,9 @@
       },
       {
         "person_id": "JimLiu",
-        "published": "2026-12-09T09:00:36Z",
-        "title": "Active in openartifactsai/open-artifacts-agy",
-        "url": "https://github.com/openartifactsai/open-artifacts-agy"
-      },
-      {
-        "person_id": "JimLiu",
         "published": "2026-12-08T22:17:07Z",
         "title": "Active in openartifactsai/open-artifacts-hermes",
         "url": "https://github.com/openartifactsai/open-artifacts-hermes"
-      },
-      {
-        "person_id": "JimLiu",
-        "published": "2026-12-08T22:16:53Z",
-        "title": "Active in openartifactsai/open-artifacts-devin",
-        "url": "https://github.com/openartifactsai/open-artifacts-devin"
       },
       {
         "person_id": "JimLiu",
@@ -892,18 +926,6 @@
         "published": "2026-12-08T22:16:24Z",
         "title": "Active in openartifactsai/open-artifacts-claude-code",
         "url": "https://github.com/openartifactsai/open-artifacts-claude-code"
-      },
-      {
-        "person_id": "JimLiu",
-        "published": "2026-12-08T08:10:04Z",
-        "title": "Active in openartifactsai/open-artifacts-codex",
-        "url": "https://github.com/openartifactsai/open-artifacts-codex"
-      },
-      {
-        "person_id": "JimLiu",
-        "published": "2026-12-08T02:29:57Z",
-        "title": "Active in openartifactsai/open-artifacts-grok",
-        "url": "https://github.com/openartifactsai/open-artifacts-grok"
       },
       {
         "person_id": "JimLiu",
@@ -978,7 +1000,7 @@
   {
     "above_threshold_runs": 0,
     "id": "JuneYaooo",
-    "last_active": "2026-12-12",
+    "last_active": "2026-12-13",
     "links": {
       "github": "https://github.com/JuneYaooo"
     },
@@ -986,15 +1008,15 @@
     "recent_work": [
       {
         "person_id": "JuneYaooo",
-        "published": "2026-12-12T02:46:27Z",
-        "title": "Active in JuneYaooo/awesome-ai-media",
-        "url": "https://github.com/JuneYaooo/awesome-ai-media"
+        "published": "2026-12-13T03:01:58Z",
+        "title": "Active in JuneYaooo/awesome-medical-ai-skills",
+        "url": "https://github.com/JuneYaooo/awesome-medical-ai-skills"
       },
       {
         "person_id": "JuneYaooo",
-        "published": "2026-12-12T02:46:19Z",
-        "title": "Active in JuneYaooo/awesome-medical-ai-skills",
-        "url": "https://github.com/JuneYaooo/awesome-medical-ai-skills"
+        "published": "2026-12-12T02:46:27Z",
+        "title": "Active in JuneYaooo/awesome-ai-media",
+        "url": "https://github.com/JuneYaooo/awesome-ai-media"
       },
       {
         "person_id": "JuneYaooo",
@@ -1139,7 +1161,7 @@
   {
     "above_threshold_runs": 0,
     "id": "KKKKhazix",
-    "last_active": "2026-12-13",
+    "last_active": "2026-12-14",
     "links": {
       "github": "https://github.com/KKKKhazix"
     },
@@ -1147,13 +1169,13 @@
     "recent_work": [
       {
         "person_id": "KKKKhazix",
-        "published": "2026-12-13T09:46:08Z",
+        "published": "2026-12-14T01:24:17Z",
         "title": "Released KKKKhazix/agent-autoloop",
         "url": "https://github.com/KKKKhazix/agent-autoloop"
       },
       {
         "person_id": "KKKKhazix",
-        "published": "2026-12-11T07:48:54Z",
+        "published": "2026-12-11T20:27:04Z",
         "title": "Active in KKKKhazix/AIHOT",
         "url": "https://github.com/KKKKhazix/AIHOT"
       },
@@ -1290,7 +1312,7 @@
     "why_follow": ""
   },
   {
-    "above_threshold_runs": 22,
+    "above_threshold_runs": 23,
     "id": "Leonxlnx",
     "last_active": "2026-12-13",
     "links": {
@@ -1300,21 +1322,15 @@
     "recent_work": [
       {
         "person_id": "Leonxlnx",
-        "published": "2026-12-13T18:28:29Z",
-        "title": "Active in Leonxlnx/taste-skill",
-        "url": "https://github.com/Leonxlnx/taste-skill"
-      },
-      {
-        "person_id": "Leonxlnx",
         "published": "2026-12-13T18:06:29Z",
         "title": "Released Leonxlnx/roma",
         "url": "https://github.com/Leonxlnx/roma"
       },
       {
         "person_id": "Leonxlnx",
-        "published": "2026-12-13T04:56:25Z",
-        "title": "Active in Leonxlnx/tastecode",
-        "url": "https://github.com/Leonxlnx/tastecode"
+        "published": "2026-12-13T11:09:09Z",
+        "title": "Active in Leonxlnx/taste-skill",
+        "url": "https://github.com/Leonxlnx/taste-skill"
       },
       {
         "person_id": "Leonxlnx",
@@ -1333,6 +1349,12 @@
         "published": "2026-12-12T16:55:06Z",
         "title": "Active in Leonxlnx/cinetic-films",
         "url": "https://github.com/Leonxlnx/cinetic-films"
+      },
+      {
+        "person_id": "Leonxlnx",
+        "published": "2026-12-11T22:50:57Z",
+        "title": "Active in Leonxlnx/tastecode",
+        "url": "https://github.com/Leonxlnx/tastecode"
       },
       {
         "person_id": "Leonxlnx",
@@ -1365,7 +1387,7 @@
         "url": "https://github.com/lachlan1234564/tastecode"
       }
     ],
-    "score": 69.0,
+    "score": 72.0,
     "score_history": [
       {
         "day": "2026-11-21",
@@ -1457,6 +1479,10 @@
       },
       {
         "day": "2026-12-13",
+        "score": 3.0
+      },
+      {
+        "day": "2026-12-14",
         "score": 3.0
       }
     ],
@@ -1735,7 +1761,7 @@
     "why_follow": ""
   },
   {
-    "above_threshold_runs": 0,
+    "above_threshold_runs": 1,
     "id": "alesha-pro",
     "last_active": "2026-12-13",
     "links": {
@@ -1745,7 +1771,7 @@
     "recent_work": [
       {
         "person_id": "alesha-pro",
-        "published": "2026-12-13T06:28:09Z",
+        "published": "2026-12-13T00:37:39Z",
         "title": "Active in alesha-pro/llm.asm",
         "url": "https://github.com/alesha-pro/llm.asm"
       },
@@ -1840,7 +1866,7 @@
         "url": "https://github.com/alesha-pro/alesha-pro"
       }
     ],
-    "score": 46.0,
+    "score": 49.0,
     "score_history": [
       {
         "day": "2026-11-27",
@@ -1900,6 +1926,10 @@
       },
       {
         "day": "2026-12-11",
+        "score": 3.0
+      },
+      {
+        "day": "2026-12-14",
         "score": 3.0
       }
     ],
@@ -2109,15 +2139,15 @@
     "recent_work": [
       {
         "person_id": "armin-ronacher",
-        "published": "2026-12-13T00:00:00Z",
-        "title": "A Language For Nobody",
-        "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/"
+        "published": "2026-12-13T22:31:08Z",
+        "title": "Active in earendil-works/pi",
+        "url": "https://github.com/earendil-works/pi"
       },
       {
         "person_id": "armin-ronacher",
-        "published": "2026-12-12T23:43:57Z",
-        "title": "Active in earendil-works/pi",
-        "url": "https://github.com/earendil-works/pi"
+        "published": "2026-12-13T00:00:00Z",
+        "title": "A Language For Nobody",
+        "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/"
       },
       {
         "person_id": "armin-ronacher",
@@ -2283,7 +2313,7 @@
     "why_follow": ""
   },
   {
-    "above_threshold_runs": 22,
+    "above_threshold_runs": 23,
     "id": "blader",
     "last_active": "2026-12-13",
     "links": {
@@ -2299,12 +2329,12 @@
       },
       {
         "person_id": "blader",
-        "published": "2026-12-12T22:08:59Z",
+        "published": "2026-12-13T05:46:50Z",
         "title": "Active in runway/cfoai-docs",
         "url": "https://github.com/runway/cfoai-docs"
       }
     ],
-    "score": 69.0,
+    "score": 72.0,
     "score_history": [
       {
         "day": "2026-11-21",
@@ -2396,6 +2426,10 @@
       },
       {
         "day": "2026-12-13",
+        "score": 3.0
+      },
+      {
+        "day": "2026-12-14",
         "score": 3.0
       }
     ],
@@ -2564,7 +2598,7 @@
     "why_follow": "Built Claude Code; shows how its creator uses it."
   },
   {
-    "above_threshold_runs": 23,
+    "above_threshold_runs": 0,
     "id": "cathrynlavery",
     "last_active": "2026-12-13",
     "links": {
@@ -2574,15 +2608,21 @@
     "recent_work": [
       {
         "person_id": "cathrynlavery",
-        "published": "2026-12-13T01:18:59Z",
-        "title": "Active in cathrynlavery/yap-studio",
-        "url": "https://github.com/cathrynlavery/yap-studio"
+        "published": "2026-12-13T22:38:03Z",
+        "title": "Active in pma1999/diagram-design",
+        "url": "https://github.com/pma1999/diagram-design"
       },
       {
         "person_id": "cathrynlavery",
-        "published": "2026-12-12T21:49:03Z",
+        "published": "2026-12-13T22:16:36Z",
         "title": "Active in cathrynlavery/diagram-design",
         "url": "https://github.com/cathrynlavery/diagram-design"
+      },
+      {
+        "person_id": "cathrynlavery",
+        "published": "2026-12-13T05:13:41Z",
+        "title": "Active in cathrynlavery/yap-studio",
+        "url": "https://github.com/cathrynlavery/yap-studio"
       },
       {
         "person_id": "cathrynlavery",
@@ -2685,12 +2725,6 @@
         "published": "2026-12-02T05:43:32Z",
         "title": "Active in thomas-chauchefoin-tob/diagram-design",
         "url": "https://github.com/thomas-chauchefoin-tob/diagram-design"
-      },
-      {
-        "person_id": "cathrynlavery",
-        "published": "2026-12-02T05:43:19Z",
-        "title": "Active in tanerumit/diagram-design",
-        "url": "https://github.com/tanerumit/diagram-design"
       }
     ],
     "score": 72.0,
@@ -2807,7 +2841,7 @@
     "recent_work": [
       {
         "person_id": "ccch1mneyyy",
-        "published": "2026-12-13T05:28:31Z",
+        "published": "2026-12-13T23:50:21Z",
         "title": "Active in ccch1mneyyy/dsh-Go",
         "url": "https://github.com/ccch1mneyyy/dsh-Go"
       },
@@ -3111,7 +3145,7 @@
     "why_follow": ""
   },
   {
-    "above_threshold_runs": 0,
+    "above_threshold_runs": 1,
     "id": "emilkowalski",
     "last_active": null,
     "links": {
@@ -3119,7 +3153,7 @@
     },
     "name": "emilkowalski",
     "recent_work": [],
-    "score": 6.0,
+    "score": 9.0,
     "score_history": [
       {
         "day": "2026-12-02",
@@ -3128,6 +3162,10 @@
       {
         "day": "2026-12-03",
         "score": 3.0
+      },
+      {
+        "day": "2026-12-14",
+        "score": 3.0
       }
     ],
     "status": "rising",
@@ -3135,7 +3173,7 @@
     "why_follow": ""
   },
   {
-    "above_threshold_runs": 22,
+    "above_threshold_runs": 23,
     "id": "erkamyaman",
     "last_active": "2026-12-13",
     "links": {
@@ -3148,6 +3186,12 @@
         "published": "2026-12-13T19:12:28Z",
         "title": "Active in erkamyaman/angular-anything",
         "url": "https://github.com/erkamyaman/angular-anything"
+      },
+      {
+        "person_id": "erkamyaman",
+        "published": "2026-12-13T12:09:43Z",
+        "title": "Active in erkamyaman/rust-anything",
+        "url": "https://github.com/erkamyaman/rust-anything"
       },
       {
         "person_id": "erkamyaman",
@@ -3184,12 +3228,6 @@
         "published": "2026-12-12T13:38:16Z",
         "title": "Active in NghiaNguyenPhuocHuu/safe-anything",
         "url": "https://github.com/NghiaNguyenPhuocHuu/safe-anything"
-      },
-      {
-        "person_id": "erkamyaman",
-        "published": "2026-12-12T13:27:52Z",
-        "title": "Active in erkamyaman/rust-anything",
-        "url": "https://github.com/erkamyaman/rust-anything"
       },
       {
         "person_id": "erkamyaman",
@@ -3264,7 +3302,7 @@
         "url": "https://github.com/tridev-tej/rust-anything"
       }
     ],
-    "score": 135.0,
+    "score": 141.0,
     "score_history": [
       {
         "day": "2026-11-21",
@@ -3357,6 +3395,10 @@
       {
         "day": "2026-12-13",
         "score": 6.0
+      },
+      {
+        "day": "2026-12-14",
+        "score": 6.0
       }
     ],
     "status": "followed",
@@ -3374,21 +3416,33 @@
     "recent_work": [
       {
         "person_id": "ersinkoc",
+        "published": "2026-12-13T23:31:36Z",
+        "title": "Active in ninedeploy/ninedeploy",
+        "url": "https://github.com/ninedeploy/ninedeploy"
+      },
+      {
+        "person_id": "ersinkoc",
         "published": "2026-12-13T19:26:18Z",
         "title": "Active in ersinkoc/phonebox",
         "url": "https://github.com/ersinkoc/phonebox"
       },
       {
         "person_id": "ersinkoc",
-        "published": "2026-12-13T04:56:24Z",
-        "title": "Active in ersinkoc/Agora",
-        "url": "https://github.com/ersinkoc/Agora"
+        "published": "2026-12-13T11:41:00Z",
+        "title": "Active in ersinkoc/OneTool",
+        "url": "https://github.com/ersinkoc/OneTool"
       },
       {
         "person_id": "ersinkoc",
-        "published": "2026-12-11T15:24:17Z",
-        "title": "Active in ninedeploy/ninedeploy",
-        "url": "https://github.com/ninedeploy/ninedeploy"
+        "published": "2026-12-12T21:53:09Z",
+        "title": "Active in cobaltdb/cobaltdb",
+        "url": "https://github.com/cobaltdb/cobaltdb"
+      },
+      {
+        "person_id": "ersinkoc",
+        "published": "2026-12-11T22:48:35Z",
+        "title": "Active in ersinkoc/Agora",
+        "url": "https://github.com/ersinkoc/Agora"
       },
       {
         "person_id": "ersinkoc",
@@ -3479,18 +3533,6 @@
         "published": "2026-12-04T08:20:14Z",
         "title": "Active in ersinkoc/Scrollex",
         "url": "https://github.com/ersinkoc/Scrollex"
-      },
-      {
-        "person_id": "ersinkoc",
-        "published": "2026-12-04T08:18:52Z",
-        "title": "Active in ersinkoc/RequestKit",
-        "url": "https://github.com/ersinkoc/RequestKit"
-      },
-      {
-        "person_id": "ersinkoc",
-        "published": "2026-12-04T08:18:39Z",
-        "title": "Active in ersinkoc/ReactScope",
-        "url": "https://github.com/ersinkoc/ReactScope"
       }
     ],
     "score": 54.0,
@@ -3575,7 +3617,7 @@
   {
     "above_threshold_runs": 0,
     "id": "eugene-yan",
-    "last_active": "2026-11-22",
+    "last_active": "2026-12-12",
     "links": {
       "github": "https://github.com/eugeneyan",
       "rss": "https://eugeneyan.com/rss/",
@@ -3583,6 +3625,12 @@
     },
     "name": "Eugene Yan",
     "recent_work": [
+      {
+        "person_id": "eugene-yan",
+        "published": "2026-12-12T00:00:00Z",
+        "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+        "url": "https://eugeneyan.com/speaking/neurips-2026"
+      },
       {
         "person_id": "eugene-yan",
         "published": "2026-11-22T00:00:00Z",
@@ -3689,7 +3737,7 @@
     "why_follow": ""
   },
   {
-    "above_threshold_runs": 0,
+    "above_threshold_runs": 1,
     "id": "gary23w",
     "last_active": "2026-12-13",
     "links": {
@@ -3697,6 +3745,12 @@
     },
     "name": "gary23w",
     "recent_work": [
+      {
+        "person_id": "gary23w",
+        "published": "2026-12-13T21:40:45Z",
+        "title": "Active in gary23w/sentinels",
+        "url": "https://github.com/gary23w/sentinels"
+      },
       {
         "person_id": "gary23w",
         "published": "2026-12-13T16:14:51Z",
@@ -3711,15 +3765,15 @@
       },
       {
         "person_id": "gary23w",
-        "published": "2026-12-13T00:19:42Z",
-        "title": "Active in gary23w/scoop-agent-garrett",
-        "url": "https://github.com/gary23w/scoop-agent-garrett"
+        "published": "2026-12-13T00:28:11Z",
+        "title": "Active in gary23w/agent-garrett",
+        "url": "https://github.com/gary23w/agent-garrett"
       },
       {
         "person_id": "gary23w",
-        "published": "2026-12-12T15:46:35Z",
-        "title": "Active in gary23w/agent-garrett",
-        "url": "https://github.com/gary23w/agent-garrett"
+        "published": "2026-12-13T00:19:42Z",
+        "title": "Active in gary23w/scoop-agent-garrett",
+        "url": "https://github.com/gary23w/scoop-agent-garrett"
       },
       {
         "person_id": "gary23w",
@@ -3812,7 +3866,7 @@
         "url": "https://github.com/gary23w/staged-recipes"
       }
     ],
-    "score": 37.0,
+    "score": 40.0,
     "score_history": [
       {
         "day": "2026-11-28",
@@ -3861,6 +3915,10 @@
       {
         "day": "2026-12-11",
         "score": 3.0
+      },
+      {
+        "day": "2026-12-14",
+        "score": 3.0
       }
     ],
     "status": "followed",
@@ -3870,7 +3928,7 @@
   {
     "above_threshold_runs": 0,
     "id": "geoffrey-huntley",
-    "last_active": "2026-12-12",
+    "last_active": "2026-12-14",
     "links": {
       "github": "https://github.com/ghuntley",
       "rss": "https://ghuntley.com/rss/",
@@ -3880,7 +3938,19 @@
     "recent_work": [
       {
         "person_id": "geoffrey-huntley",
-        "published": "2026-12-12T21:48:42Z",
+        "published": "2026-12-14T00:35:37Z",
+        "title": "automatically verifying software via loops of agony",
+        "url": "https://ghuntley.com/agony/"
+      },
+      {
+        "person_id": "geoffrey-huntley",
+        "published": "2026-12-13T06:11:27Z",
+        "title": "Active in ghuntley/underclass",
+        "url": "https://github.com/ghuntley/underclass"
+      },
+      {
+        "person_id": "geoffrey-huntley",
+        "published": "2026-12-12T22:37:47Z",
         "title": "Active in ghuntley/labs",
         "url": "https://github.com/ghuntley/labs"
       },
@@ -3907,12 +3977,6 @@
         "published": "2026-11-11T19:38:58Z",
         "title": "the answer to ai is engineering",
         "url": "https://ghuntley.com/answer/"
-      },
-      {
-        "person_id": "geoffrey-huntley",
-        "published": "2026-11-02T10:08:19Z",
-        "title": "Active in ghuntley/underclass",
-        "url": "https://github.com/ghuntley/underclass"
       },
       {
         "person_id": "geoffrey-huntley",
@@ -3981,14 +4045,19 @@
         "url": "https://ghuntley.com/tier/"
       }
     ],
-    "score": 0.0,
-    "score_history": [],
+    "score": 1.0,
+    "score_history": [
+      {
+        "day": "2026-12-14",
+        "score": 1.0
+      }
+    ],
     "status": "seed",
     "what_to_learn": "Loop design, context discipline and specs that let agents run unattended.",
     "why_follow": "Pushes autonomous coding-agent loops to their limits."
   },
   {
-    "above_threshold_runs": 1,
+    "above_threshold_runs": 2,
     "id": "gogoymh",
     "last_active": null,
     "links": {
@@ -3996,7 +4065,7 @@
     },
     "name": "gogoymh",
     "recent_work": [],
-    "score": 6.0,
+    "score": 9.0,
     "score_history": [
       {
         "day": "2026-12-12",
@@ -4005,9 +4074,13 @@
       {
         "day": "2026-12-13",
         "score": 3.0
+      },
+      {
+        "day": "2026-12-14",
+        "score": 3.0
       }
     ],
-    "status": "rising",
+    "status": "followed",
     "what_to_learn": "",
     "why_follow": ""
   },
@@ -4313,7 +4386,7 @@
   {
     "above_threshold_runs": 0,
     "id": "jesse-vincent",
-    "last_active": "2026-12-13",
+    "last_active": "2026-12-14",
     "links": {
       "github": "https://github.com/obra",
       "web": "http://fsck.com"
@@ -4322,7 +4395,7 @@
     "recent_work": [
       {
         "person_id": "jesse-vincent",
-        "published": "2026-12-13T19:24:16Z",
+        "published": "2026-12-14T00:53:01Z",
         "title": "Active in prime-radiant-inc/evener",
         "url": "https://github.com/prime-radiant-inc/evener"
       },
@@ -4706,19 +4779,19 @@
       },
       {
         "person_id": "matt-pocock",
-        "published": "2026-12-13T16:32:06Z",
+        "published": "2026-12-13T11:00:29Z",
         "title": "Active in mattpocock/cookout",
         "url": "https://github.com/mattpocock/cookout"
       },
       {
         "person_id": "matt-pocock",
-        "published": "2026-12-12T09:58:48Z",
+        "published": "2026-12-13T09:17:23Z",
         "title": "Active in mattpocock/sandcastle",
         "url": "https://github.com/mattpocock/sandcastle"
       },
       {
         "person_id": "matt-pocock",
-        "published": "2026-12-12T09:20:53Z",
+        "published": "2026-12-13T08:56:46Z",
         "title": "Active in mattpocock/skills",
         "url": "https://github.com/mattpocock/skills"
       },
@@ -4808,7 +4881,7 @@
     "why_follow": "Turns TypeScript and AI-assisted coding into small, repeatable workflows."
   },
   {
-    "above_threshold_runs": 0,
+    "above_threshold_runs": 1,
     "id": "meka-im",
     "last_active": "2026-12-08",
     "links": {
@@ -4823,7 +4896,7 @@
         "url": "https://github.com/meka-im/google-trends-for-agent"
       }
     ],
-    "score": 6.0,
+    "score": 9.0,
     "score_history": [
       {
         "day": "2026-12-11",
@@ -4832,6 +4905,10 @@
       {
         "day": "2026-12-12",
         "score": 3.0
+      },
+      {
+        "day": "2026-12-14",
+        "score": 3.0
       }
     ],
     "status": "followed",
@@ -4839,7 +4916,7 @@
     "why_follow": ""
   },
   {
-    "above_threshold_runs": 0,
+    "above_threshold_runs": 1,
     "id": "mingzi206-gh",
     "last_active": null,
     "links": {
@@ -4847,10 +4924,14 @@
     },
     "name": "mingzi206-gh",
     "recent_work": [],
-    "score": 3.0,
+    "score": 6.0,
     "score_history": [
       {
         "day": "2026-12-13",
+        "score": 3.0
+      },
+      {
+        "day": "2026-12-14",
         "score": 3.0
       }
     ],
@@ -4906,7 +4987,7 @@
     "why_follow": ""
   },
   {
-    "above_threshold_runs": 22,
+    "above_threshold_runs": 23,
     "id": "morluto",
     "last_active": "2026-12-13",
     "links": {
@@ -4916,9 +4997,15 @@
     "recent_work": [
       {
         "person_id": "morluto",
-        "published": "2026-12-13T17:16:35Z",
+        "published": "2026-12-13T09:31:46Z",
         "title": "Active in Human-Agent-Society/reef",
         "url": "https://github.com/Human-Agent-Society/reef"
+      },
+      {
+        "person_id": "morluto",
+        "published": "2026-12-13T09:02:37Z",
+        "title": "Active in morluto/reef",
+        "url": "https://github.com/morluto/reef"
       },
       {
         "person_id": "morluto",
@@ -4955,12 +5042,6 @@
         "published": "2026-12-05T00:07:45Z",
         "title": "Active in morluto/reef-client",
         "url": "https://github.com/morluto/reef-client"
-      },
-      {
-        "person_id": "morluto",
-        "published": "2026-12-04T21:44:11Z",
-        "title": "Active in morluto/reef",
-        "url": "https://github.com/morluto/reef"
       },
       {
         "person_id": "morluto",
@@ -5035,7 +5116,7 @@
         "url": "https://github.com/mvanhorn/rea"
       }
     ],
-    "score": 69.0,
+    "score": 72.0,
     "score_history": [
       {
         "day": "2026-11-21",
@@ -5128,6 +5209,10 @@
       {
         "day": "2026-12-13",
         "score": 3.0
+      },
+      {
+        "day": "2026-12-14",
+        "score": 3.0
       }
     ],
     "status": "followed",
@@ -5135,7 +5220,7 @@
     "why_follow": ""
   },
   {
-    "above_threshold_runs": 2,
+    "above_threshold_runs": 3,
     "id": "mrnote-ai",
     "last_active": "2026-12-02",
     "links": {
@@ -5150,7 +5235,7 @@
         "url": "https://github.com/mrnote-ai/MRNote"
       }
     ],
-    "score": 9.0,
+    "score": 12.0,
     "score_history": [
       {
         "day": "2026-12-11",
@@ -5163,6 +5248,10 @@
       {
         "day": "2026-12-13",
         "score": 3.0
+      },
+      {
+        "day": "2026-12-14",
+        "score": 3.0
       }
     ],
     "status": "followed",
@@ -5170,14 +5259,50 @@
     "why_follow": ""
   },
   {
-    "above_threshold_runs": 19,
+    "above_threshold_runs": 20,
     "id": "mvanhorn",
-    "last_active": "2026-12-13",
+    "last_active": "2026-12-14",
     "links": {
       "github": "https://github.com/mvanhorn"
     },
     "name": "mvanhorn",
     "recent_work": [
+      {
+        "person_id": "mvanhorn",
+        "published": "2026-12-14T01:21:51Z",
+        "title": "Active in zerx-lab/FluxDown",
+        "url": "https://github.com/zerx-lab/FluxDown"
+      },
+      {
+        "person_id": "mvanhorn",
+        "published": "2026-12-14T00:00:53Z",
+        "title": "Active in mvanhorn/skylight",
+        "url": "https://github.com/mvanhorn/skylight"
+      },
+      {
+        "person_id": "mvanhorn",
+        "published": "2026-12-13T23:55:09Z",
+        "title": "Active in mvanhorn/panda-panda-panda",
+        "url": "https://github.com/mvanhorn/panda-panda-panda"
+      },
+      {
+        "person_id": "mvanhorn",
+        "published": "2026-12-13T23:52:05Z",
+        "title": "Active in mvanhorn/cadence",
+        "url": "https://github.com/mvanhorn/cadence"
+      },
+      {
+        "person_id": "mvanhorn",
+        "published": "2026-12-13T23:48:50Z",
+        "title": "Active in mvanhorn/Symphonia",
+        "url": "https://github.com/mvanhorn/Symphonia"
+      },
+      {
+        "person_id": "mvanhorn",
+        "published": "2026-12-13T23:29:22Z",
+        "title": "Active in mvanhorn/Snapzy",
+        "url": "https://github.com/mvanhorn/Snapzy"
+      },
       {
         "person_id": "mvanhorn",
         "published": "2026-12-13T19:17:33Z",
@@ -5228,6 +5353,18 @@
       },
       {
         "person_id": "mvanhorn",
+        "published": "2026-12-13T06:04:37Z",
+        "title": "Active in mvanhorn/qwen-code",
+        "url": "https://github.com/mvanhorn/qwen-code"
+      },
+      {
+        "person_id": "mvanhorn",
+        "published": "2026-12-13T05:50:46Z",
+        "title": "Active in mvanhorn/btcwallet",
+        "url": "https://github.com/mvanhorn/btcwallet"
+      },
+      {
+        "person_id": "mvanhorn",
         "published": "2026-12-13T05:44:19Z",
         "title": "Active in mvanhorn/kafkactl",
         "url": "https://github.com/mvanhorn/kafkactl"
@@ -5249,57 +5386,9 @@
         "published": "2026-12-13T01:23:03Z",
         "title": "Active in mvanhorn/pr-demo-assets",
         "url": "https://github.com/mvanhorn/pr-demo-assets"
-      },
-      {
-        "person_id": "mvanhorn",
-        "published": "2026-12-13T00:44:42Z",
-        "title": "Active in basic-intelligence/committed",
-        "url": "https://github.com/basic-intelligence/committed"
-      },
-      {
-        "person_id": "mvanhorn",
-        "published": "2026-12-13T00:41:01Z",
-        "title": "Active in automazeio/vibeproxy",
-        "url": "https://github.com/automazeio/vibeproxy"
-      },
-      {
-        "person_id": "mvanhorn",
-        "published": "2026-12-13T00:37:02Z",
-        "title": "Active in owntracks/android",
-        "url": "https://github.com/owntracks/android"
-      },
-      {
-        "person_id": "mvanhorn",
-        "published": "2026-12-13T00:31:51Z",
-        "title": "Active in lgse/strata",
-        "url": "https://github.com/lgse/strata"
-      },
-      {
-        "person_id": "mvanhorn",
-        "published": "2026-12-13T00:28:03Z",
-        "title": "Active in devnchill/dotNix",
-        "url": "https://github.com/devnchill/dotNix"
-      },
-      {
-        "person_id": "mvanhorn",
-        "published": "2026-12-13T00:22:32Z",
-        "title": "Active in eclipse-syson/syson",
-        "url": "https://github.com/eclipse-syson/syson"
-      },
-      {
-        "person_id": "mvanhorn",
-        "published": "2026-12-13T00:17:59Z",
-        "title": "Active in redbadger/crux",
-        "url": "https://github.com/redbadger/crux"
-      },
-      {
-        "person_id": "mvanhorn",
-        "published": "2026-12-13T00:14:01Z",
-        "title": "Active in cadeyrn/enterprise-policy-generator",
-        "url": "https://github.com/cadeyrn/enterprise-policy-generator"
       }
     ],
-    "score": 60.0,
+    "score": 63.0,
     "score_history": [
       {
         "day": "2026-11-24",
@@ -5379,6 +5468,10 @@
       },
       {
         "day": "2026-12-13",
+        "score": 3.0
+      },
+      {
+        "day": "2026-12-14",
         "score": 3.0
       }
     ],
@@ -5446,9 +5539,9 @@
     "why_follow": ""
   },
   {
-    "above_threshold_runs": 22,
+    "above_threshold_runs": 23,
     "id": "pbakaus",
-    "last_active": "2026-12-12",
+    "last_active": "2026-12-14",
     "links": {
       "github": "https://github.com/pbakaus"
     },
@@ -5456,8 +5549,8 @@
     "recent_work": [
       {
         "person_id": "pbakaus",
-        "published": "2026-12-12T04:53:10Z",
-        "title": "Released pbakaus/impeccable",
+        "published": "2026-12-14T01:16:49Z",
+        "title": "Active in pbakaus/impeccable",
         "url": "https://github.com/pbakaus/impeccable"
       },
       {
@@ -5479,7 +5572,7 @@
         "url": "https://github.com/pristine-test-org/hr-pilot-vercel-2"
       }
     ],
-    "score": 69.0,
+    "score": 72.0,
     "score_history": [
       {
         "day": "2026-11-21",
@@ -5572,6 +5665,10 @@
       {
         "day": "2026-12-13",
         "score": 3.0
+      },
+      {
+        "day": "2026-12-14",
+        "score": 3.0
       }
     ],
     "status": "followed",
@@ -5589,25 +5686,31 @@
     "recent_work": [
       {
         "person_id": "phuryn",
-        "published": "2026-12-13T16:20:04Z",
-        "title": "Released phuryn/product-engineering",
-        "url": "https://github.com/phuryn/product-engineering"
-      },
-      {
-        "person_id": "phuryn",
-        "published": "2026-12-13T14:46:07Z",
+        "published": "2026-12-13T22:53:08Z",
         "title": "Released phuryn/askone",
         "url": "https://github.com/phuryn/askone"
       },
       {
         "person_id": "phuryn",
-        "published": "2026-12-13T13:48:54Z",
+        "published": "2026-12-13T22:12:14Z",
+        "title": "Released phuryn/staygreen",
+        "url": "https://github.com/phuryn/staygreen"
+      },
+      {
+        "person_id": "phuryn",
+        "published": "2026-12-13T21:29:25Z",
+        "title": "Released phuryn/product-engineering",
+        "url": "https://github.com/phuryn/product-engineering"
+      },
+      {
+        "person_id": "phuryn",
+        "published": "2026-12-13T20:29:32Z",
         "title": "Released phuryn/grok-build-vscode",
         "url": "https://github.com/phuryn/grok-build-vscode"
       },
       {
         "person_id": "phuryn",
-        "published": "2026-12-12T16:04:42Z",
+        "published": "2026-12-13T11:38:12Z",
         "title": "Active in phuryn/inwitness",
         "url": "https://github.com/phuryn/inwitness"
       },
@@ -5634,12 +5737,6 @@
         "published": "2026-12-04T12:17:43Z",
         "title": "Active in phuryn/askone-pm-with-claude",
         "url": "https://github.com/phuryn/askone-pm-with-claude"
-      },
-      {
-        "person_id": "phuryn",
-        "published": "2026-12-03T03:45:24Z",
-        "title": "Active in phuryn/staygreen",
-        "url": "https://github.com/phuryn/staygreen"
       },
       {
         "person_id": "phuryn",
@@ -5690,12 +5787,18 @@
   {
     "above_threshold_runs": 0,
     "id": "pierridotite",
-    "last_active": "2026-12-11",
+    "last_active": "2026-12-13",
     "links": {
       "github": "https://github.com/pierridotite"
     },
     "name": "pierridotite",
     "recent_work": [
+      {
+        "person_id": "pierridotite",
+        "published": "2026-12-13T09:29:45Z",
+        "title": "Active in pierridotite/hortenia-tests-agents",
+        "url": "https://github.com/pierridotite/hortenia-tests-agents"
+      },
       {
         "person_id": "pierridotite",
         "published": "2026-12-11T13:41:59Z",
@@ -5719,12 +5822,6 @@
         "published": "2026-12-11T00:04:13Z",
         "title": "Active in pierridotite/mobile-agent-testers",
         "url": "https://github.com/pierridotite/mobile-agent-testers"
-      },
-      {
-        "person_id": "pierridotite",
-        "published": "2026-12-09T22:58:21Z",
-        "title": "Active in pierridotite/hortenia-tests-agents",
-        "url": "https://github.com/pierridotite/hortenia-tests-agents"
       },
       {
         "person_id": "pierridotite",
@@ -5785,7 +5882,7 @@
     "recent_work": [
       {
         "person_id": "qianyiai",
-        "published": "2026-12-13T03:13:24Z",
+        "published": "2026-12-13T02:09:58Z",
         "title": "Active in qianyiai/KuroCat",
         "url": "https://github.com/qianyiai/KuroCat"
       },
@@ -6119,7 +6216,7 @@
     "why_follow": ""
   },
   {
-    "above_threshold_runs": 1,
+    "above_threshold_runs": 0,
     "id": "sherwinvishesh",
     "last_active": "2026-12-13",
     "links": {
@@ -6208,7 +6305,7 @@
       },
       {
         "person_id": "shreya-shankar",
-        "published": "2026-12-13T01:06:02Z",
+        "published": "2026-12-13T00:52:51Z",
         "title": "Active in fsdatalab/quail",
         "url": "https://github.com/fsdatalab/quail"
       },
@@ -6328,7 +6425,7 @@
     "why_follow": "Researches LLM pipelines, evals and human-in-the-loop quality."
   },
   {
-    "above_threshold_runs": 6,
+    "above_threshold_runs": 7,
     "id": "simon-willison",
     "last_active": "2026-12-13",
     "links": {
@@ -6340,25 +6437,37 @@
     "recent_work": [
       {
         "person_id": "simon-willison",
+        "published": "2026-12-13T23:45:15Z",
+        "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+        "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+      },
+      {
+        "person_id": "simon-willison",
+        "published": "2026-12-13T22:16:51Z",
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+      },
+      {
+        "person_id": "simon-willison",
         "published": "2026-12-13T18:07:08Z",
         "title": "Active in simonw/datasette-lite",
         "url": "https://github.com/simonw/datasette-lite"
       },
       {
         "person_id": "simon-willison",
-        "published": "2026-12-13T10:52:18Z",
+        "published": "2026-12-13T10:52:19Z",
         "title": "Active in simonw/datasette",
         "url": "https://github.com/simonw/datasette"
       },
       {
         "person_id": "simon-willison",
-        "published": "2026-12-13T03:02:24Z",
+        "published": "2026-12-13T03:01:27Z",
         "title": "Active in simonw/battledrones",
         "url": "https://github.com/simonw/battledrones"
       },
       {
         "person_id": "simon-willison",
-        "published": "2026-12-13T00:54:28Z",
+        "published": "2026-12-13T00:42:59Z",
         "title": "Active in simonw/datasette.io",
         "url": "https://github.com/simonw/datasette.io"
       },
@@ -6445,21 +6554,9 @@
         "published": "2026-12-11T01:33:20Z",
         "title": "Active in simonw/simonwillisonblog",
         "url": "https://github.com/simonw/simonwillisonblog"
-      },
-      {
-        "person_id": "simon-willison",
-        "published": "2026-12-10T23:29:13Z",
-        "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-        "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/"
-      },
-      {
-        "person_id": "simon-willison",
-        "published": "2026-12-10T23:17:18Z",
-        "title": "sqlite-utils 4.3",
-        "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/"
       }
     ],
-    "score": 37.0,
+    "score": 39.0,
     "score_history": [
       {
         "day": "2026-11-20",
@@ -6536,6 +6633,10 @@
       {
         "day": "2026-12-13",
         "score": 3.0
+      },
+      {
+        "day": "2026-12-14",
+        "score": 2.0
       }
     ],
     "status": "seed",
@@ -6727,15 +6828,15 @@
     "recent_work": [
       {
         "person_id": "swyx",
-        "published": "2026-12-12T18:47:34Z",
-        "title": "Active in swyxio/swyxdotio",
-        "url": "https://github.com/swyxio/swyxdotio"
-      },
-      {
-        "person_id": "swyx",
         "published": "2026-12-12T03:55:21Z",
         "title": "Active in smol-ai/ainews-web-2025",
         "url": "https://github.com/smol-ai/ainews-web-2025"
+      },
+      {
+        "person_id": "swyx",
+        "published": "2026-12-11T20:18:37Z",
+        "title": "Active in swyxio/swyxdotio",
+        "url": "https://github.com/swyxio/swyxdotio"
       },
       {
         "person_id": "swyx",
@@ -6877,9 +6978,9 @@
     "why_follow": ""
   },
   {
-    "above_threshold_runs": 10,
+    "above_threshold_runs": 11,
     "id": "tt-a1i",
-    "last_active": "2026-12-12",
+    "last_active": "2026-12-14",
     "links": {
       "github": "https://github.com/tt-a1i"
     },
@@ -6887,13 +6988,19 @@
     "recent_work": [
       {
         "person_id": "tt-a1i",
-        "published": "2026-12-12T23:09:06Z",
+        "published": "2026-12-14T01:28:18Z",
         "title": "Active in openpi-dev/openpi",
         "url": "https://github.com/openpi-dev/openpi"
       },
       {
         "person_id": "tt-a1i",
-        "published": "2026-12-12T17:13:28Z",
+        "published": "2026-12-13T06:25:01Z",
+        "title": "Active in tt-a1i/agent-worker",
+        "url": "https://github.com/tt-a1i/agent-worker"
+      },
+      {
+        "person_id": "tt-a1i",
+        "published": "2026-12-13T06:11:29Z",
         "title": "Active in tt-a1i/archify",
         "url": "https://github.com/tt-a1i/archify"
       },
@@ -6908,12 +7015,6 @@
         "published": "2026-12-11T01:44:05Z",
         "title": "Active in Jay1023CN/archify",
         "url": "https://github.com/Jay1023CN/archify"
-      },
-      {
-        "person_id": "tt-a1i",
-        "published": "2026-12-09T04:25:33Z",
-        "title": "Active in tt-a1i/agent-worker",
-        "url": "https://github.com/tt-a1i/agent-worker"
       },
       {
         "person_id": "tt-a1i",
@@ -7006,7 +7107,7 @@
         "url": "https://github.com/goatliamia/archify"
       }
     ],
-    "score": 57.0,
+    "score": 60.0,
     "score_history": [
       {
         "day": "2026-11-21",
@@ -7083,6 +7184,10 @@
       {
         "day": "2026-12-13",
         "score": 3.0
+      },
+      {
+        "day": "2026-12-14",
+        "score": 3.0
       }
     ],
     "status": "followed",
@@ -7110,7 +7215,7 @@
     "why_follow": ""
   },
   {
-    "above_threshold_runs": 9,
+    "above_threshold_runs": 10,
     "id": "wrong-nebula",
     "last_active": "2026-12-12",
     "links": {
@@ -7120,7 +7225,7 @@
     "recent_work": [
       {
         "person_id": "wrong-nebula",
-        "published": "2026-12-12T22:10:33Z",
+        "published": "2026-12-12T22:38:10Z",
         "title": "Active in wrong-nebula/sculta",
         "url": "https://github.com/wrong-nebula/sculta"
       },
@@ -7239,7 +7344,7 @@
         "url": "https://github.com/HEOJUNFO/sculta"
       }
     ],
-    "score": 36.0,
+    "score": 39.0,
     "score_history": [
       {
         "day": "2026-12-04",
@@ -7279,6 +7384,10 @@
       },
       {
         "day": "2026-12-13",
+        "score": 3.0
+      },
+      {
+        "day": "2026-12-14",
         "score": 3.0
       }
     ],
