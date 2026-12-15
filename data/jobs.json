@@ -34,7 +34,7 @@
       "MLOps": 2,
       "PyTorch": 3,
       "RAG": 4,
-      "agents": 47,
+      "agents": 48,
       "evals": 9,
       "fine-tuning": 1,
       "vector database": 0
@@ -42,14 +42,14 @@
     "market": "global",
     "month": "2026-12",
     "notable_roles": [
+      "instasupply | senior full-stack engineer (backend-focused) | remote (india) | full-time | ₹12–18 lpa | https://instasupp",
+      "spendai | customer success lead | seattle, wa | onsite | full-time | $110k–$200k",
       "mani | founding software architect, ot cybersecurity engineer, ui/ux design fellow | remote ([eligible countries])",
       "half radiation llc | offensive security / red team engineer (full-time or fractional) | remote (global)",
-      "revieve | senior infrastructure engineer | remote | full-time |",
-      "habi labs | ai writing specialist | remote (us/canada) | part-time | $25 usd/hour",
-      "applications closed"
+      "revieve | senior infrastructure engineer | remote | full-time |"
     ],
     "source": "jobs-hn",
-    "total_posts": 225
+    "total_posts": 227
   },
   {
     "id": "global-jobs-remoteok-2026-11",
@@ -82,11 +82,11 @@
     "keyword_counts": {
       "LLM": 1,
       "LangChain": 0,
-      "MCP": 0,
+      "MCP": 1,
       "MLOps": 1,
       "PyTorch": 0,
       "RAG": 0,
-      "agents": 11,
+      "agents": 14,
       "evals": 0,
       "fine-tuning": 0,
       "vector database": 0
@@ -95,10 +95,10 @@
     "month": "2026-12",
     "notable_roles": [
       "senior product marketing manager",
-      "regional sales director - commercial, new york",
-      "staff backend engineer, unified search and query api",
-      "senior backend engineer, gitlab orbit",
-      "senior it systems engineer"
+      "senior/staff engineer - agent shield",
+      "ai software engineer",
+      "staff backend engineer, sf extensibility and ecosystem",
+      "regional sales director - commercial, new york"
     ],
     "source": "jobs-remoteok",
     "total_posts": 100
