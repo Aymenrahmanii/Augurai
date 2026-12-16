@@ -44,6 +44,10 @@
     "text": "Simon Willison quotes Scott Aaronson, who argues that LLMs are opening up a whole new area of mathematical truth in complexity theory, not just one-off solutions. He compares it to the first microscope and telescope."
   },
   {
+    "id": "04de41762b3c5f04",
+    "text": "Track Action Model repurposes a pretrained video-diffusion 3D point tracker as a robot manipulation policy."
+  },
+  {
     "id": "0667a519c65042ee",
     "text": "A project aimed at running different LLMs on the smallest devices possible."
   },
@@ -352,6 +356,10 @@
     "text": "A free, open-source local file launcher that searches documents, code and screenshots using OCR and semantic search, with MCP access for agents."
   },
   {
+    "id": "26014f39c0a66ca3",
+    "text": "First alpha of a Datasette Agent plugin that executes agent code in a Fly Sprites 2.0 sandbox."
+  },
+  {
     "id": "274d9af97cd7da89",
     "text": "PyRUA-Coder 1.0 is a robot-use agent that uses code-based rather than text-based action representation, aiming to combine real-time execution with open-world generalization."
   },
@@ -414,6 +422,10 @@
   {
     "id": "3175ddbd94acab2f",
     "text": "A release of simonw/datasette-remote-metadata was recorded; no details were given."
+  },
+  {
+    "id": "31b0ca330bad3bc7",
+    "text": "A voice assistant for the PC that answers only the owner's voice, with an offline wake word and a local Ollama fallback. It is built on Stanford's OpenJarvis."
   },
   {
     "id": "32ad3debcf5d32d7",
@@ -532,8 +544,16 @@
     "text": "A swyx post titled as a design audit of an AI-built GitHub clone; the feed text contains only a slug, so no findings are available."
   },
   {
+    "id": "3f4189803277a6c1",
+    "text": "Report introducing HiDream-O1-Video and HiDream-A1 video models aimed at faithful physical dynamics and causal consequences."
+  },
+  {
     "id": "3fd180609c9e4b0e",
     "text": "Recent activity in the tt-a1i/pickup repository; no description was given."
+  },
+  {
+    "id": "4008a31373304bcf",
+    "text": "Introduces TouchAtlas, a dataset of 32,081 vision-tactile-language-action trajectories across 105 tasks, plus hierarchical world action models."
   },
   {
     "id": "40c794d129c76d7c",
@@ -644,6 +664,10 @@
     "text": "Simon Willison's Hacker News comment on the NYT's warning about Photoshop AI features. A NYT photographer who shot his portrait refused to retouch a possible shirt stain, saying the paper allows only cropping and balancing."
   },
   {
+    "id": "4ff0dc14799fdb3f",
+    "text": "Simon Willison demos a plugin that runs Datasette Agent's code in a Fly Sprites 2.0 sandbox. He wants it for data imports and cleanup that plain SQL cannot express."
+  },
+  {
     "id": "50feeb157090174b",
     "text": "This paper builds image generation on pretrained vision-language models by using their own representations, in a unified understanding-and-generation setup."
   },
@@ -724,6 +748,10 @@
     "text": "MCP server that rewrites academic text and DOCX/HWPX files in the user's own writing style and shows AI-detection results before and after."
   },
   {
+    "id": "5c452a21fca24b96",
+    "text": "An MCP server for querying public education data with governed SQL. It claims #2 on BIRD LiveSQLBench Large for its agami-core base."
+  },
+  {
     "id": "5c77c8b3affe173f",
     "text": "A web design engine for AI coding agents. It offers 7 WCAG-checked archetypes, Tailwind v4 and shadcn exporters, a 67-check evidence gate with auto-fixer, and a 6-tool MCP server."
   },
@@ -784,6 +812,10 @@
     "text": "In an Ask HN reply, Simon Willison advises learning the lower layers of the stack, as Brad Fitzpatrick did, and says AI speeds up learning if used thoughtfully, for example to build interactive explainers. He also suggests setting yourself challenges."
   },
   {
+    "id": "652e300431485d87",
+    "text": "Sage Evolve is an open-source framework for self-evolving post-training that uses dynamic evaluation to avoid saturated static benchmarks."
+  },
+  {
     "id": "65bdf347141fb30c",
     "text": "ReEmbody transfers existing robot demonstration data to new embodiments zero-shot, despite differences in mechanics, action interfaces and cameras."
   },
@@ -836,6 +868,10 @@
     "text": "An MCP server for structural and energy checks (Eurocodes, national rules) that returns clause-cited audit trails. Its outputs are marked as drafts."
   },
   {
+    "id": "6becb63f779235cf",
+    "text": "A Hacker News post calling on Congress to protect open source and open-weight AI."
+  },
+  {
     "id": "6c1467de5d38c2d9",
     "text": "An organisation-scoped MCP server for Axolotl pipelines and reports from ADEQUATA, using OAuth client credentials and requiring an Advanced+ plan."
   },
@@ -854,6 +890,10 @@
   {
     "id": "6d4a47c2eb45424c",
     "text": "Proposes loom attention, which lets a Transformer rewire its circuits at each token by combining vertical attention over earlier heads' outputs with horizontal attention over tokens."
+  },
+  {
+    "id": "6d67acea2336961f",
+    "text": "LiveSpace gives streaming assistants online spatial memory so they can answer questions about objects no longer in view."
   },
   {
     "id": "6d9e85c503824a1e",
@@ -988,6 +1028,14 @@
     "text": "Simon Willison built a small tool that shows how far through the week he is, as a percentage. He compares it with Claude Code's percentage quota, which resets Wednesdays at 11am, to pace his usage."
   },
   {
+    "id": "80aab340094f670e",
+    "text": "An MCP server for searching Facebook and Instagram ads and running Meta, TikTok and Google ad campaigns."
+  },
+  {
+    "id": "80b37d1f6218c5b9",
+    "text": "InnovatorVL-v2 is a dense 9B multimodal model built on Qwen3.5-9B-Base for scientific and general understanding."
+  },
+  {
     "id": "8129f68e260304e7",
     "text": "Tool for rewriting an app in Rust one piece at a time, checking each step against the original's recorded behavior. Covers CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby and Java."
   },
@@ -1108,6 +1156,14 @@
     "text": "A skill that its description says turns prompts into formally verified, production-ready code, written by a former Cursor engineer. The claim is the author's own and is not verified here."
   },
   {
+    "id": "8f8989a21c49ddc2",
+    "text": "Datasette 1.0a49 adds column extraction into a foreign-keyed table, a new API explorer, and better permission-check debugging. Checks are now marked \"used\" only when they gate a real action, and plugins get a request_permission_checks() hook."
+  },
+  {
+    "id": "8fe77cc20e5db79a",
+    "text": "Paper on whether pretrained visual encoders can learn 360° panoramic geometry through latent prediction alone."
+  },
+  {
     "id": "90780b0321ef5a02",
     "text": "An MCP server that stages Meta ads from an AI assistant. Ads are launched paused with every Advantage+ enhancement turned off."
   },
@@ -1142,6 +1198,10 @@
   {
     "id": "93e90517ac8ed1c1",
     "text": "Introduces NoPeBench, a benchmark for whether interactive video world models stop objects passing through physical obstacles. The authors report that none of the open-source models they tested handled this."
+  },
+  {
+    "id": "93ed1039ba9eee69",
+    "text": "An MCP server that makes image and video ads and voiceovers with a chosen model, saved in AdPlay.ai."
   },
   {
     "id": "945658d8b671c301",
@@ -1452,6 +1512,10 @@
     "text": "Release 0.1a0 of datasette-charts-pie, a plugin adding Pie, Donut, Sunburst and Rose chart types to datasette-charts. The author says he built it mainly to exercise the chart-type plugin API."
   },
   {
+    "id": "c21225034e705d3e",
+    "text": "Benchmark for full-duplex audio-visual dialogue, testing when an assistant should change or keep its behaviour."
+  },
+  {
     "id": "c42ae781d050f156",
     "text": "Turns text into vertical 9:16 MP4 video in 100+ styles, with an AI writing each scene as HTML/SVG/WebGL, plus music and English or Vietnamese voice. Exposes MCP, CLI and REST interfaces."
   },
@@ -1492,12 +1556,20 @@
     "text": "Agent skill that turns an idea, plan or codebase into an interactive diagram, for Claude Code, Codex and others."
   },
   {
+    "id": "cc4c4d38c43b9ae0",
+    "text": "First alpha of the abstraction layer behind datasette-agent-sandbox-sprites, currently its only backend."
+  },
+  {
     "id": "ccb9331ad40681b7",
     "text": "Argues computer-use agents lack real-time awareness of screens that change on their own, and proposes proactive perception for them."
   },
   {
     "id": "cf71a125cc26a7a2",
     "text": "StateWeaver is a multi-agent system that coordinates story-state transitions to keep long generated videos consistent as events change the scene."
+  },
+  {
+    "id": "cfa5f4c852166e18",
+    "text": "Paper proposing an agentic world model that creates new regions ahead of the user and keeps evolving outside the current view."
   },
   {
     "id": "d00a84ef2e3d4d5a",
@@ -1730,6 +1802,10 @@
   {
     "id": "f33ffe932448be76",
     "text": "OpenPhysics-Bench is a benchmark of 50 research tasks across seven physics subdomains, 41 of them open research problems. It measures whether autonomous AI agents can make verifiable progress when the best answer is unknown."
+  },
+  {
+    "id": "f3517b3c8be6b36c",
+    "text": "SWE-Quant benchmarks coding agents on quantitative finance tasks, where defects often fail silently instead of crashing."
   },
   {
     "id": "f3cb16c39872cffa",

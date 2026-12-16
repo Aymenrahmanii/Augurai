@@ -36,6 +36,23 @@
     "title": "Ask for images as code so every fix is a targeted edit"
   },
   {
+    "exercise": "Pick a tool you call through one vendor's API. In 10 minutes, write by hand the smallest interface (3 to 5 methods) that would let you swap vendors, then list which methods only exist because of that vendor.",
+    "first_seen": "2026-12-16",
+    "how_to_apply": "1. Build the feature against one concrete provider. 2. Keep provider-specific code in its own module or plugin. 3. When a second provider is needed, pull the shared parts into an interface. 4. Treat the first version as an alpha until the interface survives that second provider.",
+    "id": "build-the-first-backend-then-extract-the-abstraction",
+    "person_id": "simon-willison",
+    "principle": "An abstraction designed before a second use case is a guess. Shipping one concrete backend first shows which parts really vary, so the interface you extract fits real needs.",
+    "reinforced_by": [],
+    "related_skill": null,
+    "source_url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+    "tags": [
+      "architecture",
+      "agents",
+      "sandboxing"
+    ],
+    "title": "Build the first backend, then extract the abstraction"
+  },
+  {
     "exercise": "Pick a small piece of code you wrote recently and predict its output on paper for one input. Then run it and compare. Note where your mental model differed; that gap is what a model without execution access also has.",
     "first_seen": "2026-11-29",
     "how_to_apply": "1. Before starting a generation task, check whether the tool can render or run what it produces.\n2. If not, plan to render the output yourself after every round.\n3. Send back a screenshot plus a one-sentence description of what is wrong.\n4. Prefer tools that can render and inspect their own output when the task is visual.",

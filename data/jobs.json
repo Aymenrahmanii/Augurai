@@ -34,7 +34,7 @@
       "MLOps": 2,
       "PyTorch": 3,
       "RAG": 4,
-      "agents": 49,
+      "agents": 50,
       "evals": 9,
       "fine-tuning": 1,
       "vector database": 0
@@ -42,14 +42,14 @@
     "market": "global",
     "month": "2026-12",
     "notable_roles": [
+      "ojin | staff platform engineer | hybrid (berlin) or remote (cet ±2h) | full-time",
+      "osean labs k.k. | software engineer – ai projects | remote (us) | contract",
       "salesjack | software engineer, senior software engineer, staff software engineer | toronto, on | hybrid (3 days/week in",
       "new lantern | infrastructure / platform engineer | san francisco, ca | onsite | full-time | visa | 220k–300k | https://n",
-      "june (by bridgemaker) | tech lead – marketplace (spryker/php) & tech lead – erp (typescript/react/aws lambda) | berlin m",
-      "starloom ai | founding backend engineer (go), founding ai engineer | remote (worldwide) | equity now, salary + equity af",
-      "affiliate group| software engineer & data analyst | full-time | remote (us & canada) | $90,000 - $150,000 usd"
+      "june (by bridgemaker) | tech lead – marketplace (spryker/php) & tech lead – erp (typescript/react/aws lambda) | berlin m"
     ],
     "source": "jobs-hn",
-    "total_posts": 232
+    "total_posts": 233
   },
   {
     "id": "global-jobs-remoteok-2026-11",
@@ -80,25 +80,25 @@
   {
     "id": "global-jobs-remoteok-2026-12",
     "keyword_counts": {
-      "LLM": 1,
+      "LLM": 0,
       "LangChain": 0,
       "MCP": 1,
       "MLOps": 0,
       "PyTorch": 0,
       "RAG": 0,
-      "agents": 17,
+      "agents": 13,
       "evals": 0,
-      "fine-tuning": 0,
+      "fine-tuning": 1,
       "vector database": 0
     },
     "market": "global",
     "month": "2026-12",
     "notable_roles": [
-      "saas account executive, north america",
-      "staff product designer, ai agents",
-      "public sector partnerships - us",
-      "engineering - internal ai transformation",
-      "safety engineer (backend leaning)"
+      "account manager",
+      "panel content manager",
+      "lead customer value consultant - germany",
+      "talent development internship (master's or phd)",
+      "sales & solutions specialist"
     ],
     "source": "jobs-remoteok",
     "total_posts": 100
