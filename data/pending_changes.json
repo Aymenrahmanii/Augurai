@@ -5,9 +5,207 @@
   "failing_sources": [],
   "first_run": false,
   "new_models": [],
-  "people_work": [],
+  "people_work": [
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-16T04:33:24Z",
+      "title": "Active in sockethub/sockethub",
+      "url": "https://github.com/sockethub/sockethub"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-16T04:29:34Z",
+      "title": "Active in bemanproject/beman-tidy",
+      "url": "https://github.com/bemanproject/beman-tidy"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-16T04:23:23Z",
+      "title": "Active in mvanhorn/panda-panda-panda",
+      "url": "https://github.com/mvanhorn/panda-panda-panda"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-16T04:15:09Z",
+      "title": "Active in igancev/work-reporter",
+      "url": "https://github.com/igancev/work-reporter"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-16T03:35:02Z",
+      "title": "Active in pact-foundation/pact-jvm",
+      "url": "https://github.com/pact-foundation/pact-jvm"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-16T03:30:56Z",
+      "title": "Active in lzhgus/Capso",
+      "url": "https://github.com/lzhgus/Capso"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-16T03:21:51Z",
+      "title": "Active in Lifailon/lazyjournal",
+      "url": "https://github.com/Lifailon/lazyjournal"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-16T03:08:23Z",
+      "title": "Active in c9s/bbgo",
+      "url": "https://github.com/c9s/bbgo"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-16T03:06:44Z",
+      "title": "Active in brainlid/langchain",
+      "url": "https://github.com/brainlid/langchain"
+    },
+    {
+      "person_id": "gogoymh",
+      "published": "2026-12-16T02:30:29Z",
+      "title": "Active in gogoymh/free-self-improving-computer-use",
+      "url": "https://github.com/gogoymh/free-self-improving-computer-use"
+    },
+    {
+      "person_id": "tt-a1i",
+      "published": "2026-12-16T01:14:36Z",
+      "title": "Active in alipajand/archify",
+      "url": "https://github.com/alipajand/archify"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-16T01:01:35Z",
+      "title": "Active in ersinkoc/spacepress",
+      "url": "https://github.com/ersinkoc/spacepress"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-15T23:54:07Z",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-15T22:58:14Z",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-15T22:50:58Z",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-14T20:47:58Z",
+      "title": "Active in Shubham-Mohite7/rea-games",
+      "url": "https://github.com/Shubham-Mohite7/rea-games"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-14T20:18:09Z",
+      "title": "Active in Moaz-Khur/safe-anything",
+      "url": "https://github.com/Moaz-Khur/safe-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-14T20:06:31Z",
+      "title": "Active in XiaoBinGan/unslop-anything",
+      "url": "https://github.com/XiaoBinGan/unslop-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-14T19:59:59Z",
+      "title": "Active in arturbordignon/unslop-anything",
+      "url": "https://github.com/arturbordignon/unslop-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-14T19:46:11Z",
+      "title": "Active in JuanMCanchala/safe-anything",
+      "url": "https://github.com/JuanMCanchala/safe-anything"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-14T15:40:43Z",
+      "title": "Active in 1656351159/llm",
+      "url": "https://github.com/1656351159/llm"
+    }
+  ],
   "promoted": [],
-  "rising": {},
-  "top_hn": [],
-  "top_papers": []
+  "rising": {
+    "agent": [
+      "e327d0bf7b2bd2db",
+      "5a5425d0a25e4649",
+      "4e3134df7e809adb",
+      "42fdbdb8a4195ef4",
+      "33e2797ed5541024",
+      "1741f50e6bd4b41e",
+      "9a2d977585a641d4",
+      "3400785e003329cf",
+      "2dbbe39fefdc88be",
+      "c42ae781d050f156"
+    ],
+    "mcp": [
+      "117a4b9978f4d031",
+      "a391d648f579123a",
+      "b90ad8bc4b0d738b",
+      "d00a84ef2e3d4d5a",
+      "139eea9377fe1b3d",
+      "11b2b959cfec5464",
+      "61fc7bf24b0f81f2",
+      "6c1467de5d38c2d9",
+      "fdf1f4db825e20e8",
+      "00ada58e37446d07"
+    ],
+    "repo": [
+      "b3e2e463e3f262c3",
+      "179391c36f225ae4",
+      "91b0d57339c90199",
+      "a8957376c9b4a00f",
+      "34d40a7d42d25467",
+      "b8be518994297899",
+      "b169228a1517765d",
+      "a519f60a21707bce",
+      "71afd393c6af2f16",
+      "8129f68e260304e7"
+    ],
+    "skill": [
+      "8898dc1fb352feb7",
+      "dbd5adafc4073948",
+      "92705331275526a8",
+      "c9baa337d843cc05",
+      "fa4361846156ed46",
+      "db09b457282c5683",
+      "10ba719313a0c835",
+      "e331123fcba6ff57",
+      "01e478ba125afa0c",
+      "a6b84e27918ff6da"
+    ]
+  },
+  "top_hn": [
+    "56a49036109c7ae4",
+    "dfee5de67ac0b626",
+    "8f12ca9df6ca5059",
+    "7f76f28182d155b9",
+    "c76ae3362f178d35",
+    "9f74e3dad3cac5c3",
+    "a7f727232ceb3e30",
+    "3e15a11ee04d484a",
+    "95090c9e725edaf8",
+    "f8acbe23091fa4b3"
+  ],
+  "top_papers": [
+    "e1aa29bc758b747a",
+    "25b638e1104c11b5",
+    "6bda4d2643e630d3",
+    "3f4189803277a6c1",
+    "04de41762b3c5f04",
+    "20c7990685d409f7",
+    "44db7314dfde3788",
+    "6d67acea2336961f",
+    "55d92d8e1a0a260b",
+    "80b37d1f6218c5b9"
+  ]
 }
