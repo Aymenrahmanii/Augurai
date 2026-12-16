@@ -640,7 +640,7 @@
     "released": "2026-07-17",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 264.0
+        "hf_trending": 269.0
       }
     },
     "use_cases": [
@@ -3074,7 +3074,7 @@
     "released": "2026-12-08",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 298.0
+        "hf_trending": 302.0
       }
     },
     "use_cases": [
@@ -3545,8 +3545,8 @@
     ],
     "name": "DeepSeek: DeepSeek Flash Latest",
     "open_weights": false,
-    "price_in": 0.15,
-    "price_out": 0.6,
+    "price_in": 0.035,
+    "price_out": 0.22,
     "provider": "~deepseek",
     "released": "2026-09-14",
     "scores": {},
@@ -4142,6 +4142,7 @@
         "economics": 43.0,
         "engineering": 45.0,
         "finance_and_accounting": 45.0,
+        "healthcare_and_medical": 44.0,
         "intelligence": 41.0,
         "legal": 40.0,
         "output_tps": 230.0,
@@ -4221,7 +4222,7 @@
         "strategy_and_ops": 49.0
       },
       "huggingface-models": {
-        "hf_trending": 127.0
+        "hf_trending": 128.0
       }
     },
     "use_cases": [
@@ -4347,13 +4348,13 @@
     ],
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
     "open_weights": true,
-    "price_in": 0.15,
-    "price_out": 0.6,
+    "price_in": 0.035,
+    "price_out": 0.22,
     "provider": "deepseek-ai",
     "released": "2026-12-12",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 2662.0
+        "hf_trending": 2714.0
       }
     },
     "use_cases": [
@@ -4383,7 +4384,7 @@
     "released": "2026-12-14",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 245.0
+        "hf_trending": 252.0
       }
     },
     "use_cases": [
@@ -4412,7 +4413,7 @@
     "released": "2026-12-14",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 221.89999999999998
+        "hf_trending": 233.1
       }
     },
     "use_cases": [
@@ -4441,7 +4442,7 @@
     "released": "2026-12-14",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 200.89999999999998
+        "hf_trending": 206.5
       }
     },
     "use_cases": [
@@ -5069,7 +5070,7 @@
     "released": "2026-12-04",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 143.0
+        "hf_trending": 157.0
       }
     },
     "use_cases": [
@@ -8143,8 +8144,8 @@
     ],
     "name": "Google: Gemma 4 26B A4B ",
     "open_weights": false,
-    "price_in": 0.09,
-    "price_out": 0.27,
+    "price_in": 0.0765,
+    "price_out": 0.2295,
     "provider": "google",
     "released": "2026-04-03",
     "scores": {},
@@ -8276,7 +8277,7 @@
     "released": "2026-12-10",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 157.0
+        "hf_trending": 159.0
       }
     },
     "use_cases": [
@@ -14853,7 +14854,7 @@
     "released": "2026-12-09",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 179.89999999999998
+        "hf_trending": 177.79999999999998
       }
     },
     "use_cases": [
@@ -15245,7 +15246,7 @@
         "strategy_and_ops": 35.0
       },
       "huggingface-models": {
-        "hf_trending": 193.0
+        "hf_trending": 188.0
       }
     },
     "use_cases": [
@@ -15329,7 +15330,7 @@
     "released": "2026-12-09",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 331.0
+        "hf_trending": 334.0
       }
     },
     "use_cases": [
@@ -16088,8 +16089,8 @@
     ],
     "name": "MagicPath: Juice 1",
     "open_weights": false,
-    "price_in": 4.0,
-    "price_out": 22.0,
+    "price_in": 3.2,
+    "price_out": 17.6,
     "provider": "juice",
     "released": "2026-12-15",
     "scores": {},
@@ -18366,7 +18367,7 @@
     "released": "2026-12-16",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 153.0
+        "hf_trending": 182.0
       }
     },
     "use_cases": [
@@ -21578,7 +21579,7 @@
         "strategy_and_ops": 34.0
       },
       "huggingface-models": {
-        "hf_trending": 491.0
+        "hf_trending": 426.0
       }
     },
     "use_cases": [
@@ -21607,7 +21608,7 @@
     "released": "2026-12-08",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 144.0
+        "hf_trending": 126.0
       }
     },
     "use_cases": [
@@ -26241,7 +26242,7 @@
         "strategy_and_ops": 44.0
       },
       "huggingface-models": {
-        "hf_trending": 1648.0
+        "hf_trending": 1625.0
       }
     },
     "use_cases": [
@@ -26272,7 +26273,7 @@
     "released": "2026-12-04",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 153.29999999999998
+        "hf_trending": 149.1
       }
     },
     "use_cases": [
@@ -26329,7 +26330,7 @@
     "released": "2026-12-04",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 258.3
+        "hf_trending": 261.09999999999997
       }
     },
     "use_cases": [
@@ -26357,7 +26358,7 @@
     "released": "2026-12-07",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 198.0
+        "hf_trending": 190.0
       }
     },
     "use_cases": [
@@ -26416,7 +26417,7 @@
     "released": "2026-12-08",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 176.0
+        "hf_trending": 182.0
       }
     },
     "use_cases": [
@@ -26471,7 +26472,7 @@
     "released": "2026-12-03",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 713.0
+        "hf_trending": 699.0
       }
     },
     "use_cases": [
@@ -26499,7 +26500,7 @@
     "released": "2026-12-05",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 751.0
+        "hf_trending": 742.0
       }
     },
     "use_cases": [
@@ -26620,7 +26621,7 @@
     "released": "2026-12-05",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 195.0
+        "hf_trending": 196.0
       }
     },
     "use_cases": [
@@ -26866,7 +26867,7 @@
     "released": "2026-12-04",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 209.0
+        "hf_trending": 211.0
       }
     },
     "use_cases": [
@@ -26895,7 +26896,7 @@
     "released": "2026-12-05",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 141.39999999999998
+        "hf_trending": 137.2
       }
     },
     "use_cases": [
@@ -26953,7 +26954,7 @@
     "released": "2026-12-04",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 846.3
+        "hf_trending": 836.5
       }
     },
     "use_cases": [
@@ -28347,7 +28348,7 @@
     "released": "2026-12-07",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 452.0
+        "hf_trending": 456.0
       }
     },
     "use_cases": [
@@ -28376,7 +28377,7 @@
     "released": "2026-12-10",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 127.0
+        "hf_trending": 129.0
       }
     },
     "use_cases": [
@@ -28405,7 +28406,7 @@
     "released": "2026-12-11",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 172.0
+        "hf_trending": 173.0
       }
     },
     "use_cases": [
@@ -28819,7 +28820,7 @@
     "released": "2026-11-25",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 226.0
+        "hf_trending": 230.0
       }
     },
     "use_cases": [
