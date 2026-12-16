@@ -160,6 +160,10 @@
     "text": "SuperArt decomposes articulated 3D objects into consistent superquadrics using a feed-forward method rather than per-instance optimization."
   },
   {
+    "id": "0eca7a59cd0b38e6",
+    "text": "NexTron is Physion Labs' GPU-agnostic training engine. It aims to break the link between model scale, training efficiency and GPU memory capacity."
+  },
+  {
     "id": "0ef6e87ef14bb6a8",
     "text": "Recent activity in the alexeyw/alexeyw repository; no description was given."
   },
@@ -196,6 +200,10 @@
     "text": "An agent skill that steers the model away from its first, most average choice in creative work such as names, ideas, logos, posters and UI."
   },
   {
+    "id": "117a4b9978f4d031",
+    "text": "MCP server that connects TikTok, Instagram, Facebook, YouTube and LinkedIn to Claude for scheduling, posting and measuring."
+  },
+  {
     "id": "11a9b39d0e7dd19d",
     "text": "Argues that causal teachers, not bidirectional ones, should be used when distilling few-step autoregressive video world models with Distribution Matching Distillation, because the architectures then match."
   },
@@ -208,8 +216,16 @@
     "text": "A set of 50 agent skills and 12 guided journeys drawn from business, marketing, UX and coding books. They work with Claude Code, Codex, Cursor and other agentskills.io agents."
   },
   {
+    "id": "12f4fbba9e3c4479",
+    "text": "sqlite-utils 4.4 adds a before_swap= callback to table.transform() and table.extract(), letting you inspect or modify the replacement table before it replaces the original. The release notes say GPT-6.3 Astra suggested the feature for an edge case in Datasette's column extraction."
+  },
+  {
     "id": "13935a87102cd763",
     "text": "weavon is a Rust reimplementation of Pandoc 3.13 covering 129 formats. It also lists Lua 5.4 scripting, citeproc, embedded PDF output, a RAG chunker, semantic diff, linting and WebAssembly."
+  },
+  {
+    "id": "139eea9377fe1b3d",
+    "text": "MCP server for AI video production: scripts, characters, storyboards, shots and long films. It needs an API key."
   },
   {
     "id": "14f321c495182c59",
@@ -234,6 +250,10 @@
   {
     "id": "1741f50e6bd4b41e",
     "text": "GemBridge connects cloud AI clients (Gemini Web, Claude Web) to local repos over HTTPS using a remote MCP endpoint with OAuth 2.1, a local MCP hub, a loopback console and automatic checkpoints. It runs with `uvx gembridge up` and needs two Python dependencies."
+  },
+  {
+    "id": "179391c36f225ae4",
+    "text": "A skill for Claude Code, Codex, Antigravity and Cursor that recreates the visual styles of 100+ YouTube explainer channels in Three.js and Canvas code, with no AI video cost."
   },
   {
     "id": "193b0984a93575cd",
@@ -282,6 +302,10 @@
   {
     "id": "1e2e1314ac1121e4",
     "text": "A library that renders thousands of live DOM nodes on a GPU-drawn infinite canvas with an editor, shaders and transitions. An AI agent can read and point at the nodes."
+  },
+  {
+    "id": "1e933dd5a3b736cc",
+    "text": "Simon Willison released datasette-secrets 0.3a1, a Datasette plugin that stores API keys and similar secrets as encrypted values in internal.db. This alpha fixes one minor bug and upgrades the UI."
   },
   {
     "id": "1ece534181ca3606",
@@ -372,6 +396,10 @@
     "text": "Activity note: the datasette/dblayer repository was open-sourced."
   },
   {
+    "id": "2dbbe39fefdc88be",
+    "text": "A practical guide to prompt engineering and agentic software development. It covers writing and evaluating prompts, and guiding coding agents with specs, project instructions and code review."
+  },
+  {
     "id": "2e6f0f3077d24a40",
     "text": "DyLoMo-DiT proposes dynamic looped mixture-of-experts diffusion transformers. The aim is to cut the parameter storage that MoE variants still need."
   },
@@ -390,6 +418,10 @@
   {
     "id": "32ad3debcf5d32d7",
     "text": "Armin Ronacher argues Rust's mutex poisoning should be removed or made the exception. He says he has not seen code that handles a poisoned lock correctly, and cites a Rust libs team member saying no one has reported recovering from poison."
+  },
+  {
+    "id": "330f669f24237abd",
+    "text": "Simon Willison released datasette-agent-sandbox-sprites, a new Datasette agent sandbox package on GitHub. The feed gives no further detail."
   },
   {
     "id": "3329a08407affbd2",
@@ -624,6 +656,10 @@
     "text": "A quoted joke about the tangled ownership and naming history behind \"Grok Build\", which was previously Cursor. It has no technical content."
   },
   {
+    "id": "52443391a5df4c48",
+    "text": "Simon Willison released a new version of datasette-secrets on GitHub, matching the 0.3a1 release notes."
+  },
+  {
     "id": "52478eb1a864ece1",
     "text": "A Hacker News thread titled 'Our position on open-weights models'; only the title is available."
   },
@@ -744,6 +780,10 @@
     "text": "Simon Willison was active in his simonw/llm-prices repository. The feed gives no detail on the change."
   },
   {
+    "id": "650a8372208467a7",
+    "text": "In an Ask HN reply, Simon Willison advises learning the lower layers of the stack, as Brad Fitzpatrick did, and says AI speeds up learning if used thoughtfully, for example to build interactive explainers. He also suggests setting yourself challenges."
+  },
+  {
     "id": "65bdf347141fb30c",
     "text": "ReEmbody transfers existing robot demonstration data to new embodiments zero-shot, despite differences in mechanics, action interfaces and cameras."
   },
@@ -788,6 +828,10 @@
     "text": "Recent activity in the LLMs-from-scratch repository; no further detail was provided."
   },
   {
+    "id": "6bda4d2643e630d3",
+    "text": "CAMEL is a research framework for scaling agent systems. It hypothesizes that agent scaling laws emerge from scaling the number of agents, environments and evolution."
+  },
+  {
     "id": "6beb896b04ed860a",
     "text": "An MCP server for structural and energy checks (Eurocodes, national rules) that returns clause-cited audit trails. Its outputs are marked as drafts."
   },
@@ -810,6 +854,10 @@
   {
     "id": "6d4a47c2eb45424c",
     "text": "Proposes loom attention, which lets a Transformer rewire its circuits at each token by combining vertical attention over earlier heads' outputs with horizontal attention over tokens."
+  },
+  {
+    "id": "6d9e85c503824a1e",
+    "text": "Datasette gets an 'extract columns' UI that refactors a denormalized table by moving one or more columns into a separate foreign-key table. It is built on the sqlite-utils extract mechanism and is merged but not yet released in an alpha."
   },
   {
     "id": "6e19181ac9644dd4",
@@ -890,6 +938,10 @@
   {
     "id": "79b8f27116994616",
     "text": "This paper tries to transfer image-editing capabilities to video editors without collecting new paired source and edited videos."
+  },
+  {
+    "id": "7a9113cf7602850e",
+    "text": "ArcheOne-3D targets 3D object grounding in the wild. It addresses the fact that most multimodal LLMs are 2D-centric."
   },
   {
     "id": "7b9c5c8b7e8080b7",
@@ -1080,6 +1132,10 @@
     "text": "Recent activity in the earendil-works/psh repository; no description was given."
   },
   {
+    "id": "9225170b8e4b3397",
+    "text": "Sarah Drasner argues AI absorbs much of the toolchain and binding friction that kept teams off WebAssembly, while agent-generated code creates new demand for fast, portable sandboxes. She says WASM is worth a fresh look for plugin systems, edge compute and sandboxes."
+  },
+  {
     "id": "92705331275526a8",
     "text": "Skill for reverse engineering with agents, from app behavior down to native binaries."
   },
@@ -1216,6 +1272,10 @@
     "text": "datasette-llm 0.2a0 adds a `datasette llm` sub-command that exposes the standard LLM commands, such as `datasette llm keys set openai`. This removes the need for LLM to be on your $PATH when Datasette was installed via Homebrew or `uv tool install`."
   },
   {
+    "id": "a391d648f579123a",
+    "text": "MCP server that reads brand mentions and citations in AI answers."
+  },
+  {
     "id": "a3bdd56a3a313bf2",
     "text": "Posterior Matching Distillation is a diffusion distillation method that matches student and teacher output distributions to cut sampling steps for image and video generation."
   },
@@ -1320,12 +1380,20 @@
     "text": "Activity from Armin Ronacher in the earendil-works/pi repository. The input gives no details beyond the activity itself."
   },
   {
+    "id": "b3e2e463e3f262c3",
+    "text": "Open-source voice and screen agent for macOS that works with any model. It describes itself as an alternative to OpenAI Skydive."
+  },
+  {
     "id": "b412447cbc10f4f7",
     "text": "alchaincyf released huashu-motion; no description was provided."
   },
   {
     "id": "b47e0a8fab3c6fb9",
     "text": "MCP server to search and compare products on Begad, a UAE marketplace, including deals, delivery fees, tracking and cart links."
+  },
+  {
+    "id": "b549cfa6fcb67029",
+    "text": "Simon Willison released datasette-agent-sandbox, a new Datasette agent sandbox package on GitHub. The feed gives no further detail."
   },
   {
     "id": "b6fd0b8828215940",
@@ -1342,6 +1410,14 @@
   {
     "id": "b8477994b9d0bbec",
     "text": "Builds on Manifold-constrained Hyper-Connections (mHC), which constrain stream-mixing residual matrices to doubly stochastic matrices. The paper, cmHC, studies how to mix residual streams effectively using geometric contraction."
+  },
+  {
+    "id": "b8be518994297899",
+    "text": "Open-source post-training stack for developers to train, evaluate and ship task-specific models."
+  },
+  {
+    "id": "b90ad8bc4b0d738b",
+    "text": "MCP server giving AI read-only SQL access to databases through a governed semantic model, with a receipt for each query. It runs locally."
   },
   {
     "id": "b94596ad60556b43",
@@ -1422,6 +1498,10 @@
   {
     "id": "cf71a125cc26a7a2",
     "text": "StateWeaver is a multi-agent system that coordinates story-state transitions to keep long generated videos consistent as events change the scene."
+  },
+  {
+    "id": "d00a84ef2e3d4d5a",
+    "text": "MCP server for finding remote virtual assistants and real estate specialists and posting a job for free."
   },
   {
     "id": "d0aba22eec9f4278",
@@ -1528,12 +1608,20 @@
     "text": "Inverse VFX recovers editable, executable effect trees from text and video, instead of producing uneditable pixels or relying on LLMs to write engine code directly."
   },
   {
+    "id": "dfee5de67ac0b626",
+    "text": "A researcher published an iOS zero-day after getting no response from Apple (Hacker News)."
+  },
+  {
     "id": "dff6badb68da67f9",
     "text": "Workstation app for running and orchestrating multiple AI agents in one place."
   },
   {
     "id": "e0c5c7bb92c3af66",
     "text": "AT Protocol (used by Bluesky) has launched a public beta of Spaces, which lets apps store private, selectively shared data on a user's own PDS. Members of a space get permission to read that data, instead of everything being public."
+  },
+  {
+    "id": "e1aa29bc758b747a",
+    "text": "A test-time search paper that uses wrong attempts to improve rollout generation. It targets test-time scaling for evaluation and post-training pipelines."
   },
   {
     "id": "e204919d55639b1d",
@@ -1640,6 +1728,10 @@
     "text": "datasette-agent 0.7a1 lets the iframe side panel in chat sessions navigate via URL fragment hashes. This helps plugins that store their state in the fragment, and was built to fix bugs in datasette-charts."
   },
   {
+    "id": "f33ffe932448be76",
+    "text": "OpenPhysics-Bench is a benchmark of 50 research tasks across seven physics subdomains, 41 of them open research problems. It measures whether autonomous AI agents can make verifiable progress when the best answer is unknown."
+  },
+  {
     "id": "f3cb16c39872cffa",
     "text": "An MCP server for quoting and booking airport transfers and hourly chauffeur hire across 54 African countries."
   },
@@ -1678,6 +1770,10 @@
   {
     "id": "f836fd200cc1c02e",
     "text": "A Hacker News thread titled 'AWS emulator'; only the title is available."
+  },
+  {
+    "id": "f8acbe23091fa4b3",
+    "text": "A new Danish social network, Theta, reached 86k users in two days (Hacker News)."
   },
   {
     "id": "fa3e9d20e34be058",
@@ -1734,5 +1830,9 @@
   {
     "id": "ff44117cfc258bf9",
     "text": "An MCP server that exposes a nineloops workspace (tasks, projects, docs, chat, time tracking) to an agent, acting as the user under the workspace's rules."
+  },
+  {
+    "id": "ffaa51659696a7c8",
+    "text": "OpenOCRv2 is a technical report on an open-source OCR system that returns text and its location. It targets the hallucination, localization and edge-deployment problems of general VLMs."
   }
 ]

@@ -1,5 +1,22 @@
 [
   {
+    "exercise": "Take one function you own that has an awkward special case. Spend 10 minutes writing down two possible hooks or parameters that would remove the special case, and which one is more general and why. Do this before asking any AI.",
+    "first_seen": "2026-12-16",
+    "how_to_apply": "1. Describe the awkward edge case you are stuck on. 2. Ask for a small API change that would resolve it, not a full implementation. 3. Decide whether the hook is general (like a before_swap callback) or only fixes this one case. 4. Implement it yourself, document it and record where the idea came from.",
+    "id": "ask-a-model-to-review-your-design-for-edge-cases-then-judge-",
+    "person_id": "simon-willison",
+    "principle": "A model can often propose a hook or extension point you had not considered because it reads your code with no attachment to the current design. Its suggestion is only a candidate until you decide it fits the API.",
+    "reinforced_by": [],
+    "related_skill": null,
+    "source_url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+    "tags": [
+      "api-design",
+      "code-review",
+      "edge-cases"
+    ],
+    "title": "Ask a model to review your design for edge cases, then judge its suggestion yourself"
+  },
+  {
     "exercise": "Hand-write a small SVG (a rectangle, a circle and one line of text) in a text editor and open it in a browser. Then change the colour, move the text, and resize the circle by editing the code. Notice how each edit affects only one thing, which is the property you are asking an AI to preserve.",
     "first_seen": "2026-11-29",
     "how_to_apply": "1. Ask for the visual as SVG, HTML/CSS or another code format instead of a raster image.\n2. Render it yourself and look at the result.\n3. Give feedback as one specific fix per round, for example 'the text does not fit the pill' or 'make the face more realistic'.\n4. When the tool cannot render the output, paste screenshots back so the model can see its own mistakes.\n5. Check any facts the model researched and placed in the design before sharing.",
