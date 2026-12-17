@@ -36,6 +36,10 @@
     "text": "An MCP server where an agent runs Meta Ads and Google Ads for Shopify stores, showing store revenue next to ad spend."
   },
   {
+    "id": "0409aa7346bdaa61",
+    "text": "owlr-ai replays Claude Code and Codex edits live in VS Code, with one group per prompt."
+  },
+  {
     "id": "04a506b8b3ccb73c",
     "text": "A stateful ride-support agent with versioned claims, evidence-backed RAG, durable memory and guarded MCP tools."
   },
@@ -116,6 +120,10 @@
     "text": "An Alembic-style migration tool for LLM prompts and agent configs, with versioned JSON revisions, reversible upgrade/downgrade, per-environment state and drift checks. It is a local-first, stdlib-only Python CLI."
   },
   {
+    "id": "09d1b085e5eccc17",
+    "text": "Embodied-SafeWorld is a benchmark for human-centric safety in embodied AI. The authors argue existing evaluations focus on machine-centric safety, such as robot motion and physical constraints."
+  },
+  {
     "id": "0a4ef99df2afb099",
     "text": "An MCP server for shopping Korean skincare in the UAE from chat, with AED prices, ordering and payment."
   },
@@ -174,6 +182,10 @@
   {
     "id": "0f216be72ca33ce9",
     "text": "Recent activity in alchaincyf/cat-photo-admin-boundaries; no further detail was provided."
+  },
+  {
+    "id": "0f479f3146f95185",
+    "text": "Proposes Pull-Push Vector Quantization, which trains VQ tokenizer codebooks for autoregressive image generators without auxiliary codebook and commitment losses."
   },
   {
     "id": "0f638e8a8f10e599",
@@ -240,6 +252,10 @@
     "text": "A collection of 410 skills, plus agents and commands, for Claude Code, Codex, Gemini CLI, Cursor and 8 other coding agents. Domains include engineering, marketing, product, compliance and finance."
   },
   {
+    "id": "15d0c101d2fbf4d7",
+    "text": "Cosmos-Latent-Policy uses the latent states of a video world model as an action policy. This avoids the cost of iterative future synthesis with large video generators."
+  },
+  {
     "id": "15e141845b06db6a",
     "text": "A playbook and Three.js code kit for building detailed dioramas in pixel, toon or pixel-plus-stroke styles. It includes intake gates for look and model sourcing, plus per-entity frame QA."
   },
@@ -254,6 +270,10 @@
   {
     "id": "1741f50e6bd4b41e",
     "text": "GemBridge connects cloud AI clients (Gemini Web, Claude Web) to local repos over HTTPS using a remote MCP endpoint with OAuth 2.1, a local MCP hub, a loopback console and automatic checkpoints. It runs with `uvx gembridge up` and needs two Python dependencies."
+  },
+  {
+    "id": "174d15656c2d3c82",
+    "text": "DeskDive is a roughly 17 MB Rust alternative to OpenAI Skydive for Linux, Windows and macOS. It claims capture under 6 ms and works with DeepSeek, Gemini Live, Ollama or any model, plus stdio MCP."
   },
   {
     "id": "179391c36f225ae4",
@@ -298,6 +318,10 @@
   {
     "id": "1c41b25bed383dfc",
     "text": "StruC generates editable SVG from a raster image, learning shapes, paint and drawing order together in a spatially structured contour latent flow."
+  },
+  {
+    "id": "1c9654d47fcf187f",
+    "text": "A new release of datasette-enrichments-re2. By name, it is a regex-based enrichment plugin for Datasette."
   },
   {
     "id": "1ca33c19196eeada",
@@ -420,6 +444,10 @@
     "text": "Recent activity in alchaincyf/nuwa-skill; no further detail was provided."
   },
   {
+    "id": "3141be786030722e",
+    "text": "A sighting note of a California Brown Pelican at Pillar Point Harbor. It says food is scarce this winter and links to International Bird Rescue. Not AI-related."
+  },
+  {
     "id": "3175ddbd94acab2f",
     "text": "A release of simonw/datasette-remote-metadata was recorded; no details were given."
   },
@@ -540,6 +568,10 @@
     "text": "This paper addresses the compute cost of video editing models built on pretrained video generators, which pay extra to process the source video. It exploits the asymmetry between source and target to speed up editing."
   },
   {
+    "id": "3ef6ee814e1a5ff6",
+    "text": "An empirical study of what a vision-language planner should tell a vision-language-action model it calls as a tool, with attention to how context conditioning affects the result."
+  },
+  {
     "id": "3f348a798299b962",
     "text": "A swyx post titled as a design audit of an AI-built GitHub clone; the feed text contains only a slug, so no findings are available."
   },
@@ -574,6 +606,10 @@
   {
     "id": "4342d45f5c91eb55",
     "text": "ProxyGenBench is a benchmark for video generation guided by structural proxies such as animated 3D blockouts that fix layout, motion, camera and event order."
+  },
+  {
+    "id": "4355db63ce5c03c4",
+    "text": "Datasette Enrichments applies row-by-row transformations to a table, such as geocoding or regex extraction. The latest release adds Datasette Agent support, so an agent can suggest and configure enrichments for you to run."
   },
   {
     "id": "448a56e6f1fe44b1",
@@ -718,6 +754,14 @@
   {
     "id": "56a49036109c7ae4",
     "text": "Hacker News discussion questioning whether Dario Amodei backs the TRACE Act and what it would mean for open LLMs."
+  },
+  {
+    "id": "57fa64c29c2fe83e",
+    "text": "Introduces PixVerse-Omni, which the authors say is the first video model to natively generate 90-second videos at 2K resolution. One backbone handles generation and editing from text, images and multimodal references."
+  },
+  {
+    "id": "5809a004e9c50f05",
+    "text": "A new release of simonw/re2-pyodide. The name suggests RE2 regular expressions running in Pyodide, but the input gives no further detail."
   },
   {
     "id": "58d1747af8d3cb55",
@@ -924,6 +968,10 @@
     "text": "Simon Willison argues that recent frontier text models are good enough at visual design that asking them for SVG or other code-defined images beats dedicated image models, because the result stays editable. He demonstrates with a 1970s-style Kakapo poster made in Google AI Studio over several rounds"
   },
   {
+    "id": "72262e66d48bd5f4",
+    "text": "Studies attention misalignment, where AI replies are on-topic but packed with content outside the user's immediate focus. The authors formulate a User Attention Prediction task to address it."
+  },
+  {
     "id": "736ec04c41408deb",
     "text": "Sebastian Raschka traces how architectural components in modern LLMs moved between US and Chinese labs, using a timeline of cited or documented reuse. He argues open-weight models on each side depend on the other, and covers European models too; training techniques are left out."
   },
@@ -1000,6 +1048,10 @@
     "text": "datasette-charts 0.2a1 makes small UI changes: collapsing suggested charts keeps the chart visible, and the data table is replaced by Copy TSV and Copy CSV buttons. It also removes the 'Chart this data' action menu item."
   },
   {
+    "id": "7e8121007e2aef5a",
+    "text": "BOXBOX is a recursive harness self-improvement method for long-running optimisation tasks with open-ended goals. It does not rely on reference answers."
+  },
+  {
     "id": "7f110cc7af109fd6",
     "text": "Argues that unified multimodal models mix autoregressive language and diffusion vision objectives that compete in joint training, and proposes unifying them with continuous diffusion."
   },
@@ -1070,6 +1122,10 @@
   {
     "id": "84df6759ef70308a",
     "text": "Proposes a progress-aware variant of on-policy distillation for compact multimodal agents. It addresses \"low-progress continuation\", where the student keeps searching while local teacher alignment no longer tracks real progress."
+  },
+  {
+    "id": "852911b8efe345ba",
+    "text": "VideoFoundry is a self-evolving agentic data engine that collects and annotates video at scale for adapting VideoLLMs to new domains."
   },
   {
     "id": "85576ac0909c5ff5",
@@ -1344,6 +1400,10 @@
     "text": "RadGB generates radar and RGB driving video jointly, rather than deriving radar from camera or LiDAR data. Radar measures range and radial velocity directly, including in darkness and glare."
   },
   {
+    "id": "a4d92262a4cbccc5",
+    "text": "Simon Willison links to xkcd 3338 \"Internet Friends\", a long comic he calls worth spending time with. Tagged internet-history and LLMs."
+  },
+  {
     "id": "a4ea85254a88a379",
     "text": "Eugene Yan's post on how public evals work and fail, based on a teardown of 12 benchmarks. It covers how to read eval scores and what to question."
   },
@@ -1362,6 +1422,10 @@
   {
     "id": "a6b84e27918ff6da",
     "text": "A skills collection aimed at designers and engineers."
+  },
+  {
+    "id": "a6bdc50cf095da2e",
+    "text": "AuraWorld is an agent harness in which a coding agent writes a world as an executable program and then observes and revises it to make it more realistic."
   },
   {
     "id": "a70cae4c16f0fdc6",
@@ -1400,8 +1464,16 @@
     "text": "Lento 1.0 targets real-time robot-use agents by replacing slow remote proprietary VLM APIs with faster compact open-weight VLMs behind minimal interfaces."
   },
   {
+    "id": "ae943c8f3d36a08c",
+    "text": "A Hacker News post titled \"I don't want your goddamn Claude output\". The input contains only the title."
+  },
+  {
     "id": "ae962e80f83e35a3",
     "text": "Recent activity in alchaincyf/claude-code-orange-book; no further detail was provided."
+  },
+  {
+    "id": "aeab042373decf71",
+    "text": "A new release of datasette-enrichments, the row-by-row transformation plugin for Datasette."
   },
   {
     "id": "b086318dbacd470d",
@@ -1500,12 +1572,20 @@
     "text": "A Hacker News thread arguing that China's open-weights AI strategy is winning; only the title is available."
   },
   {
+    "id": "bcd198f2bc85bed8",
+    "text": "Harrison Chase open-sourced agent-trace-analyzer. The input gives only the repository name, which suggests it analyses agent traces."
+  },
+  {
     "id": "bd9c6d2eead992d4",
     "text": "A remote MCP server for real-time Google News headlines, publisher articles and topic search."
   },
   {
     "id": "bdb91ff75ced6f0b",
     "text": "Recent activity in the JuneYaooo/awesome-medical-ai repository; no description was given."
+  },
+  {
+    "id": "bea2bb5474f10035",
+    "text": "A new release of unslop-godot from DeadInternetStudios. The input gives no description."
   },
   {
     "id": "c1554ceee74e45d1",
@@ -1554,6 +1634,10 @@
   {
     "id": "c9baa337d843cc05",
     "text": "Agent skill that turns an idea, plan or codebase into an interactive diagram, for Claude Code, Codex and others."
+  },
+  {
+    "id": "caeaeb45ee9a3108",
+    "text": "Popost turns links from 10+ platforms, including TikTok, Instagram and YouTube, into editable projects for remaking video and image posts. It has 200+ templates, supports 20+ agents including Codex and Claude Code, and runs locally for free."
   },
   {
     "id": "cc4c4d38c43b9ae0",
@@ -1616,6 +1700,10 @@
     "text": "Technical report for Clover-35B-A3B-Preview, a mixture-of-experts diffusion language model with 35B total and 3B active parameters. It supports thinking-mode generation and adapts Gated Delta Networks to block diffusion."
   },
   {
+    "id": "d8ce408c4034d65e",
+    "text": "Omega is an Apache-2.0 framework for long-running, self-improving autonomous agents and agent teams."
+  },
+  {
     "id": "d98472028de2b0d2",
     "text": "forma is a 1.2 MB pure-Rust rewrite of headless Blender aimed at AI agents, with a 3D B-rep modeling engine, a CLI and an MCP server."
   },
@@ -1660,6 +1748,10 @@
     "text": "LoopMax applies aggressive speculative decoding to Looped Transformers, aiming to cut the decoding latency caused by repeatedly applying a shared block stack."
   },
   {
+    "id": "dd219ead61639052",
+    "text": "A repository of Claude Code best practices, framed as moving from vibe coding to agentic engineering."
+  },
+  {
     "id": "de0fa1a7d82b30cf",
     "text": "Examines which vision-language model capabilities actually transfer to vision-language-action performance in robotic manipulation."
   },
@@ -1692,12 +1784,20 @@
     "text": "AT Protocol (used by Bluesky) has launched a public beta of Spaces, which lets apps store private, selectively shared data on a user's own PDS. Members of a space get permission to read that data, instead of everything being public."
   },
   {
+    "id": "e18d50b4bca9deb7",
+    "text": "Targets streaming video understanding under a fixed memory budget for multimodal LLMs. It uses complementary on-policy self-distillation, and notes that a baseline using only recent frames is already competitive."
+  },
+  {
     "id": "e1aa29bc758b747a",
     "text": "A test-time search paper that uses wrong attempts to improve rollout generation. It targets test-time scaling for evaluation and post-training pipelines."
   },
   {
     "id": "e204919d55639b1d",
     "text": "Turns an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS. Ships 124 widgets and 30 templates, connects over USB or Wi-Fi, and needs no cloud."
+  },
+  {
+    "id": "e327d0bf7b2bd2db",
+    "text": "A new release of wrong-nebula/sculta. The input gives no description."
   },
   {
     "id": "e331123fcba6ff57",
