@@ -4,10 +4,175 @@
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
-  "new_models": [],
-  "people_work": [],
+  "new_models": [
+    "mistral-5-flash",
+    "mistral-5-nano"
+  ],
+  "people_work": [
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-17T16:02:46Z",
+      "title": "Released gary23w/agent-garrett-plugin",
+      "url": "https://github.com/gary23w/agent-garrett-plugin"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-17T14:24:25Z",
+      "title": "Active in zalando/skipper",
+      "url": "https://github.com/zalando/skipper"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-17T14:00:49Z",
+      "title": "Active in TraceMachina/nativelink",
+      "url": "https://github.com/TraceMachina/nativelink"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-17T13:35:02Z",
+      "title": "Active in narumiruna/pi-extensions",
+      "url": "https://github.com/narumiruna/pi-extensions"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-17T13:21:42Z",
+      "title": "Active in rustyardorg/rustyard",
+      "url": "https://github.com/rustyardorg/rustyard"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-17T13:21:26Z",
+      "title": "Active in erkamyaman/rustyard-erk",
+      "url": "https://github.com/erkamyaman/rustyard-erk"
+    },
+    {
+      "person_id": "matt-pocock",
+      "published": "2026-12-17T10:35:33Z",
+      "title": "Active in mattpocock/sandcastle-decisions",
+      "url": "https://github.com/mattpocock/sandcastle-decisions"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-17T08:40:21Z",
+      "title": "Active in mvanhorn/staging_table",
+      "url": "https://github.com/mvanhorn/staging_table"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-17T08:15:27Z",
+      "title": "Active in mvanhorn/univer-workspace",
+      "url": "https://github.com/mvanhorn/univer-workspace"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-17T08:00:39Z",
+      "title": "Active in mvanhorn/XChange",
+      "url": "https://github.com/mvanhorn/XChange"
+    },
+    {
+      "person_id": "hamel-husain",
+      "published": "2026-12-17T08:00:00Z",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/"
+    },
+    {
+      "person_id": "lauren-tan",
+      "published": "2026-12-17T07:40:23Z",
+      "title": "Active in poteto/oxc",
+      "url": "https://github.com/poteto/oxc"
+    },
+    {
+      "person_id": "alesha-pro",
+      "published": "2026-12-16T18:13:20Z",
+      "title": "Active in alesha-pro/weird-silicon",
+      "url": "https://github.com/alesha-pro/weird-silicon"
+    },
+    {
+      "person_id": "DeadInternetStudios",
+      "published": "2026-12-16T17:47:00Z",
+      "title": "Active in DeadInternetStudios/dead-internet-skills",
+      "url": "https://github.com/DeadInternetStudios/dead-internet-skills"
+    },
+    {
+      "person_id": "JuneYaooo",
+      "published": "2026-12-15T06:38:25Z",
+      "title": "Open-sourced ReaVideoLab/rea-video-bench",
+      "url": "https://github.com/ReaVideoLab/rea-video-bench"
+    }
+  ],
   "promoted": [],
-  "rising": {},
-  "top_hn": [],
-  "top_papers": []
+  "rising": {
+    "agent": [
+      "e327d0bf7b2bd2db",
+      "caeaeb45ee9a3108",
+      "5a5425d0a25e4649",
+      "d8ce408c4034d65e",
+      "4e3134df7e809adb",
+      "42fdbdb8a4195ef4",
+      "0409aa7346bdaa61",
+      "2dbbe39fefdc88be",
+      "33e2797ed5541024",
+      "1741f50e6bd4b41e"
+    ],
+    "mcp": [
+      "117a4b9978f4d031",
+      "5c452a21fca24b96",
+      "80aab340094f670e",
+      "93ed1039ba9eee69",
+      "a391d648f579123a",
+      "b90ad8bc4b0d738b",
+      "d00a84ef2e3d4d5a",
+      "139eea9377fe1b3d",
+      "11b2b959cfec5464",
+      "61fc7bf24b0f81f2"
+    ],
+    "repo": [
+      "b3e2e463e3f262c3",
+      "174d15656c2d3c82",
+      "179391c36f225ae4",
+      "91b0d57339c90199",
+      "34d40a7d42d25467",
+      "a8957376c9b4a00f",
+      "b8be518994297899",
+      "b169228a1517765d",
+      "31b0ca330bad3bc7",
+      "a519f60a21707bce"
+    ],
+    "skill": [
+      "8898dc1fb352feb7",
+      "92705331275526a8",
+      "dbd5adafc4073948",
+      "c9baa337d843cc05",
+      "fa4361846156ed46",
+      "db09b457282c5683",
+      "dd219ead61639052",
+      "e331123fcba6ff57",
+      "10ba719313a0c835",
+      "01e478ba125afa0c"
+    ]
+  },
+  "top_hn": [
+    "dfee5de67ac0b626",
+    "56a49036109c7ae4",
+    "8f12ca9df6ca5059",
+    "ae943c8f3d36a08c",
+    "6becb63f779235cf",
+    "c76ae3362f178d35",
+    "9f74e3dad3cac5c3",
+    "a7f727232ceb3e30",
+    "3e15a11ee04d484a",
+    "95090c9e725edaf8"
+  ],
+  "top_papers": [
+    "09d1b085e5eccc17",
+    "72262e66d48bd5f4",
+    "57fa64c29c2fe83e",
+    "e18d50b4bca9deb7",
+    "0f479f3146f95185",
+    "a6bdc50cf095da2e",
+    "15d0c101d2fbf4d7",
+    "7e8121007e2aef5a",
+    "852911b8efe345ba",
+    "3ef6ee814e1a5ff6"
+  ]
 }
