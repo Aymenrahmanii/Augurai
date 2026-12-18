@@ -39,6 +39,26 @@
       "category": "cost_efficiency",
       "change": "entered",
       "model_id": "tencent-hy4-flash"
+    },
+    {
+      "category": "finance",
+      "change": "entered",
+      "model_id": "gemini-helium"
+    },
+    {
+      "category": "strategy",
+      "change": "entered",
+      "model_id": "gemini-helium"
+    },
+    {
+      "category": "finance",
+      "change": "left",
+      "model_id": "gpt-6-3-astra"
+    },
+    {
+      "category": "strategy",
+      "change": "left",
+      "model_id": "gpt-6-3-astra-persistent"
     }
   ],
   "day": "2026-12-18",
@@ -47,7 +67,16 @@
   "first_run": false,
   "new_models": [
     "nemochonk-flash-422b-a24b-preview",
-    "nemochonk-nano-95b-a7b-preview"
+    "nemochonk-nano-95b-a7b-preview",
+    "gemini-helium",
+    "gemini-helium-high",
+    "gemini-helium-latest",
+    "gemini-helium-low",
+    "gemini-helium-medium",
+    "gemini-helium-minimal",
+    "nex-ic",
+    "relic-y2k-20b-chat",
+    "smolswarm-9b"
   ],
   "people_work": [
     {
@@ -121,6 +150,126 @@
       "published": "2026-12-18T11:00:39Z",
       "title": "Active in mvanhorn/starlight-llms-txt",
       "url": "https://github.com/mvanhorn/starlight-llms-txt"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T20:17:08Z",
+      "title": "Active in fishjar/kiss-translator",
+      "url": "https://github.com/fishjar/kiss-translator"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T20:15:52Z",
+      "title": "Active in adobe/react-spectrum",
+      "url": "https://github.com/adobe/react-spectrum"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T20:06:27Z",
+      "title": "Active in Leonardo-Garzon-1995/mygit",
+      "url": "https://github.com/Leonardo-Garzon-1995/mygit"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T20:04:47Z",
+      "title": "Active in MarketSquare/robotframework-browser",
+      "url": "https://github.com/MarketSquare/robotframework-browser"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-18T19:54:46Z",
+      "title": "Released datasette/datasette-open-data-search",
+      "url": "https://github.com/datasette/datasette-open-data-search"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T19:53:55Z",
+      "title": "Active in LearningCircuit/local-deep-research",
+      "url": "https://github.com/LearningCircuit/local-deep-research"
+    },
+    {
+      "person_id": "pierridotite",
+      "published": "2026-12-18T19:44:01Z",
+      "title": "Active in excalidraw/excalidraw",
+      "url": "https://github.com/excalidraw/excalidraw"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-18T19:34:20Z",
+      "title": "Active in simonw/datasette-lite",
+      "url": "https://github.com/simonw/datasette-lite"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T19:32:47Z",
+      "title": "Active in elixir-wallaby/wallaby",
+      "url": "https://github.com/elixir-wallaby/wallaby"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T19:15:12Z",
+      "title": "Active in apache/maven",
+      "url": "https://github.com/apache/maven"
+    },
+    {
+      "person_id": "jesse-vincent",
+      "published": "2026-12-18T19:06:20Z",
+      "title": "Active in prime-radiant-inc/model-capabilities",
+      "url": "https://github.com/prime-radiant-inc/model-capabilities"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T19:01:30Z",
+      "title": "Active in catchorg/Catch2",
+      "url": "https://github.com/catchorg/Catch2"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T18:46:31Z",
+      "title": "Active in omdsh-dev/DSH-better-sidebar",
+      "url": "https://github.com/omdsh-dev/DSH-better-sidebar"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T18:40:48Z",
+      "title": "Active in mermaid-js/mermaid-live-editor",
+      "url": "https://github.com/mermaid-js/mermaid-live-editor"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T18:37:41Z",
+      "title": "Active in traccar/traccar",
+      "url": "https://github.com/traccar/traccar"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T18:08:47Z",
+      "title": "Active in REditorSupport/vscode-R",
+      "url": "https://github.com/REditorSupport/vscode-R"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T18:04:19Z",
+      "title": "Active in elixir-nx/axon",
+      "url": "https://github.com/elixir-nx/axon"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-18T17:30:39Z",
+      "title": "Released simonw/ijson-pyodide",
+      "url": "https://github.com/simonw/ijson-pyodide"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-17T22:50:26Z",
+      "title": "Active in josmerod/f-ck_data_brokers",
+      "url": "https://github.com/josmerod/f-ck_data_brokers"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-17T21:17:15Z",
+      "title": "Active in erkamyaman/erkamyaman",
+      "url": "https://github.com/erkamyaman/erkamyaman"
     }
   ],
   "promoted": [],
@@ -188,14 +337,14 @@
   ],
   "top_papers": [
     "97588228d67a0ab1",
-    "2ca744f51f82874a",
+    "331b4363070dbce3",
     "2e42b90dc685c398",
-    "b4321170094c0822",
+    "2ca744f51f82874a",
     "f312c33febee00b2",
     "2c6e940355758f3e",
     "14edffff12efe3d0",
-    "331b4363070dbce3",
     "4a61230312307bda",
-    "7a08bef75eff79d8"
+    "7a08bef75eff79d8",
+    "a6d660b2d0243940"
   ]
 }

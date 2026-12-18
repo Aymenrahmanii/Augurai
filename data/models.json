@@ -641,7 +641,7 @@
     "released": "2026-07-17",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 183.0
+        "hf_trending": 156.0
       }
     },
     "use_cases": [
@@ -3024,7 +3024,7 @@
     "released": "2026-12-08",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 320.0
+        "hf_trending": 309.0
       }
     },
     "use_cases": [
@@ -3495,7 +3495,7 @@
     ],
     "name": "DeepSeek: DeepSeek Flash Latest",
     "open_weights": false,
-    "price_in": 0.15,
+    "price_in": 0.034,
     "price_out": 0.6,
     "provider": "~deepseek",
     "released": "2026-09-14",
@@ -4290,13 +4290,13 @@
     ],
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
     "open_weights": true,
-    "price_in": 0.15,
+    "price_in": 0.034,
     "price_out": 0.6,
     "provider": "deepseek-ai",
     "released": "2026-12-12",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 3090.0
+        "hf_trending": 3110.0
       }
     },
     "use_cases": [
@@ -4326,7 +4326,7 @@
     "released": "2026-12-14",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 295.0
+        "hf_trending": 300.0
       }
     },
     "use_cases": [
@@ -4350,8 +4350,8 @@
     "modalities": [],
     "name": "DeepSeek V4.1 Flash 1214 (High)",
     "open_weights": false,
-    "price_in": null,
-    "price_out": null,
+    "price_in": 0.3,
+    "price_out": 1.2,
     "provider": "DeepSeek",
     "released": "2026-12-14",
     "scores": {
@@ -4391,7 +4391,7 @@
     "released": "2026-12-14",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 271.59999999999997
+        "hf_trending": 272.29999999999995
       }
     },
     "use_cases": [
@@ -4420,7 +4420,7 @@
     "released": "2026-12-14",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 234.49999999999997
+        "hf_trending": 237.29999999999998
       }
     },
     "use_cases": [
@@ -5029,7 +5029,7 @@
     "released": "2026-12-04",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 216.0
+        "hf_trending": 218.0
       }
     },
     "use_cases": [
@@ -5115,7 +5115,7 @@
     "released": "2026-11-23",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 120.0
+        "hf_trending": 112.0
       }
     },
     "use_cases": [
@@ -7516,6 +7516,186 @@
     "use_cases": []
   },
   {
+    "avoid_for": [],
+    "best_at": [
+      "finance",
+      "strategy"
+    ],
+    "context_window": 1048576,
+    "first_seen": "2026-12-18",
+    "id": "gemini-helium",
+    "links": {
+      "artificial-analysis": "https://artificialanalysis.ai/models/gemini-helium",
+      "openrouter": "https://openrouter.ai/google/gemini-helium"
+    },
+    "modalities": [
+      "audio",
+      "file",
+      "image",
+      "text",
+      "video"
+    ],
+    "name": "Google: Gemini Helium",
+    "open_weights": false,
+    "price_in": 1.5,
+    "price_out": 7.5,
+    "provider": "Google",
+    "released": "2026-12-18",
+    "scores": {
+      "artificial-analysis": {
+        "economics": 62.0,
+        "engineering": 59.0,
+        "finance_and_accounting": 64.0,
+        "intelligence": 55.0,
+        "legal": 63.0,
+        "output_tps": 251.0,
+        "strategy_and_ops": 66.0
+      }
+    },
+    "use_cases": []
+  },
+  {
+    "avoid_for": [],
+    "best_at": [],
+    "context_window": null,
+    "first_seen": "2026-12-18",
+    "id": "gemini-helium-high",
+    "links": {
+      "artificial-analysis": "https://artificialanalysis.ai/models/gemini-helium-high"
+    },
+    "modalities": [],
+    "name": "Gemini Helium (High)",
+    "open_weights": false,
+    "price_in": 1.5,
+    "price_out": 7.5,
+    "provider": "Google",
+    "released": "2026-12-18",
+    "scores": {
+      "artificial-analysis": {
+        "economics": 58.0,
+        "engineering": 55.0,
+        "finance_and_accounting": 60.0,
+        "intelligence": 50.0,
+        "legal": 60.0,
+        "output_tps": 254.0,
+        "strategy_and_ops": 62.0
+      }
+    },
+    "use_cases": []
+  },
+  {
+    "avoid_for": [],
+    "best_at": [],
+    "context_window": 1048576,
+    "first_seen": "2026-12-18",
+    "id": "gemini-helium-latest",
+    "links": {
+      "openrouter": "https://openrouter.ai/~google/gemini-helium-latest"
+    },
+    "modalities": [
+      "audio",
+      "file",
+      "image",
+      "text",
+      "video"
+    ],
+    "name": "Google: Gemini Helium Latest",
+    "open_weights": false,
+    "price_in": 1.5,
+    "price_out": 7.5,
+    "provider": "~google",
+    "released": "2026-12-18",
+    "scores": {},
+    "use_cases": []
+  },
+  {
+    "avoid_for": [],
+    "best_at": [],
+    "context_window": null,
+    "first_seen": "2026-12-18",
+    "id": "gemini-helium-low",
+    "links": {
+      "artificial-analysis": "https://artificialanalysis.ai/models/gemini-helium-low"
+    },
+    "modalities": [],
+    "name": "Gemini Helium (Low)",
+    "open_weights": false,
+    "price_in": 1.5,
+    "price_out": 7.5,
+    "provider": "Google",
+    "released": "2026-12-18",
+    "scores": {
+      "artificial-analysis": {
+        "economics": 44.0,
+        "engineering": 34.0,
+        "finance_and_accounting": 47.0,
+        "intelligence": 25.0,
+        "legal": 45.0,
+        "output_tps": 220.0,
+        "strategy_and_ops": 47.0
+      }
+    },
+    "use_cases": []
+  },
+  {
+    "avoid_for": [],
+    "best_at": [],
+    "context_window": null,
+    "first_seen": "2026-12-18",
+    "id": "gemini-helium-medium",
+    "links": {
+      "artificial-analysis": "https://artificialanalysis.ai/models/gemini-helium-medium"
+    },
+    "modalities": [],
+    "name": "Gemini Helium (Medium)",
+    "open_weights": false,
+    "price_in": 1.5,
+    "price_out": 7.5,
+    "provider": "Google",
+    "released": "2026-12-18",
+    "scores": {
+      "artificial-analysis": {
+        "economics": 53.0,
+        "engineering": 47.0,
+        "finance_and_accounting": 55.0,
+        "intelligence": 40.0,
+        "legal": 55.0,
+        "output_tps": 257.0,
+        "strategy_and_ops": 56.0
+      }
+    },
+    "use_cases": []
+  },
+  {
+    "avoid_for": [],
+    "best_at": [],
+    "context_window": null,
+    "first_seen": "2026-12-18",
+    "id": "gemini-helium-minimal",
+    "links": {
+      "artificial-analysis": "https://artificialanalysis.ai/models/gemini-helium-minimal"
+    },
+    "modalities": [],
+    "name": "Gemini Helium (Minimal)",
+    "open_weights": false,
+    "price_in": 1.5,
+    "price_out": 7.5,
+    "provider": "Google",
+    "released": "2026-12-18",
+    "scores": {
+      "artificial-analysis": {
+        "economics": 38.0,
+        "engineering": 29.0,
+        "finance_and_accounting": 41.0,
+        "intelligence": 21.0,
+        "legal": 38.0,
+        "output_tps": 238.0,
+        "strategy_and_ops": 42.0
+      }
+    },
+    "use_cases": []
+  },
+  {
     "avoid_for": [
       "Treating it as proven on hard reasoning, since no scores are available",
       "Skipping your own evaluation before relying on it"
@@ -8142,8 +8322,8 @@
     ],
     "name": "Google: Gemma 4 31B",
     "open_weights": false,
-    "price_in": 0.1,
-    "price_out": 0.34,
+    "price_in": 0.2,
+    "price_out": 0.4,
     "provider": "google",
     "released": "2026-04-02",
     "scores": {},
@@ -8193,7 +8373,7 @@
     "released": "2026-12-10",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 182.0
+        "hf_trending": 174.0
       }
     },
     "use_cases": [
@@ -12216,7 +12396,6 @@
     ],
     "best_at": [
       "engineering",
-      "finance",
       "healthcare",
       "economics"
     ],
@@ -12368,9 +12547,7 @@
       "Budget-sensitive volume at $8 in / $40 out",
       "Assuming behaviour from the name alone; the input gives no details on what Persistent does"
     ],
-    "best_at": [
-      "strategy"
-    ],
+    "best_at": [],
     "context_window": null,
     "first_seen": "2026-12-11",
     "id": "gpt-6-3-astra-persistent",
@@ -14595,7 +14772,7 @@
     "released": "2026-12-09",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 113.39999999999999
+        "hf_trending": 109.89999999999999
       }
     },
     "use_cases": [
@@ -14931,14 +15108,14 @@
     ],
     "name": "Thinking Machines: Inkling",
     "open_weights": false,
-    "price_in": 1.0,
-    "price_out": 4.05,
+    "price_in": 1.2,
+    "price_out": 5.0,
     "provider": "Thinking Machines",
     "released": "2026-07-15",
     "scores": {
       "artificial-analysis": {
         "healthcare_and_medical": 17.0,
-        "output_tps": 63.0
+        "output_tps": 147.0
       }
     },
     "use_cases": [
@@ -14981,7 +15158,7 @@
         "strategy_and_ops": 35.0
       },
       "huggingface-models": {
-        "hf_trending": 158.0
+        "hf_trending": 152.0
       }
     },
     "use_cases": [
@@ -15065,7 +15242,7 @@
     "released": "2026-12-09",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 358.0
+        "hf_trending": 361.0
       }
     },
     "use_cases": [
@@ -18123,7 +18300,7 @@
     "released": "2026-12-16",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 361.0
+        "hf_trending": 369.0
       }
     },
     "use_cases": [
@@ -20937,8 +21114,8 @@
     ],
     "name": "Meta: Muse Glimmer 30B",
     "open_weights": false,
-    "price_in": 0.13,
-    "price_out": 0.9,
+    "price_in": 0.3,
+    "price_out": 1.2,
     "provider": "meta",
     "released": "2026-08-09",
     "scores": {},
@@ -21387,7 +21564,7 @@
         "strategy_and_ops": 34.0
       },
       "huggingface-models": {
-        "hf_trending": 215.0
+        "hf_trending": 200.0
       }
     },
     "use_cases": [
@@ -21442,7 +21619,7 @@
     "released": "2026-12-16",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 417.0
+        "hf_trending": 450.0
       }
     },
     "use_cases": []
@@ -21465,7 +21642,7 @@
     "released": "2026-12-16",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 1205.0
+        "hf_trending": 1284.0
       }
     },
     "use_cases": []
@@ -21574,7 +21751,7 @@
       "Strategy and ops (7)"
     ],
     "best_at": [],
-    "context_window": 1048576,
+    "context_window": 262144,
     "first_seen": "2026-11-20",
     "id": "nemotron-3-5-lightning",
     "links": {
@@ -21743,6 +21920,28 @@
     "price_out": null,
     "provider": "NVIDIA",
     "released": "2026-03-19",
+    "scores": {},
+    "use_cases": []
+  },
+  {
+    "avoid_for": [],
+    "best_at": [],
+    "context_window": 262144,
+    "first_seen": "2026-12-18",
+    "id": "nex-ic",
+    "links": {
+      "openrouter": "https://openrouter.ai/nex-agi/nex-ic"
+    },
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "name": "Nex AGI: Nex-IC",
+    "open_weights": false,
+    "price_in": 0.6,
+    "price_out": 2.4,
+    "provider": "nex-agi",
+    "released": "2026-12-17",
     "scores": {},
     "use_cases": []
   },
@@ -26066,7 +26265,7 @@
         "strategy_and_ops": 41.0
       },
       "huggingface-models": {
-        "hf_trending": 1336.0
+        "hf_trending": 1285.0
       }
     },
     "use_cases": [
@@ -26154,7 +26353,7 @@
     "released": "2026-12-04",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 219.1
+        "hf_trending": 217.7
       }
     },
     "use_cases": [
@@ -26241,7 +26440,7 @@
     "released": "2026-12-08",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 262.0
+        "hf_trending": 265.0
       }
     },
     "use_cases": [
@@ -26296,7 +26495,7 @@
     "released": "2026-12-03",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 556.0
+        "hf_trending": 545.0
       }
     },
     "use_cases": [
@@ -26324,7 +26523,7 @@
     "released": "2026-12-05",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 582.0
+        "hf_trending": 541.0
       }
     },
     "use_cases": [
@@ -26592,7 +26791,7 @@
     "released": "2026-12-14",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 139.0
+        "hf_trending": 143.0
       }
     },
     "use_cases": [
@@ -26679,7 +26878,7 @@
     "released": "2026-12-04",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 169.0
+        "hf_trending": 161.0
       }
     },
     "use_cases": [
@@ -26766,7 +26965,7 @@
     "released": "2026-12-04",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 587.3
+        "hf_trending": 567.0
       }
     },
     "use_cases": [
@@ -27088,6 +27287,29 @@
   {
     "avoid_for": [],
     "best_at": [],
+    "context_window": null,
+    "first_seen": "2026-12-18",
+    "id": "relic-y2k-20b-chat",
+    "links": {
+      "huggingface-models": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat"
+    },
+    "modalities": [],
+    "name": "Relic-Y2K-20B-Chat",
+    "open_weights": true,
+    "price_in": null,
+    "price_out": null,
+    "provider": "GeneralReasoning",
+    "released": "2026-12-17",
+    "scores": {
+      "huggingface-models": {
+        "hf_trending": 112.0
+      }
+    },
+    "use_cases": []
+  },
+  {
+    "avoid_for": [],
+    "best_at": [],
     "context_window": 6144,
     "first_seen": "2026-11-20",
     "id": "remm-slerp-l2-13b",
@@ -27215,7 +27437,7 @@
     "released": "2026-11-20",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 133.0
+        "hf_trending": 135.0
       }
     },
     "use_cases": [
@@ -27489,6 +27711,29 @@
     "provider": "thedrummer",
     "released": "2025-03-10",
     "scores": {},
+    "use_cases": []
+  },
+  {
+    "avoid_for": [],
+    "best_at": [],
+    "context_window": null,
+    "first_seen": "2026-12-18",
+    "id": "smolswarm-9b",
+    "links": {
+      "huggingface-models": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B"
+    },
+    "modalities": [],
+    "name": "SmolSwarm-9B",
+    "open_weights": true,
+    "price_in": null,
+    "price_out": null,
+    "provider": "HuggingFaceSwarms",
+    "released": "2026-12-15",
+    "scores": {
+      "huggingface-models": {
+        "hf_trending": 110.0
+      }
+    },
     "use_cases": []
   },
   {
@@ -28180,7 +28425,7 @@
     "released": "2026-12-07",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 490.0
+        "hf_trending": 454.0
       }
     },
     "use_cases": [
@@ -28209,7 +28454,7 @@
     "released": "2026-12-10",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 144.0
+        "hf_trending": 139.0
       }
     },
     "use_cases": [
@@ -28238,7 +28483,7 @@
     "released": "2026-12-11",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 196.0
+        "hf_trending": 175.0
       }
     },
     "use_cases": [
@@ -28653,7 +28898,7 @@
     "released": "2026-11-25",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 178.0
+        "hf_trending": 172.0
       }
     },
     "use_cases": [
