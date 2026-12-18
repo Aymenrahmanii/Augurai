@@ -1,12 +1,35 @@
 {
-  "benchmark_moves": [],
-  "day": "2026-12-17",
+  "benchmark_moves": [
+    {
+      "category": "speed",
+      "change": "left",
+      "model_id": "gemini-2-5-flash-reasoning"
+    },
+    {
+      "category": "cost_efficiency",
+      "change": "entered",
+      "model_id": "mistral-5-0-nano"
+    },
+    {
+      "category": "speed",
+      "change": "entered",
+      "model_id": "mistral-5-0-nano"
+    },
+    {
+      "category": "cost_efficiency",
+      "change": "left",
+      "model_id": "tencent-hy4-flash"
+    }
+  ],
+  "day": "2026-12-18",
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
   "new_models": [
     "mistral-5-flash",
-    "mistral-5-nano"
+    "mistral-5-nano",
+    "mistral-5-0-flash",
+    "mistral-5-0-nano"
   ],
   "people_work": [
     {
@@ -98,9 +121,127 @@
       "published": "2026-12-15T06:38:25Z",
       "title": "Open-sourced ReaVideoLab/rea-video-bench",
       "url": "https://github.com/ReaVideoLab/rea-video-bench"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T00:54:38Z",
+      "title": "Active in erkamyaman/rustify",
+      "url": "https://github.com/erkamyaman/rustify"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T00:46:23Z",
+      "title": "Active in nyllon-software/ember",
+      "url": "https://github.com/nyllon-software/ember"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-18T00:27:27Z",
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-17T23:02:22Z",
+      "title": "Active in TotalCross/totalcross",
+      "url": "https://github.com/TotalCross/totalcross"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-17T22:32:19Z",
+      "title": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-17T21:14:21Z",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-17T17:21:32Z",
+      "title": "Active in mjmajlesi/sleepytoken",
+      "url": "https://github.com/mjmajlesi/sleepytoken"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-17T17:20:19Z",
+      "title": "Active in qinghuanandejiangshi/sleepytoken",
+      "url": "https://github.com/qinghuanandejiangshi/sleepytoken"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-17T17:12:00Z",
+      "title": "Active in lumpenop/sleepytoken",
+      "url": "https://github.com/lumpenop/sleepytoken"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-17T17:11:39Z",
+      "title": "Active in addielaruee/sleepytoken",
+      "url": "https://github.com/addielaruee/sleepytoken"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-17T17:10:57Z",
+      "title": "Active in ImagineNotChetng/sleepytoken",
+      "url": "https://github.com/ImagineNotChetng/sleepytoken"
+    },
+    {
+      "person_id": "JuneYaooo",
+      "published": "2026-12-17T15:22:33Z",
+      "title": "Active in JuneYaooo/JuneYaooo",
+      "url": "https://github.com/JuneYaooo/JuneYaooo"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-17T14:49:54Z",
+      "title": "Active in mvanhorn/styxx",
+      "url": "https://github.com/mvanhorn/styxx"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-17T14:48:36Z",
+      "title": "Active in erkamyaman/awesome-rust-erkam",
+      "url": "https://github.com/erkamyaman/awesome-rust-erkam"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-17T13:14:25Z",
+      "title": "Active in pangular-inspector/devtools",
+      "url": "https://github.com/pangular-inspector/devtools"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-17T11:42:39Z",
+      "title": "Active in mvanhorn/muesli",
+      "url": "https://github.com/mvanhorn/muesli"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-17T07:48:14Z",
+      "title": "Active in RustWTM/RustWTM",
+      "url": "https://github.com/RustWTM/RustWTM"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-17T01:02:01Z",
+      "title": "datasette-enrichments-re2 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-17T00:42:42Z",
+      "title": "re2-pyodide v1.1.20261208",
+      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/"
     }
   ],
-  "promoted": [],
+  "promoted": [
+    "O2eg",
+    "codeWithNitish01",
+    "walidboulanouar"
+  ],
   "rising": {
     "agent": [
       "e327d0bf7b2bd2db",
@@ -109,10 +250,10 @@
       "d8ce408c4034d65e",
       "4e3134df7e809adb",
       "42fdbdb8a4195ef4",
-      "0409aa7346bdaa61",
-      "2dbbe39fefdc88be",
+      "fd14e5b0bd5fd067",
       "33e2797ed5541024",
-      "1741f50e6bd4b41e"
+      "2dbbe39fefdc88be",
+      "0409aa7346bdaa61"
     ],
     "mcp": [
       "117a4b9978f4d031",
@@ -128,8 +269,8 @@
     ],
     "repo": [
       "b3e2e463e3f262c3",
-      "174d15656c2d3c82",
       "179391c36f225ae4",
+      "174d15656c2d3c82",
       "91b0d57339c90199",
       "34d40a7d42d25467",
       "a8957376c9b4a00f",
@@ -143,9 +284,9 @@
       "92705331275526a8",
       "dbd5adafc4073948",
       "c9baa337d843cc05",
+      "dd219ead61639052",
       "fa4361846156ed46",
       "db09b457282c5683",
-      "dd219ead61639052",
       "e331123fcba6ff57",
       "10ba719313a0c835",
       "01e478ba125afa0c"
@@ -172,7 +313,7 @@
     "a6bdc50cf095da2e",
     "15d0c101d2fbf4d7",
     "7e8121007e2aef5a",
-    "852911b8efe345ba",
-    "3ef6ee814e1a5ff6"
+    "70025ebda476f2c9",
+    "852911b8efe345ba"
   ]
 }
