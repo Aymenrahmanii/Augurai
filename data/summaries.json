@@ -8,6 +8,10 @@
     "text": "An MCP server offering pay-per-call x402 tools for a locale cluster, paid in USDC with no API keys."
   },
   {
+    "id": "006edd3580860493",
+    "text": "Datasette Advent Day 17 is a guest video by Alex Garcia on Datasette Paper, a plugin for collaborative markdown editing inside Datasette. Documents can embed filtered tables and custom SQL query widgets."
+  },
+  {
     "id": "00ada58e37446d07",
     "text": "MCP server exposing web and AI traffic analytics, revenue attribution and Search Console SEO data through 41 tools for agents."
   },
@@ -244,6 +248,10 @@
     "text": "MCP server for AI video production: scripts, characters, storyboards, shots and long films. It needs an API key."
   },
   {
+    "id": "14edffff12efe3d0",
+    "text": "SubtleLens is an agentic approach to detecting fleeting nonverbal shifts in two-person conversations, using evolving harnesses instead of fixed-label clip classification."
+  },
+  {
     "id": "14f321c495182c59",
     "text": "A skill for producing editorial diagrams as self-contained HTML and SVG, with 45 diagram types. It supports Claude Code, Codex, Copilot, Cursor and others."
   },
@@ -298,6 +306,10 @@
   {
     "id": "1a5d355e23f33b06",
     "text": "Argues that library bloat, accelerated by agent-written code, raises token costs for coding agents, and explores using agents to shrink ('nanolize') code."
+  },
+  {
+    "id": "1ac17e5a29e6c465",
+    "text": "Hamel Husain's team examines public AI benchmarks and finds serious flaws. Cited examples: supplying unstated requirements raised one model from 63% to 89% on Terminal-Bench 4, and 23 reruns of LiveMCPBench swung scores from 58% to 77%."
   },
   {
     "id": "1acec24058384481",
@@ -428,8 +440,20 @@
     "text": "Activity note: the datasette/dblayer repository was open-sourced."
   },
   {
+    "id": "2c6e940355758f3e",
+    "text": "PEAR-Go addresses the high training cost of robot-use agents under binary success rewards, which can't separate near-successes from failures that make no progress."
+  },
+  {
+    "id": "2ca744f51f82874a",
+    "text": "WorldAtlas is a unified benchmark for world generation, meant to cover persistent state across viewpoints, plausible dynamics and camera/action control."
+  },
+  {
     "id": "2dbbe39fefdc88be",
     "text": "A practical guide to prompt engineering and agentic software development. It covers writing and evaluating prompts, and guiding coding agents with specs, project instructions and code review."
+  },
+  {
+    "id": "2e42b90dc685c398",
+    "text": "ESPA is a personal assistant that aims to run trillion-parameter models on consumer devices for privacy. It says it gets more effective capacity by chunking input tokens."
   },
   {
     "id": "2e6f0f3077d24a40",
@@ -756,6 +780,10 @@
     "text": "Hacker News discussion questioning whether Dario Amodei backs the TRACE Act and what it would mean for open LLMs."
   },
   {
+    "id": "57ae10f0d4f49f22",
+    "text": "RoVeRSI is a recursive self-improvement method where agents revise their own configurations from noisy feedback in batched data streams, using rolling verification."
+  },
+  {
     "id": "57fa64c29c2fe83e",
     "text": "Introduces PixVerse-Omni, which the authors say is the first video model to natively generate 90-second videos at 2K resolution. One backbone handles generation and editing from text, images and multimodal references."
   },
@@ -878,6 +906,10 @@
   {
     "id": "6717576b9778057c",
     "text": "Sage-Med studies scaling for medical multimodal LLMs. The authors report that existing medical models underperform frontier general-purpose models on a range of medical tasks."
+  },
+  {
+    "id": "67b002383a05ea9a",
+    "text": "re2-pyodide is a self-published Emscripten/WebAssembly wheel of Google's re2, which has no official Pyodide build. Environment markers in pyproject.toml pick it up only on emscripten."
   },
   {
     "id": "68cfb35a007a7c13",
@@ -1028,6 +1060,10 @@
     "text": "This paper tries to transfer image-editing capabilities to video editors without collecting new paired source and edited videos."
   },
   {
+    "id": "7a08bef75eff79d8",
+    "text": "RoboForcing is a streaming action-conditioned video world model that learns from diverse embodiments, for use in policy learning, evaluation and planning."
+  },
+  {
     "id": "7a9113cf7602850e",
     "text": "ArcheOne-3D targets 3D object grounding in the wild. It addresses the fact that most multimodal LLMs are 2D-centric."
   },
@@ -1126,6 +1162,10 @@
   {
     "id": "852911b8efe345ba",
     "text": "VideoFoundry is a self-evolving agentic data engine that collects and annotates video at scale for adapting VideoLLMs to new domains."
+  },
+  {
+    "id": "8555768d3c6826c0",
+    "text": "Quote from Hang Xu arguing that AI design tools start broad and complex, so designers end up deciding which generated features to remove rather than what to build. Simon Willison calls it an illustration of working with coding agents."
   },
   {
     "id": "85576ac0909c5ff5",
@@ -1308,6 +1348,10 @@
     "text": "Recent activity in the NothingDNS/NothingDNS repository; no description was given."
   },
   {
+    "id": "97588228d67a0ab1",
+    "text": "AASIST4 is a speech deepfake detector built from a W2V-BERT 2.0 front-end and a deeper AASIST back-end. It targets detectors that fail on new generators, languages and channels."
+  },
+  {
     "id": "97c28dfefe84e078",
     "text": "dsh-go is a DeepSeek harness that runs locally on a phone and can also remote-control a computer."
   },
@@ -1428,6 +1472,10 @@
     "text": "AuraWorld is an agent harness in which a coding agent writes a world as an executable program and then observes and revises it to make it more realistic."
   },
   {
+    "id": "a6d660b2d0243940",
+    "text": "AudioGram is a 618-case, 12-task benchmark testing whether text-only LLMs can read spectrograms and write executable code that produces audio across speech, sound and music."
+  },
+  {
     "id": "a70cae4c16f0fdc6",
     "text": "Agent skill for iteratively improving local LLM serving speed, covering decode, speculative decoding, prefill, KV cache, startup and time to first token, across hardware and quantizations."
   },
@@ -1462,6 +1510,10 @@
   {
     "id": "a9e5f10c064e3b21",
     "text": "Lento 1.0 targets real-time robot-use agents by replacing slow remote proprietary VLM APIs with faster compact open-weight VLMs behind minimal interfaces."
+  },
+  {
+    "id": "ac968c903ccd3145",
+    "text": "datasette-enrichments-re2 0.2a0 runs regex transformations on SQLite data with Google's re2. It adds hints for Datasette Agent and an edit preview, and now works in Pyodide through re2-pyodide."
   },
   {
     "id": "ae943c8f3d36a08c",
@@ -1520,6 +1572,10 @@
     "text": "alchaincyf released huashu-motion; no description was provided."
   },
   {
+    "id": "b4321170094c0822",
+    "text": "COOK-E is a benchmark for human-robot collaboration in long kitchen tasks. It evaluates manipulation, planning, communication and latency together, with humans in the loop."
+  },
+  {
     "id": "b47e0a8fab3c6fb9",
     "text": "MCP server to search and compare products on Begad, a UAE marketplace, including deals, delivery fees, tracking and cart links."
   },
@@ -1574,6 +1630,10 @@
   {
     "id": "bcd198f2bc85bed8",
     "text": "Harrison Chase open-sourced agent-trace-analyzer. The input gives only the repository name, which suggests it analyses agent traces."
+  },
+  {
+    "id": "bd65a0cba885228e",
+    "text": "Quote from Gilad Edelman arguing that AI-generated submissions harm writers who don't use AI, readers, and the credibility of the literary establishment."
   },
   {
     "id": "bd9c6d2eead992d4",
@@ -1804,6 +1864,10 @@
     "text": "Agent skills that add art direction, reference images and a browser check, aiming to avoid generic AI-generated pages."
   },
   {
+    "id": "e36f0f7013ab99be",
+    "text": "Simon Willison built a tool, using GPT-6.3 Astra and a lot of prompting, that checks whether the Brecon Beacons would fit in the Grand Canyon. They fit if flipped upside down."
+  },
+  {
     "id": "e3ea1ac5d326018b",
     "text": "An MCP server offering an automation catalogue and a free 48-hour diagnosis for businesses in the UAE and Spain."
   },
@@ -1818,6 +1882,10 @@
   {
     "id": "e6cc9b0ff3b5b1a8",
     "text": "Recent activity in the cathrynlavery/cathrynlavery repository; no description was given."
+  },
+  {
+    "id": "e73420fba4ba7636",
+    "text": "Simon Willison released llm-openai-via-codex 0.1a1, fixing compatibility with the latest LLM releases. The plugin uses an existing OpenAI Codex/ChatGPT session, so usage is billed to that subscription."
   },
   {
     "id": "e84aec6ba6201dea",
@@ -1894,6 +1962,10 @@
   {
     "id": "f25cfa09a16ab511",
     "text": "Generates an interactive plain-English map of a codebase, drawn by Claude or Codex."
+  },
+  {
+    "id": "f312c33febee00b2",
+    "text": "Recurva makes recursive self-improvement explicit via nested loops, so gains in the improvement mechanism can be told apart from plain task gains."
   },
   {
     "id": "f3349335f15c963a",
@@ -1982,6 +2054,10 @@
   {
     "id": "fcf257c7baa3d3e8",
     "text": "Recent activity in the simonw/micropython-wasm repository; no description was given."
+  },
+  {
+    "id": "fd14e5b0bd5fd067",
+    "text": "nexu-io/opentv is an open-source repo of short-drama and motion-comic templates with remixable workflows. It says it targets 20+ coding agents, including Claude Code and Codex."
   },
   {
     "id": "fd90ea8c5875644b",

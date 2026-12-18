@@ -245,6 +245,23 @@
     "title": "Record a change as a replayable file instead of applying it once"
   },
   {
+    "exercise": "Without any AI tool, write 8 cases for a task from your own work, each with a one-line pass/fail rule. Then list three requirements a newcomer would not know. Spend 10 minutes on this before you ever ask a model to grade anything.",
+    "first_seen": "2026-12-18",
+    "how_to_apply": "1. Pick one task you actually care about and write 10 to 20 concrete cases with the expected result.\n2. Run the same model on the same cases several times and record the spread.\n3. Write down any requirement the task needs but the prompt never states, then add it and rerun.\n4. Only treat a model difference as real if it is larger than the spread you measured.",
+    "id": "test-a-benchmark-s-noise-before-trusting-its-ranking",
+    "person_id": "hamel-husain",
+    "principle": "A leaderboard score is one noisy sample of a model on someone else's tasks. If unstated requirements or rerunning the same setup can move a score by 15 to 25 points, as the post reports, small gaps between models mean nothing. Measuring the noise on your own task tells you how big a gap has to be to matter.",
+    "reinforced_by": [],
+    "related_skill": null,
+    "source_url": "https://hamel.dev/blog/posts/benchmarks/",
+    "tags": [
+      "evals",
+      "benchmarks",
+      "model-selection"
+    ],
+    "title": "Test a benchmark's noise before trusting its ranking"
+  },
+  {
     "exercise": "Without an AI tool, sketch on paper (or in pseudocode) how you would show live results from a function that only accepts a complete file. Decide the boundary, the window cap, and what happens when a result changes. Then compare with the approach Simon describes.",
     "first_seen": "2026-12-08",
     "how_to_apply": "1. Write down what the model can't do (here: streaming input). 2. Find a natural boundary in the data (pauses, sentence ends, line breaks). 3. Run the model from the last committed boundary to the present, and re-run as the input grows. 4. Set a maximum window so cost and delay stay bounded. 5. Make the UI tolerate corrections to recent output.",
