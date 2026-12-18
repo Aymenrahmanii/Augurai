@@ -1,13 +1,201 @@
 {
-  "benchmark_moves": [],
+  "benchmark_moves": [
+    {
+      "category": "healthcare",
+      "change": "left",
+      "model_id": "claude-opus-5-5"
+    },
+    {
+      "category": "finance",
+      "change": "left",
+      "model_id": "gemini-4-carbon"
+    },
+    {
+      "category": "strategy",
+      "change": "left",
+      "model_id": "gpt-6-2-astra"
+    },
+    {
+      "category": "finance",
+      "change": "entered",
+      "model_id": "gpt-6-3-astra"
+    },
+    {
+      "category": "healthcare",
+      "change": "entered",
+      "model_id": "gpt-6-3-astra"
+    },
+    {
+      "category": "strategy",
+      "change": "entered",
+      "model_id": "gpt-6-3-astra-persistent"
+    },
+    {
+      "category": "cost_efficiency",
+      "change": "left",
+      "model_id": "ling-3-2-flash"
+    },
+    {
+      "category": "cost_efficiency",
+      "change": "entered",
+      "model_id": "tencent-hy4-flash"
+    }
+  ],
   "day": "2026-12-18",
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
-  "new_models": [],
-  "people_work": [],
+  "new_models": [
+    "nemochonk-flash-422b-a24b-preview",
+    "nemochonk-nano-95b-a7b-preview"
+  ],
+  "people_work": [
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T16:01:16Z",
+      "title": "Active in apache/camel-quarkus",
+      "url": "https://github.com/apache/camel-quarkus"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T15:49:05Z",
+      "title": "Active in AppDevNext/AndroidChart",
+      "url": "https://github.com/AppDevNext/AndroidChart"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T15:41:21Z",
+      "title": "Active in Furglitch/modorganizer2-linux-installer",
+      "url": "https://github.com/Furglitch/modorganizer2-linux-installer"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-18T15:39:53Z",
+      "title": "Released datasette/datasette-enrichments-json",
+      "url": "https://github.com/datasette/datasette-enrichments-json"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-18T15:33:37Z",
+      "title": "Released datasette/datasette-unsafe-root-for-all",
+      "url": "https://github.com/datasette/datasette-unsafe-root-for-all"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T15:19:40Z",
+      "title": "Active in floci-io/floci-az",
+      "url": "https://github.com/floci-io/floci-az"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T15:08:31Z",
+      "title": "Active in pypa/bandersnatch",
+      "url": "https://github.com/pypa/bandersnatch"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T14:47:56Z",
+      "title": "Active in redhat-developer-demos/quarkus-tutorial",
+      "url": "https://github.com/redhat-developer-demos/quarkus-tutorial"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T14:13:14Z",
+      "title": "Active in bemanproject/beman-tidy",
+      "url": "https://github.com/bemanproject/beman-tidy"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-18T14:05:35Z",
+      "title": "Active in morluto/awesome-reverse-engineering",
+      "url": "https://github.com/morluto/awesome-reverse-engineering"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T14:01:55Z",
+      "title": "Active in repowise-dev/repowise",
+      "url": "https://github.com/repowise-dev/repowise"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T11:00:39Z",
+      "title": "Active in mvanhorn/starlight-llms-txt",
+      "url": "https://github.com/mvanhorn/starlight-llms-txt"
+    }
+  ],
   "promoted": [],
-  "rising": {},
-  "top_hn": [],
-  "top_papers": []
+  "rising": {
+    "agent": [
+      "e327d0bf7b2bd2db",
+      "caeaeb45ee9a3108",
+      "fd14e5b0bd5fd067",
+      "5a5425d0a25e4649",
+      "d8ce408c4034d65e",
+      "4e3134df7e809adb",
+      "42fdbdb8a4195ef4",
+      "2dbbe39fefdc88be",
+      "0409aa7346bdaa61",
+      "33e2797ed5541024"
+    ],
+    "mcp": [
+      "2dca04432858e36d",
+      "a809243d21b41f52",
+      "117a4b9978f4d031",
+      "5c452a21fca24b96",
+      "80aab340094f670e",
+      "93ed1039ba9eee69",
+      "a391d648f579123a",
+      "b90ad8bc4b0d738b",
+      "d00a84ef2e3d4d5a",
+      "139eea9377fe1b3d"
+    ],
+    "repo": [
+      "b3e2e463e3f262c3",
+      "174d15656c2d3c82",
+      "179391c36f225ae4",
+      "91b0d57339c90199",
+      "34d40a7d42d25467",
+      "a8957376c9b4a00f",
+      "31b0ca330bad3bc7",
+      "b8be518994297899",
+      "b169228a1517765d",
+      "a519f60a21707bce"
+    ],
+    "skill": [
+      "8898dc1fb352feb7",
+      "92705331275526a8",
+      "dbd5adafc4073948",
+      "c9baa337d843cc05",
+      "dd219ead61639052",
+      "fa4361846156ed46",
+      "e331123fcba6ff57",
+      "db09b457282c5683",
+      "10ba719313a0c835",
+      "01e478ba125afa0c"
+    ]
+  },
+  "top_hn": [
+    "dfee5de67ac0b626",
+    "56a49036109c7ae4",
+    "ae943c8f3d36a08c",
+    "8f12ca9df6ca5059",
+    "6becb63f779235cf",
+    "c76ae3362f178d35",
+    "9f74e3dad3cac5c3",
+    "a7f727232ceb3e30",
+    "3e15a11ee04d484a",
+    "95090c9e725edaf8"
+  ],
+  "top_papers": [
+    "97588228d67a0ab1",
+    "2ca744f51f82874a",
+    "2e42b90dc685c398",
+    "b4321170094c0822",
+    "f312c33febee00b2",
+    "2c6e940355758f3e",
+    "14edffff12efe3d0",
+    "331b4363070dbce3",
+    "4a61230312307bda",
+    "7a08bef75eff79d8"
+  ]
 }
