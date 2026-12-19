@@ -3024,7 +3024,7 @@
     "released": "2026-12-08",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 274.0
+        "hf_trending": 251.0
       }
     },
     "use_cases": [
@@ -3496,7 +3496,7 @@
     "name": "DeepSeek: DeepSeek Flash Latest",
     "open_weights": false,
     "price_in": 0.034,
-    "price_out": 0.75,
+    "price_out": 0.6,
     "provider": "~deepseek",
     "released": "2026-09-14",
     "scores": {},
@@ -4291,12 +4291,12 @@
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
     "open_weights": true,
     "price_in": 0.034,
-    "price_out": 0.75,
+    "price_out": 0.6,
     "provider": "deepseek-ai",
     "released": "2026-12-12",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 3196.0
+        "hf_trending": 3232.0
       }
     },
     "use_cases": [
@@ -4326,7 +4326,7 @@
     "released": "2026-12-14",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 314.0
+        "hf_trending": 316.0
       }
     },
     "use_cases": [
@@ -4391,7 +4391,7 @@
     "released": "2026-12-14",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 279.29999999999995
+        "hf_trending": 281.4
       }
     },
     "use_cases": [
@@ -4420,7 +4420,7 @@
     "released": "2026-12-14",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 249.89999999999998
+        "hf_trending": 251.99999999999997
       }
     },
     "use_cases": [
@@ -5029,7 +5029,7 @@
     "released": "2026-12-04",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 229.0
+        "hf_trending": 231.0
       }
     },
     "use_cases": [
@@ -15204,7 +15204,7 @@
         "strategy_and_ops": 35.0
       },
       "huggingface-models": {
-        "hf_trending": 148.0
+        "hf_trending": 141.0
       }
     },
     "use_cases": [
@@ -15288,7 +15288,7 @@
     "released": "2026-12-09",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 232.0
+        "hf_trending": 207.0
       }
     },
     "use_cases": [
@@ -18377,7 +18377,7 @@
     "released": "2026-12-16",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 394.0
+        "hf_trending": 401.0
       }
     },
     "use_cases": [
@@ -21244,7 +21244,7 @@
     "released": "2026-12-10",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 461.0
+        "hf_trending": 566.0
       }
     },
     "use_cases": [
@@ -21262,18 +21262,18 @@
     "first_seen": "2026-12-19",
     "id": "muse-glimmer-1-5-30b-gguf",
     "links": {
-      "huggingface-models": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"
+      "huggingface-models": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF"
     },
     "modalities": [],
     "name": "Muse-Glimmer-1.5-30B-GGUF",
     "open_weights": true,
     "price_in": null,
     "price_out": null,
-    "provider": "unsloth",
-    "released": "2026-12-18",
+    "provider": "meta-models",
+    "released": "2026-12-10",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 166.0
+        "hf_trending": 138.0
       }
     },
     "use_cases": [
@@ -21746,7 +21746,7 @@
         "strategy_and_ops": 34.0
       },
       "huggingface-models": {
-        "hf_trending": 177.0
+        "hf_trending": 171.0
       }
     },
     "use_cases": [
@@ -21804,7 +21804,7 @@
     "released": "2026-12-16",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 503.0
+        "hf_trending": 513.0
       }
     },
     "use_cases": [
@@ -21833,7 +21833,7 @@
     "released": "2026-12-16",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 1427.0
+        "hf_trending": 1493.0
       }
     },
     "use_cases": [
@@ -22137,7 +22137,7 @@
     "released": "2026-12-18",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 126.0
+        "hf_trending": 174.0
       }
     },
     "use_cases": []
@@ -26490,7 +26490,7 @@
         "strategy_and_ops": 41.0
       },
       "huggingface-models": {
-        "hf_trending": 1207.0
+        "hf_trending": 1189.0
       }
     },
     "use_cases": [
@@ -26578,7 +26578,7 @@
     "released": "2026-12-04",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 207.89999999999998
+        "hf_trending": 204.39999999999998
       }
     },
     "use_cases": [
@@ -26665,7 +26665,7 @@
     "released": "2026-12-08",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 286.0
+        "hf_trending": 291.0
       }
     },
     "use_cases": [
@@ -26720,7 +26720,7 @@
     "released": "2026-12-03",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 522.0
+        "hf_trending": 516.0
       }
     },
     "use_cases": [
@@ -26748,7 +26748,7 @@
     "released": "2026-12-05",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 471.0
+        "hf_trending": 448.0
       }
     },
     "use_cases": [
@@ -27103,7 +27103,7 @@
     "released": "2026-12-04",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 152.0
+        "hf_trending": 150.0
       }
     },
     "use_cases": [
@@ -27190,7 +27190,7 @@
     "released": "2026-12-04",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 518.0
+        "hf_trending": 510.29999999999995
       }
     },
     "use_cases": [
@@ -27530,7 +27530,7 @@
     "released": "2026-12-17",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 153.0
+        "hf_trending": 163.0
       }
     },
     "use_cases": [
@@ -27668,7 +27668,7 @@
     "released": "2026-11-20",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 137.0
+        "hf_trending": 140.0
       }
     },
     "use_cases": [
@@ -27965,7 +27965,7 @@
     "released": "2026-12-15",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 128.0
+        "hf_trending": 136.0
       }
     },
     "use_cases": [
@@ -28662,7 +28662,7 @@
     "released": "2026-12-07",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 312.0
+        "hf_trending": 284.0
       }
     },
     "use_cases": [
@@ -28720,7 +28720,7 @@
     "released": "2026-12-11",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 142.0
+        "hf_trending": 133.0
       }
     },
     "use_cases": [
@@ -29133,7 +29133,7 @@
     "released": "2026-11-25",
     "scores": {
       "huggingface-models": {
-        "hf_trending": 175.0
+        "hf_trending": 171.0
       }
     },
     "use_cases": [
