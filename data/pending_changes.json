@@ -4,7 +4,9 @@
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
-  "new_models": [],
+  "new_models": [
+    "muse-glimmer-1-5-30b-uncensored-gguf"
+  ],
   "people_work": [
     {
       "person_id": "mvanhorn",
@@ -53,6 +55,42 @@
       "published": "2026-12-18T22:24:24Z",
       "title": "Active in 51bodila/multi-model-cheat-codes",
       "url": "https://github.com/51bodila/multi-model-cheat-codes"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-19T19:19:54Z",
+      "title": "Active in codelibs/fess",
+      "url": "https://github.com/codelibs/fess"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-19T19:03:40Z",
+      "title": "Active in thomhurst/TUnit",
+      "url": "https://github.com/thomhurst/TUnit"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-19T18:44:16Z",
+      "title": "Active in mvanhorn/agent-tincan",
+      "url": "https://github.com/mvanhorn/agent-tincan"
+    },
+    {
+      "person_id": "sebastian-raschka",
+      "published": "2026-12-19T18:17:30Z",
+      "title": "Active in rasbt/python-machine-learning-book",
+      "url": "https://github.com/rasbt/python-machine-learning-book"
+    },
+    {
+      "person_id": "DeadInternetStudios",
+      "published": "2026-12-18T15:10:52Z",
+      "title": "Active in GabbyTab/100x-engineer-skill",
+      "url": "https://github.com/GabbyTab/100x-engineer-skill"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-17T22:48:19Z",
+      "title": "Active in Gnavling/f-ck_data_brokers",
+      "url": "https://github.com/Gnavling/f-ck_data_brokers"
     }
   ],
   "promoted": [],
@@ -70,6 +108,7 @@
       "3400785e003329cf"
     ],
     "mcp": [
+      "0e88a5c40da2cac8",
       "4e499970190c1fcf",
       "bae7c265f5eeaf9e",
       "e7d849676b3be294",
@@ -78,8 +117,7 @@
       "117a4b9978f4d031",
       "5c452a21fca24b96",
       "80aab340094f670e",
-      "93ed1039ba9eee69",
-      "a391d648f579123a"
+      "93ed1039ba9eee69"
     ],
     "repo": [
       "b3e2e463e3f262c3",
@@ -90,8 +128,8 @@
       "31b0ca330bad3bc7",
       "a8957376c9b4a00f",
       "75dcf071e3ca634a",
-      "b8be518994297899",
-      "a519f60a21707bce"
+      "a519f60a21707bce",
+      "b8be518994297899"
     ],
     "skill": [
       "8898dc1fb352feb7",
@@ -119,15 +157,15 @@
     "95090c9e725edaf8"
   ],
   "top_papers": [
-    "97588228d67a0ab1",
     "331b4363070dbce3",
+    "97588228d67a0ab1",
     "2e42b90dc685c398",
     "2ca744f51f82874a",
-    "f312c33febee00b2",
     "f30c569d122003fe",
+    "f312c33febee00b2",
     "4a61230312307bda",
-    "14edffff12efe3d0",
     "2c6e940355758f3e",
+    "14edffff12efe3d0",
     "7a08bef75eff79d8"
   ]
 }
