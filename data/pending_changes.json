@@ -59,9 +59,19 @@
       "category": "strategy",
       "change": "left",
       "model_id": "gpt-6-3-astra-persistent"
+    },
+    {
+      "category": "cost_efficiency",
+      "change": "entered",
+      "model_id": "ling-3-2-flash"
+    },
+    {
+      "category": "cost_efficiency",
+      "change": "left",
+      "model_id": "tencent-hy4-flash"
     }
   ],
-  "day": "2026-12-18",
+  "day": "2026-12-19",
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
@@ -76,7 +86,9 @@
     "gemini-helium-minimal",
     "nex-ic",
     "relic-y2k-20b-chat",
-    "smolswarm-9b"
+    "smolswarm-9b",
+    "muse-glimmer-1-5",
+    "muse-glimmer-1-5-30b"
   ],
   "people_work": [
     {
@@ -270,23 +282,118 @@
       "published": "2026-12-17T21:17:15Z",
       "title": "Active in erkamyaman/erkamyaman",
       "url": "https://github.com/erkamyaman/erkamyaman"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-19T00:53:16Z",
+      "title": "Active in zerx-lab/FluxDown",
+      "url": "https://github.com/zerx-lab/FluxDown"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-19T00:03:49Z",
+      "title": "Active in DeusData/codebase-memory-mcp",
+      "url": "https://github.com/DeusData/codebase-memory-mcp"
+    },
+    {
+      "person_id": "cathrynlavery",
+      "published": "2026-12-18T22:54:33Z",
+      "title": "Active in NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T22:44:36Z",
+      "title": "Active in lzhgus/Capso",
+      "url": "https://github.com/lzhgus/Capso"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T22:38:56Z",
+      "title": "Active in ash-project/igniter",
+      "url": "https://github.com/ash-project/igniter"
+    },
+    {
+      "person_id": "pierridotite",
+      "published": "2026-12-18T22:17:05Z",
+      "title": "Released pierridotite/mobile-agent-testers-plugin",
+      "url": "https://github.com/pierridotite/mobile-agent-testers-plugin"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-18T22:06:40Z",
+      "title": "Active in Tavotto/Tavotto",
+      "url": "https://github.com/Tavotto/Tavotto"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-18T21:31:00Z",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
+    },
+    {
+      "person_id": "pierridotite",
+      "published": "2026-12-18T21:20:43Z",
+      "title": "Active in localsend/localsend",
+      "url": "https://github.com/localsend/localsend"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-18T19:58:31Z",
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-18T19:54:46Z",
+      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-18T17:30:39Z",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-18T15:33:37Z",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-18T14:04:00Z",
+      "title": "Active in simonw/datasette",
+      "url": "https://github.com/simonw/datasette"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-17T20:45:32Z",
+      "title": "Active in WrongStack/WrongForge",
+      "url": "https://github.com/WrongStack/WrongForge"
     }
   ],
-  "promoted": [],
+  "promoted": [
+    "JJordan0C",
+    "lymvista",
+    "shanraisshan"
+  ],
   "rising": {
     "agent": [
       "e327d0bf7b2bd2db",
       "caeaeb45ee9a3108",
       "fd14e5b0bd5fd067",
-      "5a5425d0a25e4649",
       "d8ce408c4034d65e",
       "4e3134df7e809adb",
       "42fdbdb8a4195ef4",
+      "33e2797ed5541024",
       "2dbbe39fefdc88be",
-      "0409aa7346bdaa61",
-      "33e2797ed5541024"
+      "3400785e003329cf",
+      "0409aa7346bdaa61"
     ],
     "mcp": [
+      "bae7c265f5eeaf9e",
       "2dca04432858e36d",
       "a809243d21b41f52",
       "117a4b9978f4d031",
@@ -295,8 +402,7 @@
       "93ed1039ba9eee69",
       "a391d648f579123a",
       "b90ad8bc4b0d738b",
-      "d00a84ef2e3d4d5a",
-      "139eea9377fe1b3d"
+      "d00a84ef2e3d4d5a"
     ],
     "repo": [
       "b3e2e463e3f262c3",
@@ -307,15 +413,15 @@
       "a8957376c9b4a00f",
       "31b0ca330bad3bc7",
       "b8be518994297899",
-      "b169228a1517765d",
-      "a519f60a21707bce"
+      "a519f60a21707bce",
+      "71afd393c6af2f16"
     ],
     "skill": [
       "8898dc1fb352feb7",
       "92705331275526a8",
       "dbd5adafc4073948",
-      "c9baa337d843cc05",
       "dd219ead61639052",
+      "c9baa337d843cc05",
       "fa4361846156ed46",
       "e331123fcba6ff57",
       "db09b457282c5683",
@@ -324,7 +430,6 @@
     ]
   },
   "top_hn": [
-    "dfee5de67ac0b626",
     "56a49036109c7ae4",
     "ae943c8f3d36a08c",
     "8f12ca9df6ca5059",
@@ -333,7 +438,8 @@
     "9f74e3dad3cac5c3",
     "a7f727232ceb3e30",
     "3e15a11ee04d484a",
-    "95090c9e725edaf8"
+    "95090c9e725edaf8",
+    "55fac117db083fde"
   ],
   "top_papers": [
     "97588228d67a0ab1",
@@ -345,6 +451,6 @@
     "14edffff12efe3d0",
     "4a61230312307bda",
     "7a08bef75eff79d8",
-    "a6d660b2d0243940"
+    "57107b47d8a24311"
   ]
 }
