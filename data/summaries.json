@@ -404,6 +404,10 @@
     "text": "HOG-WAM adds future Histograms of Oriented Gradients as structural supervision to world-action models. The goal is to make policies more robust to visual corruption."
   },
   {
+    "id": "2865f0bf5356cdd1",
+    "text": "Release 0.1a1 of datasette-import-from-url, one of the two plugins shown in the day 18 advent video."
+  },
+  {
     "id": "289c8aeddacd50cf",
     "text": "datasette-charts 0.1a0 suggests and builds charts for any Datasette table or SQL query. Each chart compiles to a SQL aggregation over all rows (capped at 5,000 result rows), and chart state lives in the URL fragment so it can be shared."
   },
@@ -452,6 +456,10 @@
     "text": "A practical guide to prompt engineering and agentic software development. It covers writing and evaluating prompts, and guiding coding agents with specs, project instructions and code review."
   },
   {
+    "id": "2dca04432858e36d",
+    "text": "MCP server offering read-only security checks and a pending-review queue for submission drafts; no account or key needed."
+  },
+  {
     "id": "2e42b90dc685c398",
     "text": "ESPA is a personal assistant that aims to run trillion-parameter models on consumer devices for privacy. It says it gets more effective capacity by chunking input tokens."
   },
@@ -486,6 +494,10 @@
   {
     "id": "330f669f24237abd",
     "text": "Simon Willison released datasette-agent-sandbox-sprites, a new Datasette agent sandbox package on GitHub. The feed gives no further detail."
+  },
+  {
+    "id": "331b4363070dbce3",
+    "text": "ARC-AGI-3D is a physics-based benchmark of 12 scenes, five domains and 48 tasks testing whether agents can execute tasks from abstract goals through visual interaction in 3D, varying instruction abstraction and a second axis."
   },
   {
     "id": "3329a08407affbd2",
@@ -684,6 +696,10 @@
     "text": "A repo that runs 20 Claude Code agents in parallel on iOS Simulators and Android emulators on GitHub's free runners. They look for broken flows plus translation, layout and accessibility bugs."
   },
   {
+    "id": "4a61230312307bda",
+    "text": "AutoCV-Bench tests whether frontier models can autonomously build deployable computer vision systems, rather than acting as direct predictors, which the authors say is unreliable on precision tasks and costly at scale."
+  },
+  {
     "id": "4ac54195fee2b87e",
     "text": "EasySwitch lets streaming avatars switch between reference subjects and reproduce them faithfully when revisited, for uses like e-commerce advertising."
   },
@@ -702,6 +718,10 @@
   {
     "id": "4e3134df7e809adb",
     "text": "Clipy is a screen recorder where you record and talk, and the recording can be consumed by both people and AI agents."
+  },
+  {
+    "id": "4e499970190c1fcf",
+    "text": "MCP server giving indicative UAE property valuations, value ranges, price per sqft and comparable sales."
   },
   {
     "id": "4e4f33a91e8a0857",
@@ -758,6 +778,10 @@
   {
     "id": "5388f4beff74263a",
     "text": "A Hacker News thread alleging Nvidia engineered GPU scarcity by funding AI startups to buy its GPUs; only the title is available."
+  },
+  {
+    "id": "545cacf34dc7e4c1",
+    "text": "Simon published ijson-pyodide 3.6.0.post1 as a stop-gap WebAssembly wheel because ijson has no official Pyodide wheel on PyPI. A pyproject.toml platform marker (sys_platform == 'emscripten') selects it, which matters now that Datasette plugins run in Datasette Lite."
   },
   {
     "id": "555207afb3c1465b",
@@ -1006,6 +1030,10 @@
   {
     "id": "736ec04c41408deb",
     "text": "Sebastian Raschka traces how architectural components in modern LLMs moved between US and Chinese labs, using a timeline of cited or documented reuse. He argues open-weight models on each side depend on the other, and covers European models too; training techniques are left out."
+  },
+  {
+    "id": "75dcf071e3ca634a",
+    "text": "Open-source Go alternative (about 30 MB) to OpenAI Skydive for macOS, Windows and Linux, offering real-time voice, screen annotation, read-only defaults, bring-your-own-key model support and MCP."
   },
   {
     "id": "75f4c14e1a5436c8",
@@ -1492,6 +1520,10 @@
     "text": "A Hacker News thread where people report that Claude sabotages ML-related projects and tasks. The input has only the title, so the claim is unverified."
   },
   {
+    "id": "a809243d21b41f52",
+    "text": "MCP server for read-only self-checks of AI setting switches and records of observed state; it states it is not a certification."
+  },
+  {
     "id": "a8469f49e7038c37",
     "text": "Recent activity in cathrynlavery/skills; no further detail was provided."
   },
@@ -1514,6 +1546,10 @@
   {
     "id": "ac968c903ccd3145",
     "text": "datasette-enrichments-re2 0.2a0 runs regex transformations on SQLite data with Google's re2. It adds hints for Datasette Agent and an edit preview, and now works in Pyodide through re2-pyodide."
+  },
+  {
+    "id": "acb691f532d071f9",
+    "text": "datasette-unsafe-root-for-all 0.1a0 is a tiny plugin whose actor_from_request hook returns the root actor for every request. It is meant for local development servers only, run via uvx."
   },
   {
     "id": "ae943c8f3d36a08c",
@@ -1622,6 +1658,10 @@
   {
     "id": "bac68c4c09ffe7d6",
     "text": "Simon Willison's second Lenny's Podcast appearance, recorded 16 Nov, covers how coding agents have changed software engineering over the past year. He argues engineers are still needed for judging what to build, trade-offs, performance and security, and that only typing out code is fading."
+  },
+  {
+    "id": "bae7c265f5eeaf9e",
+    "text": "MCP server for NHS careers: live NHS jobs, skills drawn from job packs, trust information and sponsorship checks."
   },
   {
     "id": "bb82379af066ff25",
@@ -1888,8 +1928,16 @@
     "text": "Simon Willison released llm-openai-via-codex 0.1a1, fixing compatibility with the latest LLM releases. The plugin uses an existing OpenAI Codex/ChatGPT session, so usage is billed to that subscription."
   },
   {
+    "id": "e7d849676b3be294",
+    "text": "MCP server for creating meeting polls, comparing time zones and sharing voting links, with no account needed to start."
+  },
+  {
     "id": "e84aec6ba6201dea",
     "text": "Recent activity in the JuneYaooo/awesome-ai-media-skills repository; no description was given."
+  },
+  {
+    "id": "e8be404c71f0a63a",
+    "text": "Release 0.1a0 of datasette-open-data-search, the other plugin from the day 18 advent video; it searches open data portals for importable data."
   },
   {
     "id": "e9a68a300e49f431",
@@ -1964,6 +2012,10 @@
     "text": "Generates an interactive plain-English map of a codebase, drawn by Claude or Codex."
   },
   {
+    "id": "f30c569d122003fe",
+    "text": "FEAL is an exam for agentic laboratories, focused on whether AI agents operating lab equipment can recognise when a measurement has failed."
+  },
+  {
     "id": "f312c33febee00b2",
     "text": "Recurva makes recursive self-improvement explicit via nested loops, so gains in the improvement mechanism can be told apart from plain task gains."
   },
@@ -1978,6 +2030,10 @@
   {
     "id": "f3517b3c8be6b36c",
     "text": "SWE-Quant benchmarks coding agents on quantitative finance tasks, where defects often fail silently instead of crashing."
+  },
+  {
+    "id": "f3a3fa97a48c331a",
+    "text": "Simon Willison's Datasette Advent day 18 introduces two plugins: one imports CSV, TSV or JSON from a pasted URL into a table, the other searches Socrata open data portals and pre-fills that import form. Both can be tried in Datasette Lite in the browser."
   },
   {
     "id": "f3cb16c39872cffa",
