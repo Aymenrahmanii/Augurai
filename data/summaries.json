@@ -176,6 +176,10 @@
     "text": "SuperArt decomposes articulated 3D objects into consistent superquadrics using a feed-forward method rather than per-instance optimization."
   },
   {
+    "id": "0e88a5c40da2cac8",
+    "text": "An MCP server for tracking flights and analysing airport delays, weather, EDCTs, fleets and reroutes, with Vibe OAuth sign-in."
+  },
+  {
     "id": "0eca7a59cd0b38e6",
     "text": "NexTron is Physion Labs' GPU-agnostic training engine. It aims to break the link between model scale, training efficiency and GPU memory capacity."
   },
@@ -400,6 +404,10 @@
     "text": "PyRUA-Coder 1.0 is a robot-use agent that uses code-based rather than text-based action representation, aiming to combine real-time execution with open-world generalization."
   },
   {
+    "id": "27dcee7b0d13c03e",
+    "text": "An open-source app store and package manager for Rust apps, with an MCP server for agents, a REST API and an open registry."
+  },
+  {
     "id": "284a8b8a895b029a",
     "text": "HOG-WAM adds future Histograms of Oriented Gradients as structural supervision to world-action models. The goal is to make policies more robust to visual corruption."
   },
@@ -444,6 +452,10 @@
     "text": "Activity note: the datasette/dblayer repository was open-sourced."
   },
   {
+    "id": "2c0895affed9b139",
+    "text": "Sebastian Raschka's December 2026 roundup of short LLM research notes, covering looped transformers, Qwen4 on the DGX Spark and the open-weight gap. The fetched text is truncated, so details are limited."
+  },
+  {
     "id": "2c6e940355758f3e",
     "text": "PEAR-Go addresses the high training cost of robot-use agents under binary success rewards, which can't separate near-successes from failures that make no progress."
   },
@@ -470,6 +482,10 @@
   {
     "id": "2f727dd0be8d4a26",
     "text": "Qwen-SVG proposes unified vision-language-audio generation through a pure code representation instead of compressing visual and acoustic signals separately."
+  },
+  {
+    "id": "2fc72bd958f599af",
+    "text": "A provider plugin for magpie / OpenCode that adds prompt-hardening, refusal retry and optional best-of-N sampling."
   },
   {
     "id": "302755d56c3e0872",
@@ -704,6 +720,10 @@
     "text": "EasySwitch lets streaming avatars switch between reference subjects and reproduce them faithfully when revisited, for uses like e-commerce advertising."
   },
   {
+    "id": "4b60ae4dfcc3129e",
+    "text": "A single 1.08 MB, dependency-free file giving AI agents 3D modelling, lighting and path tracing."
+  },
+  {
     "id": "4ca305deafd761e5",
     "text": "Trail of Bits reported critical vulnerabilities in the orjson JSON library and could not get the maintainer to ship a patch. Simon Willison advises removing it or switching to the meteorjson fork if you parse untrusted JSON, and checking dependents such as vLLM, AutoGPT, Streamlit and DSPy."
   },
@@ -738,6 +758,10 @@
   {
     "id": "4f417a18393653e6",
     "text": "sherwinvishesh released Intelligent-Model-Router. The feed gives no description beyond the name."
+  },
+  {
+    "id": "4f6bc478807e938c",
+    "text": "Quotes Maciej Cegłowski's observation that attendees who used AI coding assistants were persuaded AI is transformative, while those who only used it for text were more dismissive."
   },
   {
     "id": "4faaa3acd738f3c5",
@@ -1596,6 +1620,10 @@
     "text": "Technical report on LingSante MedGuard, a system to detect harmful, non-compliant or ethically problematic medical AI responses by checking claims against evidence."
   },
   {
+    "id": "b34e890b7dde0a76",
+    "text": "Simon Willison describes how datasette.io and the new Datasette advent calendar run on Datasette itself. The video transcript pages are built with MacWhisper and Claude Code."
+  },
+  {
     "id": "b3718af977585a65",
     "text": "Activity from Armin Ronacher in the earendil-works/pi repository. The input gives no details beyond the activity itself."
   },
@@ -1626,6 +1654,10 @@
   {
     "id": "b7cb362d4b824dd4",
     "text": "Recent activity in sloemo01/repowise; no further detail was provided."
+  },
+  {
+    "id": "b7d08cefe9ff3bdd",
+    "text": "Hacker News thread on triaging the Anna's Archive torrent swarm. The input gives only the title."
   },
   {
     "id": "b7fc35d5ccf04588",
@@ -1696,6 +1728,10 @@
     "text": "Benchmark for full-duplex audio-visual dialogue, testing when an assistant should change or keep its behaviour."
   },
   {
+    "id": "c37397a821e161b0",
+    "text": "StereoGraft is a training-free method that turns frozen text-to-video models into stereo video generators, aiming for consistent shared surfaces across both views."
+  },
+  {
     "id": "c42ae781d050f156",
     "text": "Turns text into vertical 9:16 MP4 video in 100+ styles, with an AI writing each scene as HTML/SVG/WebGL, plus music and English or Vietnamese voice. Exposes MCP, CLI and REST interfaces."
   },
@@ -1754,6 +1790,10 @@
   {
     "id": "cfa5f4c852166e18",
     "text": "Paper proposing an agentic world model that creates new regions ahead of the user and keeps evolving outside the current view."
+  },
+  {
+    "id": "cfdb977b95f7bdf6",
+    "text": "Hacker News thread about a proposed 'MIT + NO CLAUDE' license (MITNC-1.0). The input gives only the title."
   },
   {
     "id": "d00a84ef2e3d4d5a",
@@ -1826,6 +1866,10 @@
   {
     "id": "db7a7e74cd6b13f6",
     "text": "Recent activity in the storybookjs/web repository; no description was given."
+  },
+  {
+    "id": "dbac23fc743de97b",
+    "text": "Tell HN post claiming Opus 5.5 refuses to work on code that is 'biology-adjacent'. The input gives only the title, so the claim is unverified."
   },
   {
     "id": "dbd5adafc4073948",
