@@ -1,16 +1,17 @@
 {
   "benchmark_moves": [],
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
   "new_models": [
-    "muse-glimmer-1-5-30b-uncensored-gguf"
+    "muse-glimmer-1-5-30b-uncensored-gguf",
+    "hydra-1-flash"
   ],
   "people_work": [
     {
       "person_id": "mvanhorn",
-      "published": "2026-12-19T14:59:45Z",
+      "published": "2026-12-19T23:15:54Z",
       "title": "Active in mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill"
     },
@@ -91,6 +92,42 @@
       "published": "2026-12-17T22:48:19Z",
       "title": "Active in Gnavling/f-ck_data_brokers",
       "url": "https://github.com/Gnavling/f-ck_data_brokers"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-20T00:06:46Z",
+      "title": "Active in getagentseal/codeburn",
+      "url": "https://github.com/getagentseal/codeburn"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-19T23:27:59Z",
+      "title": "Active in danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-19T22:55:40Z",
+      "title": "Active in jkboyce/jugglinglab",
+      "url": "https://github.com/jkboyce/jugglinglab"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-19T21:53:24Z",
+      "title": "Quoting Maciej Ceg\u0142owski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-19T09:38:26Z",
+      "title": "Active in mvanhorn/ECC",
+      "url": "https://github.com/mvanhorn/ECC"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-18T19:24:51Z",
+      "title": "Active in erkamyaman/safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything"
     }
   ],
   "promoted": [],
@@ -98,14 +135,14 @@
     "agent": [
       "e327d0bf7b2bd2db",
       "caeaeb45ee9a3108",
+      "4b60ae4dfcc3129e",
       "fd14e5b0bd5fd067",
       "d8ce408c4034d65e",
       "4e3134df7e809adb",
-      "42fdbdb8a4195ef4",
-      "0409aa7346bdaa61",
-      "2dbbe39fefdc88be",
       "33e2797ed5541024",
-      "3400785e003329cf"
+      "2dbbe39fefdc88be",
+      "0409aa7346bdaa61",
+      "42fdbdb8a4195ef4"
     ],
     "mcp": [
       "0e88a5c40da2cac8",
@@ -122,14 +159,14 @@
     "repo": [
       "b3e2e463e3f262c3",
       "174d15656c2d3c82",
-      "179391c36f225ae4",
       "91b0d57339c90199",
+      "179391c36f225ae4",
       "34d40a7d42d25467",
       "31b0ca330bad3bc7",
       "a8957376c9b4a00f",
-      "75dcf071e3ca634a",
       "a519f60a21707bce",
-      "b8be518994297899"
+      "b8be518994297899",
+      "75dcf071e3ca634a"
     ],
     "skill": [
       "8898dc1fb352feb7",
@@ -148,11 +185,11 @@
     "56a49036109c7ae4",
     "ae943c8f3d36a08c",
     "8f12ca9df6ca5059",
+    "cfdb977b95f7bdf6",
     "b7d08cefe9ff3bdd",
     "6becb63f779235cf",
     "c76ae3362f178d35",
     "9f74e3dad3cac5c3",
-    "a7f727232ceb3e30",
     "3e15a11ee04d484a",
     "95090c9e725edaf8"
   ],
