@@ -1,10 +1,12 @@
 {
   "benchmark_moves": [],
-  "day": "2026-12-20",
+  "day": "2026-12-21",
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
-  "new_models": [],
+  "new_models": [
+    "matilda-quokka-1-40b"
+  ],
   "people_work": [
     {
       "person_id": "mvanhorn",
@@ -149,6 +151,132 @@
       "published": "2026-12-19T11:05:34Z",
       "title": "Active in ameencaslam/DeskDive",
       "url": "https://github.com/ameencaslam/DeskDive"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-21T00:46:17Z",
+      "title": "Active in 7h30th3r0n3/Raspyjack",
+      "url": "https://github.com/7h30th3r0n3/Raspyjack"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-21T00:40:22Z",
+      "title": "Active in iAnonymous3000/awesome-privacy-tools",
+      "url": "https://github.com/iAnonymous3000/awesome-privacy-tools"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-21T00:39:21Z",
+      "title": "Active in bst04/CyberSources",
+      "url": "https://github.com/bst04/CyberSources"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-21T00:38:13Z",
+      "title": "Active in anondotli/awesome-privacy-tools",
+      "url": "https://github.com/anondotli/awesome-privacy-tools"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-21T00:37:26Z",
+      "title": "Active in Scrut1ny/OpSec-Guide",
+      "url": "https://github.com/Scrut1ny/OpSec-Guide"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-21T00:34:14Z",
+      "title": "Active in bdwilson/security-guidance",
+      "url": "https://github.com/bdwilson/security-guidance"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-21T00:33:24Z",
+      "title": "Active in krakensecuritylabs/canisecure",
+      "url": "https://github.com/krakensecuritylabs/canisecure"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-21T00:32:30Z",
+      "title": "Active in darthvader666uk/uk-data-removal-guide",
+      "url": "https://github.com/darthvader666uk/uk-data-removal-guide"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-21T00:29:41Z",
+      "title": "Active in crossat/broker-optout-lxc",
+      "url": "https://github.com/crossat/broker-optout-lxc"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-21T00:28:36Z",
+      "title": "Active in OpenRootdev/toolindex",
+      "url": "https://github.com/OpenRootdev/toolindex"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-21T00:24:29Z",
+      "title": "Active in DSRPT/f-ck_data_brokers.pinokio",
+      "url": "https://github.com/DSRPT/f-ck_data_brokers.pinokio"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-20T23:58:49Z",
+      "title": "Active in fmhy/edit",
+      "url": "https://github.com/fmhy/edit"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-20T23:47:38Z",
+      "title": "Active in selfhostedshow/show-notes",
+      "url": "https://github.com/selfhostedshow/show-notes"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-20T22:50:17Z",
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-20T06:23:01Z",
+      "title": "Active in mvanhorn/ueberauth",
+      "url": "https://github.com/mvanhorn/ueberauth"
+    },
+    {
+      "person_id": "Leonxlnx",
+      "published": "2026-12-19T21:40:48Z",
+      "title": "Active in Leonxlnx/cook",
+      "url": "https://github.com/Leonxlnx/cook"
+    },
+    {
+      "person_id": "ccch1mneyyy",
+      "published": "2026-12-19T20:36:45Z",
+      "title": "Active in ccch1mneyyy/ds-harness-remote",
+      "url": "https://github.com/ccch1mneyyy/ds-harness-remote"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-19T19:35:53Z",
+      "title": "Active in mvanhorn/agent-vault",
+      "url": "https://github.com/mvanhorn/agent-vault"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-19T19:33:05Z",
+      "title": "Active in mvanhorn/sockethub",
+      "url": "https://github.com/mvanhorn/sockethub"
+    },
+    {
+      "person_id": "cathrynlavery",
+      "published": "2026-12-19T15:23:39Z",
+      "title": "Active in cathrynlavery/decision-pages",
+      "url": "https://github.com/cathrynlavery/decision-pages"
+    },
+    {
+      "person_id": "lymvista",
+      "published": "2026-12-19T08:50:34Z",
+      "title": "Active in No-man1234/DeskDive",
+      "url": "https://github.com/No-man1234/DeskDive"
     }
   ],
   "promoted": [],
@@ -156,14 +284,14 @@
     "agent": [
       "e327d0bf7b2bd2db",
       "4b60ae4dfcc3129e",
-      "caeaeb45ee9a3108",
+      "70886da8a2f9f723",
       "fd14e5b0bd5fd067",
       "d8ce408c4034d65e",
       "27dcee7b0d13c03e",
-      "4e3134df7e809adb",
-      "0409aa7346bdaa61",
       "2dbbe39fefdc88be",
-      "33e2797ed5541024"
+      "0409aa7346bdaa61",
+      "3400785e003329cf",
+      "4e3134df7e809adb"
     ],
     "mcp": [
       "0e88a5c40da2cac8",
@@ -182,23 +310,23 @@
       "174d15656c2d3c82",
       "179391c36f225ae4",
       "91b0d57339c90199",
-      "83491f60c546192b",
       "31b0ca330bad3bc7",
-      "2fc72bd958f599af",
+      "ad5490fa8dbcbf30",
+      "83491f60c546192b",
       "34d40a7d42d25467",
-      "a8957376c9b4a00f",
-      "75dcf071e3ca634a"
+      "2fc72bd958f599af",
+      "b8be518994297899"
     ],
     "skill": [
       "8898dc1fb352feb7",
       "92705331275526a8",
-      "dbd5adafc4073948",
       "dd219ead61639052",
+      "dbd5adafc4073948",
       "c9baa337d843cc05",
-      "fa4361846156ed46",
       "e331123fcba6ff57",
-      "db09b457282c5683",
+      "fa4361846156ed46",
       "10ba719313a0c835",
+      "db09b457282c5683",
       "01e478ba125afa0c"
     ]
   },
@@ -209,8 +337,8 @@
     "8f12ca9df6ca5059",
     "dbac23fc743de97b",
     "b7d08cefe9ff3bdd",
-    "6becb63f779235cf",
     "9f36cf31ef72a682",
+    "6becb63f779235cf",
     "c76ae3362f178d35",
     "9f74e3dad3cac5c3"
   ],
