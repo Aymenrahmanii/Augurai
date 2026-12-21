@@ -1,13 +1,237 @@
 {
-  "benchmark_moves": [],
+  "benchmark_moves": [
+    {
+      "category": "long_context",
+      "change": "left",
+      "model_id": "grok-4-20"
+    },
+    {
+      "category": "long_context",
+      "change": "entered",
+      "model_id": "subq-savant-1-5"
+    }
+  ],
   "day": "2026-12-21",
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
-  "new_models": [],
-  "people_work": [],
+  "new_models": [
+    "pack-of-pups",
+    "subq-savant-1-5"
+  ],
+  "people_work": [
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-21T19:13:31Z",
+      "title": "Active in cyberlytics/awesome-bdccai-tools",
+      "url": "https://github.com/cyberlytics/awesome-bdccai-tools"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-21T19:02:55Z",
+      "title": "Active in ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-21T19:02:50Z",
+      "title": "Active in antirez/ds4",
+      "url": "https://github.com/antirez/ds4"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-21T18:57:54Z",
+      "title": "Active in TeamNewPipe/NewPipeExtractor",
+      "url": "https://github.com/TeamNewPipe/NewPipeExtractor"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-21T17:50:45Z",
+      "title": "Active in simonw/datasette-ripgrep",
+      "url": "https://github.com/simonw/datasette-ripgrep"
+    },
+    {
+      "person_id": "gogoymh",
+      "published": "2026-12-21T17:45:33Z",
+      "title": "Active in Sagargupta16/awesome-mcp-servers",
+      "url": "https://github.com/Sagargupta16/awesome-mcp-servers"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-21T17:19:20Z",
+      "title": "Active in n3pt0x/cybervault",
+      "url": "https://github.com/n3pt0x/cybervault"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-21T17:15:59Z",
+      "title": "Active in Furglitch/modorganizer2-linux-installer",
+      "url": "https://github.com/Furglitch/modorganizer2-linux-installer"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-21T13:09:51Z",
+      "title": "Active in mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-21T12:35:12Z",
+      "title": "Active in 0xbitx/OPSEC",
+      "url": "https://github.com/0xbitx/OPSEC"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-21T11:06:08Z",
+      "title": "Active in gary23w/f-ck_data_brokers_UI",
+      "url": "https://github.com/gary23w/f-ck_data_brokers_UI"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-21T10:48:58Z",
+      "title": "Active in gary23w/truestars",
+      "url": "https://github.com/gary23w/truestars"
+    },
+    {
+      "person_id": "KKKKhazix",
+      "published": "2026-12-21T10:27:00Z",
+      "title": "Active in Lutz7/AIHOT",
+      "url": "https://github.com/Lutz7/AIHOT"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-21T10:04:20Z",
+      "title": "Active in gary23w/osintelligence",
+      "url": "https://github.com/gary23w/osintelligence"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-21T09:59:18Z",
+      "title": "Active in gary23w/cojocarudavid.me",
+      "url": "https://github.com/gary23w/cojocarudavid.me"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-20T16:30:14Z",
+      "title": "Active in mvanhorn/jolt",
+      "url": "https://github.com/mvanhorn/jolt"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-20T12:09:36Z",
+      "title": "Active in mvanhorn/qwen-code",
+      "url": "https://github.com/mvanhorn/qwen-code"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-20T11:28:19Z",
+      "title": "Active in ersinkoc/menu-design",
+      "url": "https://github.com/ersinkoc/menu-design"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-20T11:02:11Z",
+      "title": "Active in mvanhorn/ECC",
+      "url": "https://github.com/mvanhorn/ECC"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-20T09:49:05Z",
+      "title": "Active in mvanhorn/astradial",
+      "url": "https://github.com/mvanhorn/astradial"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-20T09:19:39Z",
+      "title": "Active in mvanhorn/TokenHub",
+      "url": "https://github.com/mvanhorn/TokenHub"
+    },
+    {
+      "person_id": "JJordan0C",
+      "published": "2026-12-19T20:13:47Z",
+      "title": "Active in ADAMAMZAR/owlr-ai",
+      "url": "https://github.com/ADAMAMZAR/owlr-ai"
+    },
+    {
+      "person_id": "mocasus",
+      "published": "2026-12-19T19:49:53Z",
+      "title": "Open-sourced mocasus/dapur-cilok-kasir",
+      "url": "https://github.com/mocasus/dapur-cilok-kasir"
+    }
+  ],
   "promoted": [],
-  "rising": {},
-  "top_hn": [],
-  "top_papers": []
+  "rising": {
+    "agent": [
+      "e327d0bf7b2bd2db",
+      "70886da8a2f9f723",
+      "4b60ae4dfcc3129e",
+      "fd14e5b0bd5fd067",
+      "d8ce408c4034d65e",
+      "27dcee7b0d13c03e",
+      "4e3134df7e809adb",
+      "f814120de3b47d8f",
+      "0409aa7346bdaa61",
+      "2dbbe39fefdc88be"
+    ],
+    "mcp": [
+      "6863787a6ed441bb",
+      "adcdca5bf66e01f2",
+      "0e88a5c40da2cac8",
+      "4e499970190c1fcf",
+      "bae7c265f5eeaf9e",
+      "e7d849676b3be294",
+      "2dca04432858e36d",
+      "a809243d21b41f52",
+      "117a4b9978f4d031",
+      "5c452a21fca24b96"
+    ],
+    "repo": [
+      "b3e2e463e3f262c3",
+      "ad5490fa8dbcbf30",
+      "174d15656c2d3c82",
+      "179391c36f225ae4",
+      "91b0d57339c90199",
+      "31b0ca330bad3bc7",
+      "83491f60c546192b",
+      "34d40a7d42d25467",
+      "2fc72bd958f599af",
+      "75dcf071e3ca634a"
+    ],
+    "skill": [
+      "8898dc1fb352feb7",
+      "92705331275526a8",
+      "dd219ead61639052",
+      "dbd5adafc4073948",
+      "e331123fcba6ff57",
+      "c9baa337d843cc05",
+      "fa4361846156ed46",
+      "db09b457282c5683",
+      "10ba719313a0c835",
+      "01e478ba125afa0c"
+    ]
+  },
+  "top_hn": [
+    "cfdb977b95f7bdf6",
+    "56a49036109c7ae4",
+    "ae943c8f3d36a08c",
+    "dbac23fc743de97b",
+    "8f12ca9df6ca5059",
+    "9f36cf31ef72a682",
+    "b7d08cefe9ff3bdd",
+    "6becb63f779235cf",
+    "c76ae3362f178d35",
+    "9f74e3dad3cac5c3"
+  ],
+  "top_papers": [
+    "c409d3906cba4276",
+    "331b4363070dbce3",
+    "758bc81322eb8f18",
+    "9f7b3bb6c80bc206",
+    "f30c569d122003fe",
+    "edf8337a9616c30b",
+    "c354fc29f6cd965c",
+    "1f8e59af8b9ef30f",
+    "44f1a092a2b66e5c",
+    "b46d12a8fa97e05e"
+  ]
 }
