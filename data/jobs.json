@@ -80,13 +80,13 @@
   {
     "id": "global-jobs-remoteok-2026-12",
     "keyword_counts": {
-      "LLM": 2,
+      "LLM": 1,
       "LangChain": 0,
       "MCP": 2,
       "MLOps": 0,
       "PyTorch": 0,
-      "RAG": 2,
-      "agents": 13,
+      "RAG": 1,
+      "agents": 12,
       "evals": 0,
       "fine-tuning": 0,
       "vector database": 0
@@ -95,10 +95,10 @@
     "month": "2026-12",
     "notable_roles": [
       "enterprise account executive",
-      "regional hr manager",
-      "sr. automation qa engineer",
-      "cloud incident response sr. consultant (remote)",
-      "sales product specialist"
+      "incident response analyst",
+      "loan coordinator",
+      "associate account executive",
+      "senior product manager, workforce management & staff competency"
     ],
     "source": "jobs-remoteok",
     "total_posts": 99

@@ -5,9 +5,161 @@
   "failing_sources": [],
   "first_run": false,
   "new_models": [],
-  "people_work": [],
-  "promoted": [],
-  "rising": {},
-  "top_hn": [],
-  "top_papers": []
+  "people_work": [
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-22T17:05:11Z",
+      "title": "Active in nyllon-software/ember",
+      "url": "https://github.com/nyllon-software/ember"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-22T16:59:40Z",
+      "title": "Active in fortran-lang/webpage",
+      "url": "https://github.com/fortran-lang/webpage"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-22T15:05:58Z",
+      "title": "Active in wslyvh/paperweight",
+      "url": "https://github.com/wslyvh/paperweight"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-22T14:49:56Z",
+      "title": "Active in modem-dev/hunk",
+      "url": "https://github.com/modem-dev/hunk"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-22T14:03:52Z",
+      "title": "Active in lycorp-jp/sim-use",
+      "url": "https://github.com/lycorp-jp/sim-use"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-22T13:48:45Z",
+      "title": "Released gary23w/agent-garrett-linux",
+      "url": "https://github.com/gary23w/agent-garrett-linux"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-22T13:48:42Z",
+      "title": "Released gary23w/agent-garrett",
+      "url": "https://github.com/gary23w/agent-garrett"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-22T13:43:20Z",
+      "title": "Active in RenzoBeux/Dashboarr",
+      "url": "https://github.com/RenzoBeux/Dashboarr"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-22T12:50:55Z",
+      "title": "Active in Lifailon/lazyjournal",
+      "url": "https://github.com/Lifailon/lazyjournal"
+    },
+    {
+      "person_id": "mocasus",
+      "published": "2026-12-22T12:37:38Z",
+      "title": "Open-sourced mocasus/spotrace",
+      "url": "https://github.com/mocasus/spotrace"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-22T10:05:43Z",
+      "title": "Active in Rust-Anything/.github",
+      "url": "https://github.com/Rust-Anything/.github"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-21T22:36:23Z",
+      "title": "Active in x7/rust-anything",
+      "url": "https://github.com/x7/rust-anything"
+    },
+    {
+      "person_id": "gogoymh",
+      "published": "2026-12-21T01:47:56Z",
+      "title": "Active in nickgogerty/ontology-anything",
+      "url": "https://github.com/nickgogerty/ontology-anything"
+    }
+  ],
+  "promoted": [
+    "hridaya423"
+  ],
+  "rising": {
+    "agent": [
+      "e327d0bf7b2bd2db",
+      "70886da8a2f9f723",
+      "4b60ae4dfcc3129e",
+      "fd14e5b0bd5fd067",
+      "d8ce408c4034d65e",
+      "27dcee7b0d13c03e",
+      "4e3134df7e809adb",
+      "fa8ced3cde6f0598",
+      "2dbbe39fefdc88be",
+      "f814120de3b47d8f"
+    ],
+    "mcp": [
+      "6863787a6ed441bb",
+      "adcdca5bf66e01f2",
+      "0e88a5c40da2cac8",
+      "4e499970190c1fcf",
+      "bae7c265f5eeaf9e",
+      "e7d849676b3be294",
+      "2dca04432858e36d",
+      "a809243d21b41f52",
+      "117a4b9978f4d031",
+      "5c452a21fca24b96"
+    ],
+    "repo": [
+      "b3e2e463e3f262c3",
+      "174d15656c2d3c82",
+      "179391c36f225ae4",
+      "ad5490fa8dbcbf30",
+      "91b0d57339c90199",
+      "31b0ca330bad3bc7",
+      "83491f60c546192b",
+      "34d40a7d42d25467",
+      "2dc4cacdc6c3e6c5",
+      "dfdfc49c9c1a34ea"
+    ],
+    "skill": [
+      "92705331275526a8",
+      "8898dc1fb352feb7",
+      "dd219ead61639052",
+      "dbd5adafc4073948",
+      "fa4361846156ed46",
+      "e331123fcba6ff57",
+      "c9baa337d843cc05",
+      "10ba719313a0c835",
+      "db09b457282c5683",
+      "909786c7698d64c2"
+    ]
+  },
+  "top_hn": [
+    "652acac1e2d4777d",
+    "cfdb977b95f7bdf6",
+    "56a49036109c7ae4",
+    "ae943c8f3d36a08c",
+    "dbac23fc743de97b",
+    "8f12ca9df6ca5059",
+    "9f36cf31ef72a682",
+    "b7d08cefe9ff3bdd",
+    "deb777950b124e45",
+    "7567d632accea8c0"
+  ],
+  "top_papers": [
+    "87b9db5b84a0d146",
+    "52693e90d2d25975",
+    "65b9b4c7e45b6d65",
+    "1f1f118694940171",
+    "39bef7636b46de18",
+    "ddb05600e6418121",
+    "aec8191d6f34481d",
+    "67de81ff16cb2b67",
+    "71c858f37b9ef52e",
+    "6ab65f98c4e5086e"
+  ]
 }
