@@ -440,6 +440,10 @@
     "text": "Entangle scales in-context learning for robot world-action models, using a human video as the context that specifies a task, aimed at unseen tasks and contexts."
   },
   {
+    "id": "2a8327019bf9a378",
+    "text": "The first Ahead of AI podcast episode recounts Raschka's surprise that Qwen4 needed about 12 GB more memory than Qwen3.6 on his DGX Spark despite both being named 35B-A3B. It also touches on looped transformers and the open-weight versus proprietary gap."
+  },
+  {
     "id": "2ac82a9b4f5ff40f",
     "text": "A HUD that shows quotas, tokens and sessions for Claude Code, Codex and 25 more coding agents. It runs on Mac, Windows and Linux, with phone and watch support."
   },
@@ -450,6 +454,10 @@
   {
     "id": "2bb19579012c28c6",
     "text": "Activity note: the datasette/dblayer repository was open-sourced."
+  },
+  {
+    "id": "2bc4f3e014584764",
+    "text": "Sebastian Raschka answers yes to whether learning to code is still worth it, even though he uses coding agents often. He values being able to read other people's code, since a few lines can explain more than a figure."
   },
   {
     "id": "2c0895affed9b139",
@@ -550,6 +558,10 @@
   {
     "id": "36c0ececb563e8a6",
     "text": "Hacker News discussion thread for the GPT-6.3 Astra release."
+  },
+  {
+    "id": "36f9c5d3a1cebca9",
+    "text": "datasette-files is a Datasette plugin for storing and managing files in a BLOB table, on the filesystem, or in object storage via plugins such as datasette-files-s3. Files can be attached to existing rows or create one row per file in an uploaded batch."
   },
   {
     "id": "380aaa433b99dcc7",
@@ -796,6 +808,10 @@
     "text": "A Hacker News thread titled 'Our position on open-weights models'; only the title is available."
   },
   {
+    "id": "52693e90d2d25975",
+    "text": "CyberPlayground is a controllable benchmark for agents finding vulnerabilities in whole repositories, designed to avoid contamination from known CVEs and unrealistic synthetic corpora."
+  },
+  {
     "id": "528d52debb81cc6c",
     "text": "Recent activity in the morluto/reef repository; no description was given."
   },
@@ -936,6 +952,10 @@
     "text": "In an Ask HN reply, Simon Willison advises learning the lower layers of the stack, as Brad Fitzpatrick did, and says AI speeds up learning if used thoughtfully, for example to build interactive explainers. He also suggests setting yourself challenges."
   },
   {
+    "id": "652acac1e2d4777d",
+    "text": "Hacker News thread titled \"I can't give you that tokenizer\"; the input gives no further text."
+  },
+  {
     "id": "652e300431485d87",
     "text": "Sage Evolve is an open-source framework for self-evolving post-training that uses dynamic evaluation to avoid saturated static benchmarks."
   },
@@ -990,6 +1010,10 @@
   {
     "id": "6a9dc30924159993",
     "text": "Recent activity in the LLMs-from-scratch repository; no further detail was provided."
+  },
+  {
+    "id": "6ab65f98c4e5086e",
+    "text": "MiaodaBench is a benchmark for coding agents that build complete runnable applications from natural-language prompts, a gap left by function, issue-fixing and single-page benchmarks."
   },
   {
     "id": "6bda4d2643e630d3",
@@ -1066,6 +1090,10 @@
   {
     "id": "736ec04c41408deb",
     "text": "Sebastian Raschka traces how architectural components in modern LLMs moved between US and Chinese labs, using a timeline of cited or documented reuse. He argues open-weight models on each side depend on the other, and covers European models too; training techniques are left out."
+  },
+  {
+    "id": "7567d632accea8c0",
+    "text": "Hacker News discussion of the Opus 5.6 and Sonnet 5.6 release; the input gives no further text."
   },
   {
     "id": "758bc81322eb8f18",
@@ -1158,6 +1186,10 @@
   {
     "id": "7f110cc7af109fd6",
     "text": "Argues that unified multimodal models mix autoregressive language and diffusion vision objectives that compete in joint training, and proposes unifying them with continuous diffusion."
+  },
+  {
+    "id": "7f261ffd7950021b",
+    "text": "Simon Willison covers the release of Claude Sonnet 5.6 and Opus 5.6, priced like their predecessors, with 2x usage limits and a free reset for subscribers over the holidays. He pairs it with Anthropic's announced plan to block LLM pretraining research starting with the next Opus model."
   },
   {
     "id": "7f76f28182d155b9",
@@ -1260,6 +1292,10 @@
     "text": "MCP server giving agents access to a backlink graph of 1.66B edges, competitor link-gap analysis, 250M+ subdomains and organic traffic data."
   },
   {
+    "id": "87b9db5b84a0d146",
+    "text": "Paper arguing that multi-agent teams usually get the work split across agents but leave the organizing to a fixed structure, and studying teams that organize themselves."
+  },
+  {
     "id": "87ea9f6b57b108f2",
     "text": "A Hacker News item reports that Goldman Sachs is pulling Claude Code from its bankers and traders. The feed gives only the headline."
   },
@@ -1334,6 +1370,10 @@
   {
     "id": "90780b0321ef5a02",
     "text": "An MCP server that stages Meta ads from an AI assistant. Ads are launched paused with every Advantage+ enhancement turned off."
+  },
+  {
+    "id": "909786c7698d64c2",
+    "text": "A catalog of 3,899+ reusable agent skills for Claude Code, Codex, Cursor and Gemini CLI, with local discovery, agent-owned selection and plan preview, delivered via CLI, MCP and plugins."
   },
   {
     "id": "90b00035d014ef45",
@@ -1442,6 +1482,10 @@
   {
     "id": "9a7d8b0d2ebe82f1",
     "text": "An MCP server that returns fixed all-in prices for transfers, chauffeur, car hire and tours across Africa, with a booking link."
+  },
+  {
+    "id": "9ab73ba829ec9163",
+    "text": "Paper comparing weight-space programming, where agents edit model weights without gradients, against GRPO to see whether it can replace reinforcement learning for post-training."
   },
   {
     "id": "9b852a11d62baa7c",
@@ -1824,6 +1868,10 @@
     "text": "First alpha of the abstraction layer behind datasette-agent-sandbox-sprites, currently its only backend."
   },
   {
+    "id": "cc61d6e21455428f",
+    "text": "Artificial Analysis reports Claude Opus 5.6 (max) scores 65 on its Intelligence Index, 3 points above Fable 5.2 and 10 above Opus 5.5, at under half Fable 5.2's cost per task. Opus 5.6 at low effort (59) beats Opus 5.5 at max effort (55)."
+  },
+  {
     "id": "ccb9331ad40681b7",
     "text": "Argues computer-use agents lack real-time awareness of screens that change on their own, and proposes proactive perception for them."
   },
@@ -2012,6 +2060,10 @@
     "text": "sloemo01 open-sourced deepseek-harness-gpui, a companion to the deepseek-harness repo. The feed gives no description."
   },
   {
+    "id": "e5f811cdf98a4299",
+    "text": "Boris Cherny argues software has moved through eras defined by 'friction', the overhead between what a person wants and a machine doing it, and that prompting models to generate code is the latest era."
+  },
+  {
     "id": "e6cc9b0ff3b5b1a8",
     "text": "Recent activity in the cathrynlavery/cathrynlavery repository; no description was given."
   },
@@ -2186,6 +2238,10 @@
   {
     "id": "fa4361846156ed46",
     "text": "Design vocabulary for coding agents, with commands to steer (polish, bolder) and to review (critique, audit) so generic AI output is caught before shipping."
+  },
+  {
+    "id": "fa8ced3cde6f0598",
+    "text": "droidpod turns a spare Android phone into a remote MCP server so an AI agent can use a real phone, through one APK with no PC or root."
   },
   {
     "id": "fabad0b471d06cbd",
