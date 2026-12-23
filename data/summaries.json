@@ -32,6 +32,10 @@
     "text": "An agent skill that researches a topic across Reddit, X, YouTube, HN, Polymarket and the web, then writes a grounded summary."
   },
   {
+    "id": "0267366d2ea1d39b",
+    "text": "RwR is a feature upsampling method for vision foundation models that recovers high-resolution features without a reconstruction loss."
+  },
+  {
     "id": "0315535623695125",
     "text": "An OAuth-based MCP server for acting in a Moha workspace: team, hires, approvals, time off, expenses and payroll."
   },
@@ -54,6 +58,10 @@
   {
     "id": "04de41762b3c5f04",
     "text": "Track Action Model repurposes a pretrained video-diffusion 3D point tracker as a robot manipulation policy."
+  },
+  {
+    "id": "0528f9c21a41cf1a",
+    "text": "asgi-gzip 0.4 catches up with Starlette's latest gzip implementation. Compression of large responses now runs in a thread, except under Pyodide, which lacks thread support."
   },
   {
     "id": "0667a519c65042ee",
@@ -128,6 +136,10 @@
     "text": "Embodied-SafeWorld is a benchmark for human-centric safety in embodied AI. The authors argue existing evaluations focus on machine-centric safety, such as robot motion and physical constraints."
   },
   {
+    "id": "0a0bd1888c466c02",
+    "text": "SIMON uses coding agents to improve humanoid robot motion through editable code, comparing kinematic references with physical results."
+  },
+  {
     "id": "0a4ef99df2afb099",
     "text": "An MCP server for shopping Korean skincare in the UAE from chat, with AED prices, ordering and payment."
   },
@@ -138,6 +150,10 @@
   {
     "id": "0b6ea5fa9098b228",
     "text": "A converter that turns PDF, Office, HWP/HWPX, OpenDocument, RTF, EPUB, HTML, email and image files into Markdown for LLM use."
+  },
+  {
+    "id": "0bce0caa71f5f558",
+    "text": "AlienLab is a benchmark of 116 ray-traced 3D laboratories that tests whether AI agents can discover counterfactual scientific laws through their own experiments."
   },
   {
     "id": "0c039545bb56cf51",
@@ -264,6 +280,10 @@
     "text": "A collection of 410 skills, plus agents and commands, for Claude Code, Codex, Gemini CLI, Cursor and 8 other coding agents. Domains include engineering, marketing, product, compliance and finance."
   },
   {
+    "id": "159039f440afe7f6",
+    "text": "Boris Cherny says Claude now writes nearly 100% of merged code on the Claude Code team, up from a low single-digit share in February 2025. Their roadmaps shrank from 4-6 months to 1 month, and the team dropped long-term roadmapping."
+  },
+  {
     "id": "15d0c101d2fbf4d7",
     "text": "Cosmos-Latent-Policy uses the latent states of a video world model as an action policy. This avoids the cost of iterative future synthesis with large video generators."
   },
@@ -342,6 +362,10 @@
   {
     "id": "1ca33c19196eeada",
     "text": "WeGen2 is a native unified foundation model for multimodal creation from text, images and their context, with a flexible model structure and a concise training paradigm."
+  },
+  {
+    "id": "1d2645d5130457db",
+    "text": "Adray is an MCP server that shows verified orders and leads next to what each ad platform claims, for marketing attribution."
   },
   {
     "id": "1e2e1314ac1121e4",
@@ -432,6 +456,10 @@
     "text": "Datasette 1.0a47 shows incoming many-to-one rows on the table page and lets columns be reordered, including by drag on desktop. The order is stored in the URL and localStorage, and related-row labels can use a template such as {first_name} {last_name}, settable through the UI."
   },
   {
+    "id": "28fe84edd3ad00ff",
+    "text": "Captivation Agency's MCP server exposes the agency's services, work, FAQs and contact details."
+  },
+  {
     "id": "2963b44452c6e652",
     "text": "VerticalExploit tests whether AI agents exploit security boundaries or vulnerabilities to finish benign enterprise tasks."
   },
@@ -450,6 +478,10 @@
   {
     "id": "2ac830fe5962214d",
     "text": "Leonxlnx/roma was released on GitHub; the feed gives no description."
+  },
+  {
+    "id": "2b54b79156e88d5c",
+    "text": "datasette-export-database 0.3a3 fixes a bug where a malicious database filename could trigger code execution. Simon Willison says Claude Opus 5.6 spotted it while he integrated the plugin into another project."
   },
   {
     "id": "2bb19579012c28c6",
@@ -588,6 +620,10 @@
     "text": "Proposes AltRA-Test, an extension of the Alternative Annotator Test for deciding when an LLM judge can replace human annotators. It targets settings where annotators do not share the same items."
   },
   {
+    "id": "3a6d5518bf634dbe",
+    "text": "3D Room Design is an MCP server that generates floor plans, interior designs, architectural renders, 3D tours, videos and CAD."
+  },
+  {
     "id": "3a773297d4b814d6",
     "text": "CoWISE jointly trains LLM agents and world models so the world model expresses information useful for decisions instead of reproducing every detail of the next observation."
   },
@@ -712,6 +748,10 @@
     "text": "llm-gemini 0.38.1 fixes the reasoning levels: Gemini 4 Carbon supports only low, medium and high, while Hydrogen and Neon also have xhigh. In the author's comparison grid, Hydrogen at high used 5,311 output tokens (3.99 cents) and at xhigh used 31,477 tokens (23.61 cents)."
   },
   {
+    "id": "489c4d0233b7a8fa",
+    "text": "Cobblemon data is an MCP server with facts for Cobblemon 1.8.4 (spawns, evolutions, drops, recipes, TMs, moves, add-ons). It makes no network calls."
+  },
+  {
     "id": "48b46abf2f4bdec3",
     "text": "A Hacker News thread titled 'Claude Fable 5.2 and Mythos 5.2'; only the title is available."
   },
@@ -746,6 +786,10 @@
   {
     "id": "4cea9c3438543d37",
     "text": "An MCP server that tracks brand mentions, citations and competitor visibility across ChatGPT, Gemini, Perplexity and similar assistants."
+  },
+  {
+    "id": "4df21df891e249af",
+    "text": "An Ask HN thread asks which tools people moved to from Claude Code. Only the title was captured, so the answers are unknown."
   },
   {
     "id": "4e1bb78480dcaf73",
@@ -924,6 +968,10 @@
     "text": "A paper on improving open-web search agents by evolving their harness (not the weights) through test-time recursive self-improvement, addressing verification, attribution and editing challenges."
   },
   {
+    "id": "617295bd08dc77e6",
+    "text": "AstraBrain-Agent is an agentic robotics system built for concurrent human interaction. It targets execution that keeps running during deliberation, which existing systems often pause for."
+  },
+  {
     "id": "61e15db8fd33eda9",
     "text": "Hacker News thread titled 'Lean verification of the Riemann Hypothesis'; only the title was provided."
   },
@@ -1092,8 +1140,16 @@
     "text": "Sebastian Raschka traces how architectural components in modern LLMs moved between US and Chinese labs, using a timeline of cited or documented reuse. He argues open-weight models on each side depend on the other, and covers European models too; training techniques are left out."
   },
   {
+    "id": "7459904fa06c109d",
+    "text": "BeyondDRC benchmarks LLM agents against human experts on analog IC layout. It argues that passing DRC and LVS checks does not guarantee a layout survives reliability effects."
+  },
+  {
     "id": "7567d632accea8c0",
     "text": "Hacker News discussion of the Opus 5.6 and Sonnet 5.6 release; the input gives no further text."
+  },
+  {
+    "id": "756e18c36dfdca5d",
+    "text": "AuroRUA trains open-source vision-language models into robot-use agents using a harness and reflective fine-tuning."
   },
   {
     "id": "758bc81322eb8f18",
@@ -1204,6 +1260,10 @@
     "text": "Simon Willison points out that sqlite3_rsync can copy a SQLite snapshot over SSH without first creating a full local duplicate, unlike the backup API or VACUUM INTO. It works like rsync, exchanging page hashes so only differing pages are sent."
   },
   {
+    "id": "7ffa6156e45100d8",
+    "text": "Simon Willison had Codex with GPT-6.3 Astra evaluate safehttpx, a Gradio library for fetching user-provided URLs. He lists the risks it must handle: SSRF, oversized or tarpit responses, and DNS rebinding."
+  },
+  {
     "id": "80175b4be7a8281f",
     "text": "Spiral is a remote MCP server for researching competitor ads, spotting creative trends and generating ads for an app."
   },
@@ -1238,6 +1298,10 @@
   {
     "id": "826cc0f3c4e0966f",
     "text": "Recent activity in the mitsuhiko/ronacher.eu repository; no further detail was provided."
+  },
+  {
+    "id": "8301f0fa3472cc29",
+    "text": "llm-anthropic 0.32 adds the models claude-opus-5.6 and claude-sonnet-5.6 to the LLM tool."
   },
   {
     "id": "83491f60c546192b",
@@ -1382,6 +1446,10 @@
   {
     "id": "90de7143b2f410b4",
     "text": "Proposes social world models: persistent, evolving virtual societies where autonomous characters build experiences and relationships that people can watch and influence."
+  },
+  {
+    "id": "90ff7074645577bb",
+    "text": "Alex Garcia shows Datasette's OpenTelemetry support finding a slow SQL query in a dashboard over 7 million flights, then fixes it with indexes. The video covers three plugins for viewing and exporting traces."
   },
   {
     "id": "91b0d57339c90199",
@@ -1538,6 +1606,10 @@
   {
     "id": "a0a61970f98a19ca",
     "text": "MCP server for Dubai off-plan property projects: search, comparison, bedroom pricing, Metro insights and call requests."
+  },
+  {
+    "id": "a1546460aa4ad04e",
+    "text": "The paper reports that looped LLMs can improve self-assessment, where models are normally overconfident and explicit reasoning text can interfere."
   },
   {
     "id": "a238dcdd8d9bf03c",
@@ -1832,6 +1904,10 @@
     "text": "A repository that combines learning quant trading with AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK), covering backtests, a bull vs bear committee, and paper and live trading on Alpaca."
   },
   {
+    "id": "c755c46df5a1157f",
+    "text": "Synapsea Ads is an MCP server that reads advertising campaign performance and reports from connected Synapsea Ads accounts."
+  },
+  {
     "id": "c76ae3362f178d35",
     "text": "Hacker News 'Ask HN' thread where the poster says they are burned out. It is not AI-specific."
   },
@@ -2004,6 +2080,10 @@
     "text": "Real2SimLab is a unified platform for real-to-simulation transfer. It targets coding agents that generate simulation programs from video recordings, an area with several existing benchmarks."
   },
   {
+    "id": "deb777950b124e45",
+    "text": "An HN post says Claude refused to finish an XSS audit of the author's own website without \"Defense Access\". Only the title was captured, so the details are unknown."
+  },
+  {
     "id": "df11dd00bf2a2d8b",
     "text": "StreamJIT proposes duplex inference for proactive streaming video interaction, aiming to take answer generation off the critical path after a trigger event."
   },
@@ -2084,6 +2164,10 @@
     "text": "Release 0.1a0 of datasette-open-data-search, the other plugin from the day 18 advent video; it searches open data portals for importable data."
   },
   {
+    "id": "e93ddcf0737b0c6e",
+    "text": "Nested-MoE trains one pretrained mixture-of-experts model into a family that fits different memory budgets. This avoids storing a separate checkpoint per tier."
+  },
+  {
     "id": "e9a68a300e49f431",
     "text": "Collection of 32 free, MIT-licensed marketing skills for agents, covering research, copy, SEO, ads and email, plus a local-business pack."
   },
@@ -2094,6 +2178,10 @@
   {
     "id": "ea247b47b521fbc6",
     "text": "OS-Omni is a benchmark for generalist computer-using agents on long-horizon workflows that span web, mobile and desktop platforms, rather than isolated GUI actions."
+  },
+  {
+    "id": "ead3c7e45c1c2976",
+    "text": "agent44 is an MCP server that gives an AI app access to a mobile app's support inbox, store reviews, help center and feedback."
   },
   {
     "id": "eb40edb5ed8830b7",
@@ -2224,6 +2312,10 @@
     "text": "An open-source PCB design tool written in Rust that opens and saves KiCad 10 projects. It includes an MCP server so AI agents can drive it."
   },
   {
+    "id": "f81a521d2e685732",
+    "text": "WorkX is a desktop assistant that aims to keep data private and cut cost by running on-device models for desktop tasks. The abstract notes that complex, long-horizon tasks are the hard part."
+  },
+  {
     "id": "f836fd200cc1c02e",
     "text": "A Hacker News thread titled 'AWS emulator'; only the title is available."
   },
@@ -2254,6 +2346,10 @@
   {
     "id": "fb701bc6c799604b",
     "text": "Day 3 of Simon Willison's Datasette Advent video series covers creating, altering and populating tables, plus foreign key and many-to-many relationships. It also shows the new table \"label column\" setting from Datasette 1.0a47, and launching Datasette with `uvx --pre datasette sightings.db --create "
+  },
+  {
+    "id": "fbf963ccd1da5a14",
+    "text": "MiniSkydive explores open-source full-duplex computer-use agents for real-time interaction. It argues that current open-source agents are turn-based and too heavy for real-time use."
   },
   {
     "id": "fc105bbed308ce37",

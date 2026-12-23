@@ -80,13 +80,13 @@
   {
     "id": "global-jobs-remoteok-2026-12",
     "keyword_counts": {
-      "LLM": 1,
+      "LLM": 2,
       "LangChain": 0,
       "MCP": 1,
       "MLOps": 0,
       "PyTorch": 0,
       "RAG": 0,
-      "agents": 11,
+      "agents": 12,
       "evals": 1,
       "fine-tuning": 0,
       "vector database": 0
@@ -94,11 +94,11 @@
     "market": "global",
     "month": "2026-12",
     "notable_roles": [
-      "enterprise account executive",
-      "staff software engineer (go), security platform: secrets manager",
-      "staff software engineer - procurement integrations",
-      "product solutions architect - events management",
-      "incident and security operations lead"
+      "business finance manager",
+      "principal product manager, ai systems (remote)",
+      "sr. data scientist ii, applied ai/ml (remote)",
+      "senior software platform safety architect - autonomous vehicles",
+      "senior product manager, ads ranking"
     ],
     "source": "jobs-remoteok",
     "total_posts": 100

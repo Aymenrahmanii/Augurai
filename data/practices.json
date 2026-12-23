@@ -6,7 +6,9 @@
     "id": "ask-a-model-to-review-your-design-for-edge-cases-then-judge-",
     "person_id": "simon-willison",
     "principle": "A model can often propose a hook or extension point you had not considered because it reads your code with no attachment to the current design. Its suggestion is only a candidate until you decide it fits the API.",
-    "reinforced_by": [],
+    "reinforced_by": [
+      "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
+    ],
     "related_skill": null,
     "source_url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
     "tags": [
