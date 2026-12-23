@@ -1,13 +1,212 @@
 {
-  "benchmark_moves": [],
+  "benchmark_moves": [
+    {
+      "category": "open_weights",
+      "change": "entered",
+      "model_id": "glm-5-4"
+    },
+    {
+      "category": "open_weights",
+      "change": "left",
+      "model_id": "inkling-2-small"
+    }
+  ],
   "day": "2026-12-23",
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
-  "new_models": [],
-  "people_work": [],
+  "new_models": [
+    "toolcall-fast"
+  ],
+  "people_work": [
+    {
+      "person_id": "tt-a1i",
+      "published": "2026-12-23T16:38:54Z",
+      "title": "Active in ai-boost/awesome-prompts",
+      "url": "https://github.com/ai-boost/awesome-prompts"
+    },
+    {
+      "person_id": "tt-a1i",
+      "published": "2026-12-23T16:38:47Z",
+      "title": "Active in tonyzedginidze/awesome-opensource-ai",
+      "url": "https://github.com/tonyzedginidze/awesome-opensource-ai"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-23T16:27:07Z",
+      "title": "Active in ePlus-DEV/free-tier-hub",
+      "url": "https://github.com/ePlus-DEV/free-tier-hub"
+    },
+    {
+      "person_id": "tt-a1i",
+      "published": "2026-12-23T16:25:29Z",
+      "title": "Active in slavakurilyak/awesome-ai-agents",
+      "url": "https://github.com/slavakurilyak/awesome-ai-agents"
+    },
+    {
+      "person_id": "tt-a1i",
+      "published": "2026-12-23T16:25:17Z",
+      "title": "Active in 0xsline/awesome-deepseek-harness",
+      "url": "https://github.com/0xsline/awesome-deepseek-harness"
+    },
+    {
+      "person_id": "tt-a1i",
+      "published": "2026-12-23T16:25:14Z",
+      "title": "Active in rohitg00/awesome-claude-code-toolkit",
+      "url": "https://github.com/rohitg00/awesome-claude-code-toolkit"
+    },
+    {
+      "person_id": "tt-a1i",
+      "published": "2026-12-23T16:25:10Z",
+      "title": "Active in kyrolabs/awesome-agents",
+      "url": "https://github.com/kyrolabs/awesome-agents"
+    },
+    {
+      "person_id": "tt-a1i",
+      "published": "2026-12-23T16:25:07Z",
+      "title": "Active in jamesmurdza/awesome-ai-devtools",
+      "url": "https://github.com/jamesmurdza/awesome-ai-devtools"
+    },
+    {
+      "person_id": "Leonxlnx",
+      "published": "2026-12-23T16:18:17Z",
+      "title": "Released Leonxlnx/komorebi",
+      "url": "https://github.com/Leonxlnx/komorebi"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-23T15:39:33Z",
+      "title": "Active in recloudstream/cloudstream",
+      "url": "https://github.com/recloudstream/cloudstream"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-23T15:28:02Z",
+      "title": "Active in datasette/datasette-extract",
+      "url": "https://github.com/datasette/datasette-extract"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-23T15:01:56Z",
+      "title": "Active in ueberauth/ueberauth",
+      "url": "https://github.com/ueberauth/ueberauth"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-23T14:27:30Z",
+      "title": "Active in Astrosp/Awesome-OSINT-List",
+      "url": "https://github.com/Astrosp/Awesome-OSINT-List"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-23T13:50:14Z",
+      "title": "Active in cursorbg/cursorbg.github.io",
+      "url": "https://github.com/cursorbg/cursorbg.github.io"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-23T13:30:22Z",
+      "title": "Active in hjelev/cli",
+      "url": "https://github.com/hjelev/cli"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-23T11:59:42Z",
+      "title": "Active in passteque/gluetun",
+      "url": "https://github.com/passteque/gluetun"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-23T04:23:32Z",
+      "title": "Active in mvanhorn/termusic",
+      "url": "https://github.com/mvanhorn/termusic"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-22T23:55:26Z",
+      "title": "Active in mvanhorn/panda-panda-panda",
+      "url": "https://github.com/mvanhorn/panda-panda-panda"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-22T20:49:05Z",
+      "title": "Active in Momad-Y/phonebox",
+      "url": "https://github.com/Momad-Y/phonebox"
+    }
+  ],
   "promoted": [],
-  "rising": {},
-  "top_hn": [],
-  "top_papers": []
+  "rising": {
+    "agent": [
+      "e327d0bf7b2bd2db",
+      "4b60ae4dfcc3129e",
+      "70886da8a2f9f723",
+      "fd14e5b0bd5fd067",
+      "d8ce408c4034d65e",
+      "27dcee7b0d13c03e",
+      "4e3134df7e809adb",
+      "f814120de3b47d8f",
+      "fa8ced3cde6f0598",
+      "0409aa7346bdaa61"
+    ],
+    "mcp": [
+      "1d2645d5130457db",
+      "28fe84edd3ad00ff",
+      "3a6d5518bf634dbe",
+      "489c4d0233b7a8fa",
+      "c755c46df5a1157f",
+      "ead3c7e45c1c2976",
+      "6863787a6ed441bb",
+      "adcdca5bf66e01f2",
+      "0e88a5c40da2cac8",
+      "4e499970190c1fcf"
+    ],
+    "repo": [
+      "b3e2e463e3f262c3",
+      "174d15656c2d3c82",
+      "179391c36f225ae4",
+      "ad5490fa8dbcbf30",
+      "31b0ca330bad3bc7",
+      "83491f60c546192b",
+      "2dc4cacdc6c3e6c5",
+      "dfdfc49c9c1a34ea",
+      "2670fd34fcd64fa7",
+      "34d40a7d42d25467"
+    ],
+    "skill": [
+      "92705331275526a8",
+      "8898dc1fb352feb7",
+      "dd219ead61639052",
+      "dbd5adafc4073948",
+      "909786c7698d64c2",
+      "e331123fcba6ff57",
+      "fa4361846156ed46",
+      "10ba719313a0c835",
+      "db09b457282c5683",
+      "c9baa337d843cc05"
+    ]
+  },
+  "top_hn": [
+    "652acac1e2d4777d",
+    "cfdb977b95f7bdf6",
+    "56a49036109c7ae4",
+    "ae943c8f3d36a08c",
+    "dbac23fc743de97b",
+    "8f12ca9df6ca5059",
+    "deb777950b124e45",
+    "4df21df891e249af",
+    "7567d632accea8c0",
+    "1dbe473a80561a27"
+  ],
+  "top_papers": [
+    "f81a521d2e685732",
+    "fbf963ccd1da5a14",
+    "0a0bd1888c466c02",
+    "617295bd08dc77e6",
+    "a1546460aa4ad04e",
+    "e93ddcf0737b0c6e",
+    "7459904fa06c109d",
+    "0bce0caa71f5f558",
+    "0267366d2ea1d39b",
+    "756e18c36dfdca5d"
+  ]
 }
