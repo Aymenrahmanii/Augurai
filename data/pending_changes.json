@@ -9,14 +9,27 @@
       "category": "open_weights",
       "change": "left",
       "model_id": "inkling-2-small"
+    },
+    {
+      "category": "speed",
+      "change": "entered",
+      "model_id": "muse-ember"
+    },
+    {
+      "category": "speed",
+      "change": "left",
+      "model_id": "nemotron-3-5-super-vl"
     }
   ],
-  "day": "2026-12-23",
+  "day": "2026-12-24",
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
   "new_models": [
-    "toolcall-fast"
+    "toolcall-fast",
+    "deepseek-v4-1-flash-1214-gsq-rco-gguf",
+    "nvidia-nemotron-labs-dory2-0-4b-gguf",
+    "zonos3-small"
   ],
   "people_work": [
     {
@@ -132,9 +145,138 @@
       "published": "2026-12-22T20:49:05Z",
       "title": "Active in Momad-Y/phonebox",
       "url": "https://github.com/Momad-Y/phonebox"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T01:48:31Z",
+      "title": "Active in model-checking/kani",
+      "url": "https://github.com/model-checking/kani"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T01:46:52Z",
+      "title": "Active in ash-project/igniter",
+      "url": "https://github.com/ash-project/igniter"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T01:28:32Z",
+      "title": "Active in strelov1/freehire",
+      "url": "https://github.com/strelov1/freehire"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T01:26:12Z",
+      "title": "Active in vshulcz/deja-vu",
+      "url": "https://github.com/vshulcz/deja-vu"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T01:21:29Z",
+      "title": "Active in davidmonterocrespo24/velxio",
+      "url": "https://github.com/davidmonterocrespo24/velxio"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T01:14:20Z",
+      "title": "Active in DeusData/codebase-memory-mcp",
+      "url": "https://github.com/DeusData/codebase-memory-mcp"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T01:08:17Z",
+      "title": "Active in asbplayer/asbplayer",
+      "url": "https://github.com/asbplayer/asbplayer"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T00:56:20Z",
+      "title": "Active in agent-of-empires/agent-of-empires",
+      "url": "https://github.com/agent-of-empires/agent-of-empires"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T00:54:06Z",
+      "title": "Active in MarketSquare/robotframework-browser",
+      "url": "https://github.com/MarketSquare/robotframework-browser"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T00:35:06Z",
+      "title": "Active in apache/doris",
+      "url": "https://github.com/apache/doris"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-23T23:55:15Z",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-23T22:48:25Z",
+      "title": "Active in mvanhorn/maddy",
+      "url": "https://github.com/mvanhorn/maddy"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-23T22:38:07Z",
+      "title": "Active in mvanhorn/extensions-source",
+      "url": "https://github.com/mvanhorn/extensions-source"
+    },
+    {
+      "person_id": "hridaya423",
+      "published": "2026-12-23T21:43:52Z",
+      "title": "Active in hridaya423/phonedriver",
+      "url": "https://github.com/hridaya423/phonedriver"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-23T20:50:55Z",
+      "title": "Active in simonw/crabbage",
+      "url": "https://github.com/simonw/crabbage"
+    },
+    {
+      "person_id": "mocasus",
+      "published": "2026-12-23T19:30:53Z",
+      "title": "Active in mocasus/nesstip",
+      "url": "https://github.com/mocasus/nesstip"
+    },
+    {
+      "person_id": "JJordan0C",
+      "published": "2026-12-23T11:03:06Z",
+      "title": "Active in openagents-bot/owlr-ai",
+      "url": "https://github.com/openagents-bot/owlr-ai"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-23T07:58:51Z",
+      "title": "Active in mvanhorn/open-code-review",
+      "url": "https://github.com/mvanhorn/open-code-review"
+    },
+    {
+      "person_id": "lymvista",
+      "published": "2026-12-23T05:20:01Z",
+      "title": "Active in yhdhaidong/DeskDive",
+      "url": "https://github.com/yhdhaidong/DeskDive"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-23T05:16:34Z",
+      "title": "Active in mvanhorn/amp-acp",
+      "url": "https://github.com/mvanhorn/amp-acp"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-23T01:19:01Z",
+      "title": "Active in CacheStorm/CacheStorm",
+      "url": "https://github.com/CacheStorm/CacheStorm"
     }
   ],
-  "promoted": [],
+  "promoted": [
+    "HyunSeob",
+    "sickn33"
+  ],
   "rising": {
     "agent": [
       "e327d0bf7b2bd2db",
@@ -143,12 +285,13 @@
       "fd14e5b0bd5fd067",
       "d8ce408c4034d65e",
       "27dcee7b0d13c03e",
-      "4e3134df7e809adb",
       "f814120de3b47d8f",
-      "fa8ced3cde6f0598",
-      "0409aa7346bdaa61"
+      "2dbbe39fefdc88be",
+      "0409aa7346bdaa61",
+      "fa8ced3cde6f0598"
     ],
     "mcp": [
+      "f77be63139c9ce6d",
       "1d2645d5130457db",
       "28fe84edd3ad00ff",
       "3a6d5518bf634dbe",
@@ -157,26 +300,25 @@
       "ead3c7e45c1c2976",
       "6863787a6ed441bb",
       "adcdca5bf66e01f2",
-      "0e88a5c40da2cac8",
-      "4e499970190c1fcf"
+      "0e88a5c40da2cac8"
     ],
     "repo": [
       "b3e2e463e3f262c3",
       "174d15656c2d3c82",
       "179391c36f225ae4",
-      "ad5490fa8dbcbf30",
       "31b0ca330bad3bc7",
-      "83491f60c546192b",
+      "ad5490fa8dbcbf30",
       "2dc4cacdc6c3e6c5",
       "dfdfc49c9c1a34ea",
       "2670fd34fcd64fa7",
+      "83491f60c546192b",
       "34d40a7d42d25467"
     ],
     "skill": [
       "92705331275526a8",
+      "dbd5adafc4073948",
       "8898dc1fb352feb7",
       "dd219ead61639052",
-      "dbd5adafc4073948",
       "909786c7698d64c2",
       "e331123fcba6ff57",
       "fa4361846156ed46",
@@ -193,20 +335,20 @@
     "dbac23fc743de97b",
     "8f12ca9df6ca5059",
     "deb777950b124e45",
+    "1dbe473a80561a27",
     "4df21df891e249af",
-    "7567d632accea8c0",
-    "1dbe473a80561a27"
+    "7567d632accea8c0"
   ],
   "top_papers": [
     "f81a521d2e685732",
-    "fbf963ccd1da5a14",
-    "0a0bd1888c466c02",
-    "617295bd08dc77e6",
-    "a1546460aa4ad04e",
     "e93ddcf0737b0c6e",
+    "a1546460aa4ad04e",
     "7459904fa06c109d",
     "0bce0caa71f5f558",
     "0267366d2ea1d39b",
-    "756e18c36dfdca5d"
+    "756e18c36dfdca5d",
+    "b2d5b323da492cb9",
+    "0854af246ff850e8",
+    "5873bf07e5028834"
   ]
 }
