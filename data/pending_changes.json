@@ -4,10 +4,253 @@
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
-  "new_models": [],
-  "people_work": [],
+  "new_models": [
+    "dfs-flash1",
+    "muse-glimmer-1-5-30b-uncensored"
+  ],
+  "people_work": [
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T16:52:50Z",
+      "title": "Active in stablyai/orca",
+      "url": "https://github.com/stablyai/orca"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T16:48:31Z",
+      "title": "Active in akoutmos/doctor",
+      "url": "https://github.com/akoutmos/doctor"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T16:36:11Z",
+      "title": "Active in nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T16:33:05Z",
+      "title": "Active in neoeinstein/protoc-gen-prost",
+      "url": "https://github.com/neoeinstein/protoc-gen-prost"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T16:31:47Z",
+      "title": "Active in rustic-rs/rustic",
+      "url": "https://github.com/rustic-rs/rustic"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-24T16:27:29Z",
+      "title": "Active in ersinkoc/proofonce",
+      "url": "https://github.com/ersinkoc/proofonce"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T16:26:02Z",
+      "title": "Active in turnstonelabs/turnstone",
+      "url": "https://github.com/turnstonelabs/turnstone"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-24T16:25:50Z",
+      "title": "Active in KilimcininKorOglu/OpenRunner",
+      "url": "https://github.com/KilimcininKorOglu/OpenRunner"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T16:16:40Z",
+      "title": "Active in festim-dev/FESTIM",
+      "url": "https://github.com/festim-dev/FESTIM"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T16:15:43Z",
+      "title": "Active in floci-io/floci-az",
+      "url": "https://github.com/floci-io/floci-az"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T16:09:44Z",
+      "title": "Active in hacktegic/meshtastic-prometheus-exporter",
+      "url": "https://github.com/hacktegic/meshtastic-prometheus-exporter"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T15:54:19Z",
+      "title": "Active in alecthomas/t",
+      "url": "https://github.com/alecthomas/t"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-24T15:51:23Z",
+      "title": "Active in ersinkoc/OpenRunner",
+      "url": "https://github.com/ersinkoc/OpenRunner"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T15:48:08Z",
+      "title": "Active in parallel-web/parallel-web-tools",
+      "url": "https://github.com/parallel-web/parallel-web-tools"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T15:48:03Z",
+      "title": "Active in mvanhorn/protoc-gen-prost",
+      "url": "https://github.com/mvanhorn/protoc-gen-prost"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-24T14:54:30Z",
+      "title": "Active in neiii/awesome-blood",
+      "url": "https://github.com/neiii/awesome-blood"
+    },
+    {
+      "person_id": "hridaya423",
+      "published": "2026-12-24T14:41:22Z",
+      "title": "Released hridaya423/perry",
+      "url": "https://github.com/hridaya423/perry"
+    },
+    {
+      "person_id": "Leonxlnx",
+      "published": "2026-12-24T13:54:13Z",
+      "title": "Released Leonxlnx/nature-redrawn",
+      "url": "https://github.com/Leonxlnx/nature-redrawn"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T13:15:14Z",
+      "title": "Active in mvanhorn/goblin",
+      "url": "https://github.com/mvanhorn/goblin"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T13:05:49Z",
+      "title": "Active in mvanhorn/TUnit",
+      "url": "https://github.com/mvanhorn/TUnit"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-24T11:56:55Z",
+      "title": "Active in oneilltomhq/three-rs",
+      "url": "https://github.com/oneilltomhq/three-rs"
+    },
+    {
+      "person_id": "alexeyw",
+      "published": "2026-12-24T11:52:10Z",
+      "title": "Active in alexeyw/renault-ft-by-code",
+      "url": "https://github.com/alexeyw/renault-ft-by-code"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-24T05:48:56Z",
+      "title": "Active in mvanhorn/batt",
+      "url": "https://github.com/mvanhorn/batt"
+    },
+    {
+      "person_id": "jesse-vincent",
+      "published": "2026-12-24T03:07:05Z",
+      "title": "Active in obra/distraction",
+      "url": "https://github.com/obra/distraction"
+    },
+    {
+      "person_id": "codeWithNitish01",
+      "published": "2026-12-23T17:00:14Z",
+      "title": "Active in jhalaldev/OpenUltron",
+      "url": "https://github.com/jhalaldev/OpenUltron"
+    },
+    {
+      "person_id": "codeWithNitish01",
+      "published": "2026-12-23T16:59:38Z",
+      "title": "Active in imardagokce/OpenUltron",
+      "url": "https://github.com/imardagokce/OpenUltron"
+    },
+    {
+      "person_id": "tt-a1i",
+      "published": "2026-12-23T13:18:44Z",
+      "title": "Active in Jay1023CN/archify",
+      "url": "https://github.com/Jay1023CN/archify"
+    },
+    {
+      "person_id": "JJordan0C",
+      "published": "2026-12-23T11:35:22Z",
+      "title": "Active in Ali-Karaki/owlr-ai",
+      "url": "https://github.com/Ali-Karaki/owlr-ai"
+    }
+  ],
   "promoted": [],
-  "rising": {},
-  "top_hn": [],
-  "top_papers": []
+  "rising": {
+    "agent": [
+      "e327d0bf7b2bd2db",
+      "4b60ae4dfcc3129e",
+      "70886da8a2f9f723",
+      "d8ce408c4034d65e",
+      "fd14e5b0bd5fd067",
+      "27dcee7b0d13c03e",
+      "f814120de3b47d8f",
+      "2dbbe39fefdc88be",
+      "fa8ced3cde6f0598",
+      "0409aa7346bdaa61"
+    ],
+    "mcp": [
+      "4088c61d58237c28",
+      "f77be63139c9ce6d",
+      "1d2645d5130457db",
+      "28fe84edd3ad00ff",
+      "3a6d5518bf634dbe",
+      "489c4d0233b7a8fa",
+      "c755c46df5a1157f",
+      "ead3c7e45c1c2976",
+      "6863787a6ed441bb",
+      "adcdca5bf66e01f2"
+    ],
+    "repo": [
+      "b3e2e463e3f262c3",
+      "174d15656c2d3c82",
+      "179391c36f225ae4",
+      "31b0ca330bad3bc7",
+      "ad5490fa8dbcbf30",
+      "838dd5a35c07c087",
+      "2dc4cacdc6c3e6c5",
+      "dfdfc49c9c1a34ea",
+      "2670fd34fcd64fa7",
+      "83491f60c546192b"
+    ],
+    "skill": [
+      "92705331275526a8",
+      "dbd5adafc4073948",
+      "8898dc1fb352feb7",
+      "dd219ead61639052",
+      "909786c7698d64c2",
+      "e331123fcba6ff57",
+      "fa4361846156ed46",
+      "10ba719313a0c835",
+      "db09b457282c5683",
+      "c9baa337d843cc05"
+    ]
+  },
+  "top_hn": [
+    "652acac1e2d4777d",
+    "cfdb977b95f7bdf6",
+    "56a49036109c7ae4",
+    "ae943c8f3d36a08c",
+    "dbac23fc743de97b",
+    "8f12ca9df6ca5059",
+    "deb777950b124e45",
+    "9f36cf31ef72a682",
+    "1dbe473a80561a27",
+    "4df21df891e249af"
+  ],
+  "top_papers": [
+    "bafb9f67477b7460",
+    "cfc614c15408451a",
+    "2018b9ac7cd98319",
+    "ad717b8d9e678afc",
+    "5653ce7758f93355",
+    "354f1418ab76cf88",
+    "1e37d7a32b433f4c",
+    "0760f43b931713d5",
+    "e8a10b4eeaa13ba7",
+    "d04c84351c593dea"
+  ]
 }
