@@ -1,13 +1,194 @@
 {
-  "benchmark_moves": [],
+  "benchmark_moves": [
+    {
+      "category": "open_weights",
+      "change": "left",
+      "model_id": "deepseek-v4-1-flash-1017"
+    },
+    {
+      "category": "open_weights",
+      "change": "entered",
+      "model_id": "ling-3-3-flash"
+    }
+  ],
   "day": "2026-12-25",
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
-  "new_models": [],
-  "people_work": [],
+  "new_models": [
+    "ling-3-3-flash"
+  ],
+  "people_work": [
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-25T16:04:48Z",
+      "title": "Active in Tavotto/Tavotto",
+      "url": "https://github.com/Tavotto/Tavotto"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-25T15:45:33Z",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-25T14:49:21Z",
+      "title": "Active in Consolonia/Consolonia",
+      "url": "https://github.com/Consolonia/Consolonia"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-25T14:32:38Z",
+      "title": "Active in mvanhorn/PipelineC",
+      "url": "https://github.com/mvanhorn/PipelineC"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-25T14:22:53Z",
+      "title": "Active in es-meta/esmeta",
+      "url": "https://github.com/es-meta/esmeta"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-25T13:13:44Z",
+      "title": "Active in hacktegic/meshtastic-prometheus-exporter",
+      "url": "https://github.com/hacktegic/meshtastic-prometheus-exporter"
+    },
+    {
+      "person_id": "TiElixir",
+      "published": "2026-12-25T13:02:54Z",
+      "title": "Open-sourced TiElixir/Blurt",
+      "url": "https://github.com/TiElixir/Blurt"
+    },
+    {
+      "person_id": "DeadInternetStudios",
+      "published": "2026-12-25T13:01:13Z",
+      "title": "Active in awesome-dsh-plugin/awesome-dsh-plugin",
+      "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-25T12:40:21Z",
+      "title": "Active in rustic-rs/rustic_core",
+      "url": "https://github.com/rustic-rs/rustic_core"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-25T12:31:17Z",
+      "title": "Active in nubo-db/dynoxide",
+      "url": "https://github.com/nubo-db/dynoxide"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-25T11:09:50Z",
+      "title": "Active in mvanhorn/fallbck",
+      "url": "https://github.com/mvanhorn/fallbck"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-25T11:04:50Z",
+      "title": "Active in mvanhorn/PatternLanguage",
+      "url": "https://github.com/mvanhorn/PatternLanguage"
+    },
+    {
+      "person_id": "armin-ronacher",
+      "published": "2026-12-25T10:54:53Z",
+      "title": "Open-sourced mitsuhiko/pi-kanban-orchestrator",
+      "url": "https://github.com/mitsuhiko/pi-kanban-orchestrator"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-25T10:37:09Z",
+      "title": "Active in mvanhorn/openapi-to-postman",
+      "url": "https://github.com/mvanhorn/openapi-to-postman"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-25T07:32:02Z",
+      "title": "Active in erkamyaman/angular-anything",
+      "url": "https://github.com/erkamyaman/angular-anything"
+    },
+    {
+      "person_id": "tt-a1i",
+      "published": "2026-12-24T15:44:48Z",
+      "title": "Active in ooiuuii/archify",
+      "url": "https://github.com/ooiuuii/archify"
+    }
+  ],
   "promoted": [],
-  "rising": {},
-  "top_hn": [],
-  "top_papers": []
+  "rising": {
+    "agent": [
+      "e327d0bf7b2bd2db",
+      "4b60ae4dfcc3129e",
+      "d8ce408c4034d65e",
+      "70886da8a2f9f723",
+      "27dcee7b0d13c03e",
+      "fd14e5b0bd5fd067",
+      "f814120de3b47d8f",
+      "2dbbe39fefdc88be",
+      "9a2d977585a641d4",
+      "fa8ced3cde6f0598"
+    ],
+    "mcp": [
+      "0864b15fa85ca86f",
+      "42e4b82b544dd2d7",
+      "6bf4d7aa8a0a5772",
+      "4088c61d58237c28",
+      "f77be63139c9ce6d",
+      "1d2645d5130457db",
+      "28fe84edd3ad00ff",
+      "3a6d5518bf634dbe",
+      "489c4d0233b7a8fa",
+      "c755c46df5a1157f"
+    ],
+    "repo": [
+      "b3e2e463e3f262c3",
+      "174d15656c2d3c82",
+      "179391c36f225ae4",
+      "31b0ca330bad3bc7",
+      "ad5490fa8dbcbf30",
+      "83491f60c546192b",
+      "838dd5a35c07c087",
+      "e3773963e33608f7",
+      "a39c9f7aef1d3b4e",
+      "780db30eeecc6490"
+    ],
+    "skill": [
+      "92705331275526a8",
+      "8898dc1fb352feb7",
+      "dbd5adafc4073948",
+      "909786c7698d64c2",
+      "10ba719313a0c835",
+      "fa4361846156ed46",
+      "e331123fcba6ff57",
+      "dd219ead61639052",
+      "db09b457282c5683",
+      "c9baa337d843cc05"
+    ]
+  },
+  "top_hn": [
+    "652acac1e2d4777d",
+    "cfdb977b95f7bdf6",
+    "56a49036109c7ae4",
+    "ae943c8f3d36a08c",
+    "dbac23fc743de97b",
+    "8f12ca9df6ca5059",
+    "deb777950b124e45",
+    "1dbe473a80561a27",
+    "4df21df891e249af",
+    "7567d632accea8c0"
+  ],
+  "top_papers": [
+    "f7e09e7efffca1d4",
+    "257287419ed0cdc9",
+    "65c6d5a1f624405d",
+    "1cf455f9815fe1ff",
+    "4e3d89fc57a0aed8",
+    "049b85d44394b08b",
+    "478721b0edcbef4f",
+    "209c14c97a9d3695",
+    "06d65145c251eccd",
+    "a606fa3835d02db5"
+  ]
 }
