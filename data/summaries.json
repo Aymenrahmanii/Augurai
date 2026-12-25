@@ -80,6 +80,10 @@
     "text": "Simon Willison quotes Jack Despain Zhou on AI's de-individualizing effect: videos, talks and email pitches increasingly read as Claude-written."
   },
   {
+    "id": "06d65145c251eccd",
+    "text": "Paper on PixRenderer, a VAE-free streaming renderer that turns rough game-engine or simulator output into photorealistic video with low delay and controllable references."
+  },
+  {
     "id": "070953677a6891e6",
     "text": "An MCP server for buying travel eSIMs, gift cards and mobile top-ups with crypto, with user confirmation before any order."
   },
@@ -110,6 +114,10 @@
   {
     "id": "07f574d8899d8e34",
     "text": "A remote MCP server offering real-time Google Search results, autocomplete and URL/PDF-to-Markdown conversion."
+  },
+  {
+    "id": "0864b15fa85ca86f",
+    "text": "An MCP server that searches and reads published recipes, including ingredients, steps and cooking times."
   },
   {
     "id": "088d46ea22fc0934",
@@ -328,6 +336,10 @@
     "text": "An MCP server exposing real-time domain WHOIS, RDAP registration, DNS records and tech-stack lookups through AgentAPIGate."
   },
   {
+    "id": "19ae94870f5b7306",
+    "text": "Paper presenting MoRA-World, a hybrid neural simulator combining video generation for robots to collect data, train policies and evaluate them without real-hardware resets."
+  },
+  {
     "id": "1a32b15ab864b13e",
     "text": "A repository claiming a free, permanent OpenAI-compatible API for Claude, GPT and GLM models under an MIT institute name. The claim is unverified and the description reads like a typical too-good-to-be-true offer, so treat it with caution before sending any keys or data."
   },
@@ -372,8 +384,16 @@
     "text": "WeGen2 is a native unified foundation model for multimodal creation from text, images and their context, with a flexible model structure and a concise training paradigm."
   },
   {
+    "id": "1cf455f9815fe1ff",
+    "text": "Paper presenting Multivac-RSI, a platform for recursive self-improvement that pairs a Unified Loop with a Unified Gate between improvement algorithms and experimental environments."
+  },
+  {
     "id": "1d2645d5130457db",
     "text": "Adray is an MCP server that shows verified orders and leads next to what each ad platform claims, for marketing attribution."
+  },
+  {
+    "id": "1d45d7572b0d08de",
+    "text": "A release of the datasette-sparklines plugin, the one built in the Day 25 Datasette Advent video."
   },
   {
     "id": "1dbe473a80561a27",
@@ -398,6 +418,10 @@
   {
     "id": "2018b9ac7cd98319",
     "text": "Targets the slowness of iterative denoising in flow-based robot policies by scaling test-time computation within a single forward pass instead of cutting computation."
+  },
+  {
+    "id": "209c14c97a9d3695",
+    "text": "Paper on LLaVA-OneVision-2.5, which works on efficiently encoding dense, high-frame-rate video for streaming perception in computer-use agents and embodied AI."
   },
   {
     "id": "21bd1d482ae20679",
@@ -434,6 +458,10 @@
   {
     "id": "2519b65e4dae2378",
     "text": "A free, open-source local file launcher that searches documents, code and screenshots using OCR and semantic search, with MCP access for agents."
+  },
+  {
+    "id": "257287419ed0cdc9",
+    "text": "Paper arguing that AI research should move from individual autonomous agents toward organizations with clear roles, shared memory and operating rules that outlive any single member."
   },
   {
     "id": "26014f39c0a66ca3",
@@ -708,6 +736,10 @@
     "text": "Introduces TouchAtlas, a dataset of 32,081 vision-tactile-language-action trajectories across 105 tasks, plus hierarchical world action models."
   },
   {
+    "id": "4088c61d58237c28",
+    "text": "An MCP server for 1MV that generates songs, turns photos and music into videos, and syncs lyrics to a track."
+  },
+  {
     "id": "40c794d129c76d7c",
     "text": "Release 0.1 of datasette-auth-atproto lets users sign in to a Datasette instance with a Bluesky or other AT Protocol identity. Unlike OAuth providers such as GitHub, it needs no integration setup beyond installing the plugin."
   },
@@ -750,6 +782,10 @@
   {
     "id": "4602fd7deb91490d",
     "text": "An MCP endpoint for 0miss, an AI receptionist that answers missed calls for local businesses, returning facts, pricing and a loss estimate."
+  },
+  {
+    "id": "478721b0edcbef4f",
+    "text": "Paper on RSI-Galaxy, which targets the agent harness (prompts, planning, tools, memory, context engineering) as the main factor in reliable long-horizon tool-use agents."
   },
   {
     "id": "479bc4e0e5b12179",
@@ -818,6 +854,10 @@
   {
     "id": "4e3134df7e809adb",
     "text": "Clipy is a screen recorder where you record and talk, and the recording can be consumed by both people and AI agents."
+  },
+  {
+    "id": "4e3d89fc57a0aed8",
+    "text": "Paper on generative world modeling that builds a coherent 3D world traversable across sparse views, continuous trajectories and multiple routes."
   },
   {
     "id": "4e499970190c1fcf",
@@ -936,6 +976,10 @@
     "text": "A paper proposing that language models write programs that render scenes, to give image diffusion models exact text, layout and structure that prompts alone cannot specify."
   },
   {
+    "id": "59d5a3eff443e747",
+    "text": "Alex Garcia's dbshare.town publishes SQLite databases over the AT Protocol (the protocol behind Bluesky). Because of that, he doesn't host the shared files himself, and the service integrates with Datasette Lite."
+  },
+  {
     "id": "5a5425d0a25e4649",
     "text": "Microsoft's FreeHand is an agent harness built from a roughly 200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. Its authors claim it scores highest at lowest cost against Codex, Claude Code, Gemini CLI and others with frontier models; this is t"
   },
@@ -1034,6 +1078,10 @@
   {
     "id": "65bdf347141fb30c",
     "text": "ReEmbody transfers existing robot demonstration data to new embodiments zero-shot, despite differences in mechanics, action interfaces and cameras."
+  },
+  {
+    "id": "65c6d5a1f624405d",
+    "text": "Paper on hybrid LLMs that mix linear recurrence with softmax attention. It reports that evicting old KV entries while keeping the recurrent state pushes these models into severe repetition loops, while pure-attention controls do not."
   },
   {
     "id": "65d9fa73708de2a0",
@@ -1206,6 +1254,10 @@
   {
     "id": "77e0a0e89a0e9524",
     "text": "EgoCaptioner targets fine-grained egocentric video captioning, addressing missed brief actions, wrong ordering and misread wearer motion in current MLLMs."
+  },
+  {
+    "id": "780db30eeecc6490",
+    "text": "Repository describes Phidata, a Python framework for building AI agents with memory and knowledge, wiring tools and models together and running agent teams locally. The owner name suggests it may be a copy of another project, so verify before use."
   },
   {
     "id": "7864b5f1f637d14c",
@@ -1456,6 +1508,10 @@
     "text": "A skill that its description says turns prompts into formally verified, production-ready code, written by a former Cursor engineer. The claim is the author's own and is not verified here."
   },
   {
+    "id": "8f893a17f108bee9",
+    "text": "Paper measuring whether post-training makes LLMs forget factual knowledge learned in pretraining, even though post-training rarely teaches new facts."
+  },
+  {
     "id": "8f8989a21c49ddc2",
     "text": "Datasette 1.0a49 adds column extraction into a foreign-keyed table, a new API explorer, and better permission-check debugging. Checks are now marked \"used\" only when they gate a real action, and plugins get a request_permission_checks() hook."
   },
@@ -1662,6 +1718,10 @@
   {
     "id": "a391d648f579123a",
     "text": "MCP server that reads brand mentions and citations in AI answers."
+  },
+  {
+    "id": "a39c9f7aef1d3b4e",
+    "text": "Repository describes an AI coding assistant for automated pull request review, multi-file refactoring and inline editor suggestions on Windows. The owner name suggests it may be a copy of another project, so verify before use."
   },
   {
     "id": "a3bdd56a3a313bf2",
@@ -2176,6 +2236,10 @@
     "text": "Simon Willison built a tool, using GPT-6.3 Astra and a lot of prompting, that checks whether the Brecon Beacons would fit in the Grand Canyon. They fit if flipped upside down."
   },
   {
+    "id": "e3773963e33608f7",
+    "text": "Repository description says AnythingLLM is a local app that turns documents into chat-ready workspaces and exposes them through a single API, aimed at teams running private AI assistants. The repo owner name suggests it may be a copy, so check the source before trusting it."
+  },
+  {
     "id": "e3ea1ac5d326018b",
     "text": "An MCP server offering an automation catalogue and a free 48-hour diagnosis for businesses in the UAE and Spain."
   },
@@ -2262,6 +2326,10 @@
   {
     "id": "ed65fbd11c149e2b",
     "text": "Recent activity in the emanuele-em/proxelar repository; no description was given."
+  },
+  {
+    "id": "ed83923066fc78e7",
+    "text": "Simon Willison walks through his process for building and releasing a Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions and some help from Claude Code. The example plugin, datasette-sparklines, turns JSON arrays of numbers into inline charts."
   },
   {
     "id": "ed84a001a84ad4c0",
@@ -2362,6 +2430,10 @@
   {
     "id": "f7df6e6b8267db29",
     "text": "DRBench Pro is a knowledge-centric benchmark for deep research agents, evaluating which research directions a report covers and how deeply."
+  },
+  {
+    "id": "f7e09e7efffca1d4",
+    "text": "Benchmark for coding agents that build 3D games over multi-turn dialogue, where users add, revise and withdraw requirements. It aims to avoid both missing broken features and penalizing changes the user asked for."
   },
   {
     "id": "f814120de3b47d8f",
