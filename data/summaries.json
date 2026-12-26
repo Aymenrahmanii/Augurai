@@ -48,6 +48,10 @@
     "text": "owlr-ai replays Claude Code and Codex edits live in VS Code, with one group per prompt."
   },
   {
+    "id": "049b85d44394b08b",
+    "text": "Omni-Agent uses coding agents to handle modalities beyond text, image, audio and video. The authors say native omni-modal models ingest only 15 of the 126 modalities in their atlas."
+  },
+  {
     "id": "04a506b8b3ccb73c",
     "text": "A stateful ride-support agent with versioned claims, evidence-backed RAG, durable memory and guarded MCP tools."
   },
@@ -616,6 +620,10 @@
     "text": "A set of 45 agent skills from three shipped products, covering deciding what to build, building with Claude Code or Codex, review by a second model, and release."
   },
   {
+    "id": "3479985017fba61b",
+    "text": "Armin Ronacher open-sourced mitsuhiko/pi-kanban-orchestrator; the feed gives no description."
+  },
+  {
     "id": "34d40a7d42d25467",
     "text": "A repo that checks your device, picks a ranked model, and installs and tunes it in Ollama for offline use. It is marketed as uncensored."
   },
@@ -626,6 +634,10 @@
   {
     "id": "354f1418ab76cf88",
     "text": "Agent-Venus aims to improve both capability and safety in compact agent models, avoiding the over-refusal and capability regression that safety alignment often causes."
+  },
+  {
+    "id": "35754ea61b559dae",
+    "text": "Armin Ronacher open-sourced the repository mitsuhiko/pi-bbc-micro; the feed gives no description."
   },
   {
     "id": "35a09eb51a8730a1",
@@ -782,6 +794,10 @@
   {
     "id": "4602fd7deb91490d",
     "text": "An MCP endpoint for 0miss, an AI receptionist that answers missed calls for local businesses, returning facts, pricing and a loss estimate."
+  },
+  {
+    "id": "4713c06b6ffb8bb7",
+    "text": "An open-source screen recorder for OpenAI Codex that lets you show Codex your screen and narrate, or have it watch a video. Setup is one command."
   },
   {
     "id": "478721b0edcbef4f",
@@ -1136,6 +1152,10 @@
     "text": "MiaodaBench is a benchmark for coding agents that build complete runnable applications from natural-language prompts, a gap left by function, issue-fixing and single-page benchmarks."
   },
   {
+    "id": "6b1317b11b37c207",
+    "text": "An MCP server offering 11 read-only tools over primary-source AI drug trial data, including 177 target comparisons and 50 Europe PMC audits."
+  },
+  {
     "id": "6bda4d2643e630d3",
     "text": "CAMEL is a research framework for scaling agent systems. It hypothesizes that agent scaling laws emerge from scaling the number of agents, environments and evolution."
   },
@@ -1146,6 +1166,10 @@
   {
     "id": "6becb63f779235cf",
     "text": "A Hacker News post calling on Congress to protect open source and open-weight AI."
+  },
+  {
+    "id": "6bf4d7aa8a0a5772",
+    "text": "An MCP server for browsing UAE home salon, spa and massage packages (priced in AED) with booking links."
   },
   {
     "id": "6c1467de5d38c2d9",
@@ -1596,6 +1620,10 @@
     "text": "Recent activity in the datasette/datasette-agent repository; no description was given."
   },
   {
+    "id": "962de9afed8adbdf",
+    "text": "An MCP server for building and editing interactive 3D web scenes, shown live in the 3DRise browser studio."
+  },
+  {
     "id": "9636993dcbefcb0f",
     "text": "Paper on what zero-shot time-series forecasting leaderboards can establish, arguing they should report how small a score difference their held-out datasets can actually resolve."
   },
@@ -1746,6 +1774,10 @@
   {
     "id": "a556368df1d24692",
     "text": "The paper starts from the point that coding agents can generate runnable games but a runnable game is not necessarily fun. It proposes playfulness as feedback for agentic game development, covering core functionality, visual design and gameplay."
+  },
+  {
+    "id": "a606fa3835d02db5",
+    "text": "RSIBench is a benchmark asking whether AI agents can improve their own harnesses (context, tools, feedback handling) as a near-term form of recursive self-improvement."
   },
   {
     "id": "a628d534a141df3f",
@@ -2104,6 +2136,10 @@
     "text": "A Typst-source and PDF textbook, 'AI学', for a general-education AI course in Chinese upper secondary schools, licensed CC BY-NC-SA 4.0."
   },
   {
+    "id": "d5b41db9209a6d96",
+    "text": "Eugene Yan's 2026 year in review: a first child, a new job at Anthropic, and a bigger apartment."
+  },
+  {
     "id": "d74cacb97ad1a7ee",
     "text": "Recent activity in the obra/episodic-memory repository; no description was given."
   },
@@ -2176,6 +2212,10 @@
     "text": "A repository of Claude Code best practices, framed as moving from vibe coding to agentic engineering."
   },
   {
+    "id": "dd8a7e0f914109ec",
+    "text": "Sholto Douglas of Anthropic says Opus 5.6 is the smartest available model but over-applies rules and guardrails, which hurts internal productivity. He advises regularly clearing out the rules it writes for itself and asking it to check it isn't over-complying with constraints mentioned in passing."
+  },
+  {
     "id": "de0fa1a7d82b30cf",
     "text": "Examines which vision-language model capabilities actually transfer to vision-language-action performance in robotic manipulation."
   },
@@ -2206,6 +2246,10 @@
   {
     "id": "dff6badb68da67f9",
     "text": "Workstation app for running and orchestrating multiple AI agents in one place."
+  },
+  {
+    "id": "e0030dd62824cdaa",
+    "text": "Simon Willison had Claude (Opus 5.6) build an animated scene of a pelican brass band playing Christmas carols to an audience of harbor seals."
   },
   {
     "id": "e0c5c7bb92c3af66",
