@@ -716,6 +716,10 @@
     "text": "datasette-llm 0.3a0 adds a manage-llm-models permission. Users with it can set the default model per purpose and allow or block models at /-/llm, with a change history stored in Datasette's internal database."
   },
   {
+    "id": "3d16b0768d24bdb0",
+    "text": "An MCP server with 306 announced human clinical trial results across 169 drugs, each with the source's exact sentence."
+  },
+  {
     "id": "3e15a11ee04d484a",
     "text": "Hacker News discussion of a response to Donald Knuth's lecture 'Claude and The Art of Computer Programming'."
   },
@@ -738,6 +742,10 @@
   {
     "id": "3f4189803277a6c1",
     "text": "Report introducing HiDream-O1-Video and HiDream-A1 video models aimed at faithful physical dynamics and causal consequences."
+  },
+  {
+    "id": "3f9dce81ea9eadae",
+    "text": "An MCP server for startup research: grades, funding, jobs, pay, leaders and outlook, aimed at job seekers and investors."
   },
   {
     "id": "3fd180609c9e4b0e",
@@ -858,6 +866,10 @@
   {
     "id": "4cea9c3438543d37",
     "text": "An MCP server that tracks brand mentions, citations and competitor visibility across ChatGPT, Gemini, Perplexity and similar assistants."
+  },
+  {
+    "id": "4d00409c33c89518",
+    "text": "A headless browser written from scratch in the Blood language. It offers HTML, Markdown and screenshot output, Playwright/Puppeteer/Selenium compatibility and MCP in a single file."
   },
   {
     "id": "4df21df891e249af",
@@ -1268,6 +1280,10 @@
     "text": "Recent activity in the mattpocock/skills repository; no further detail was provided."
   },
   {
+    "id": "76ae0a6247fe05a8",
+    "text": "A Tell HN post arguing that many people are building things while few use anything. The input contains only the title, with no discussion."
+  },
+  {
     "id": "7770b59772f6d6ed",
     "text": "MIT-licensed pytrends alternative for agents, available as CLI and MCP. It estimates daily search volume calibrated against 59 Google Ads anchors."
   },
@@ -1422,6 +1438,10 @@
   {
     "id": "8415bce77abcc276",
     "text": "Hacker News discussion of Z.ai's GLM-5.4 announcement, its first loop-transformer coding model."
+  },
+  {
+    "id": "844eb1067497aad9",
+    "text": "An MCP encyclopedia from 1x0 AI in which each fact is sourced and dated, with change history."
   },
   {
     "id": "845006a01a25e866",
@@ -1736,6 +1756,10 @@
     "text": "datasette-graphql 3.2a0 adds optional integration with Datasette Agent. When both are installed, the agent gains tools to compose and test GraphQL queries."
   },
   {
+    "id": "a2b6a1cc11e742cb",
+    "text": "An MCP server that checks email authentication and security headers, verifies signed evidence receipts and recalls stored residue."
+  },
+  {
     "id": "a306cf002b916499",
     "text": "A free open-source desktop typing-cat pet and OBS overlay built with Tauri v2, Rust and MCP, for Windows, Mac, Linux and Android."
   },
@@ -1866,6 +1890,10 @@
   {
     "id": "aeab042373decf71",
     "text": "A new release of datasette-enrichments, the row-by-row transformation plugin for Datasette."
+  },
+  {
+    "id": "aeacdfb651fe4f7b",
+    "text": "An MCP server for restaurant management covering menus, orders, tables, staff, inventory and accounting."
   },
   {
     "id": "b086318dbacd470d",
@@ -2026,6 +2054,10 @@
   {
     "id": "c42ae781d050f156",
     "text": "Turns text into vertical 9:16 MP4 video in 100+ styles, with an AI writing each scene as HTML/SVG/WebGL, plus music and English or Vietnamese voice. Exposes MCP, CLI and REST interfaces."
+  },
+  {
+    "id": "c56f677211129f0f",
+    "text": "pingdotgg/t3os is described by its authors as an OS for agents, and they label it sloppy, early alpha and to be used with care."
   },
   {
     "id": "c5b9ab69afd6a715",
@@ -2216,6 +2248,10 @@
     "text": "Sholto Douglas of Anthropic says Opus 5.6 is the smartest available model but over-applies rules and guardrails, which hurts internal productivity. He advises regularly clearing out the rules it writes for itself and asking it to check it isn't over-complying with constraints mentioned in passing."
   },
   {
+    "id": "de014d5dcc6eb58a",
+    "text": "An MCP server of 2027 biotech catalysts: JPM Healthcare talks, expected trial results and FDA decision dates."
+  },
+  {
     "id": "de0fa1a7d82b30cf",
     "text": "Examines which vision-language model capabilities actually transfer to vision-language-action performance in robotic manipulation."
   },
@@ -2230,6 +2266,10 @@
   {
     "id": "deb777950b124e45",
     "text": "An HN post says Claude refused to finish an XSS audit of the author's own website without \"Defense Access\". Only the title was captured, so the details are unknown."
+  },
+  {
+    "id": "dee9952c84e1bca5",
+    "text": "An MCP server of FDA complete response letters by drug, quoting the FDA's own sentences on why a drug was refused."
   },
   {
     "id": "df11dd00bf2a2d8b",
@@ -2262,6 +2302,10 @@
   {
     "id": "e1aa29bc758b747a",
     "text": "A test-time search paper that uses wrong attempts to improve rollout generation. It targets test-time scaling for evaluation and post-training pipelines."
+  },
+  {
+    "id": "e1d75e375dd75427",
+    "text": "Simon Willison released datasette-sparklines 0.1, a Datasette plugin he built while recording a video."
   },
   {
     "id": "e204919d55639b1d",
@@ -2380,6 +2424,10 @@
     "text": "MCP server giving access to a Begad user's orders with live tracking, cart and wishlist after OAuth approval."
   },
   {
+    "id": "edadae1a2c6a6194",
+    "text": "An MCP server of FDA decision dates (PDUFA calendar), with each company's own sentence and source."
+  },
+  {
     "id": "edc8c6642e9cd5ec",
     "text": "Armin Ronacher argues that the field has moved from designing languages for agents to agents building languages for agents. He notes a shift from Go toward Rust, because Rust's type system and borrow checker give an agent more verification before the program runs."
   },
@@ -2398,6 +2446,10 @@
   {
     "id": "ef3910f6a7af585b",
     "text": "Z.ai released GLM 5.4, its first looped-transformer model, where weight-shared layers run several times to refine hidden states without adding parameters. It is not open weights yet and, per the post, is reachable only through the Coding Plan on an OpenAI-compatible Responses API."
+  },
+  {
+    "id": "eff5dfff095c9519",
+    "text": "Armin Ronacher says he was wrong in January that models had peaked, and that model capabilities changed his view of software engineering over the year. He argues humans are no longer the bottleneck because they are leaving the loop; slow systems, such as minutes-long verification, now hold work back"
   },
   {
     "id": "f138e148bb7c9a5e",
