@@ -4,10 +4,169 @@
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
-  "new_models": [],
-  "people_work": [],
+  "new_models": [
+    "muse-glimmer-1-5-30b-ora-gguf",
+    "muse-glimmer-1-5-30b-uncensored-abliterated"
+  ],
+  "people_work": [
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-27T16:39:40Z",
+      "title": "Active in nrslib/takt",
+      "url": "https://github.com/nrslib/takt"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-27T16:24:42Z",
+      "title": "Active in lusor-ai/lusor",
+      "url": "https://github.com/lusor-ai/lusor"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-27T16:20:45Z",
+      "title": "Active in Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-27T16:14:52Z",
+      "title": "Active in biliup/biliup",
+      "url": "https://github.com/biliup/biliup"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-27T16:11:50Z",
+      "title": "Active in mvanhorn/agent-tincan",
+      "url": "https://github.com/mvanhorn/agent-tincan"
+    },
+    {
+      "person_id": "sloemo01",
+      "published": "2026-12-27T15:49:25Z",
+      "title": "Active in sayanth-krishnaa/sayanth-krishnaa.github.io",
+      "url": "https://github.com/sayanth-krishnaa/sayanth-krishnaa.github.io"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-27T15:36:36Z",
+      "title": "Active in richardtop/CalendarKit",
+      "url": "https://github.com/richardtop/CalendarKit"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-27T12:32:29Z",
+      "title": "Active in mvanhorn/abaplint",
+      "url": "https://github.com/mvanhorn/abaplint"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-27T12:25:25Z",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-27T11:54:04Z",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-27T10:05:56Z",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-27T08:51:18Z",
+      "title": "Active in mvanhorn/HA-Family-Hub",
+      "url": "https://github.com/mvanhorn/HA-Family-Hub"
+    },
+    {
+      "person_id": "sickn33",
+      "published": "2026-12-26T15:30:05Z",
+      "title": "Active in sickn33/awesome-claude-code-jqueryscript",
+      "url": "https://github.com/sickn33/awesome-claude-code-jqueryscript"
+    },
+    {
+      "person_id": "alesha-pro",
+      "published": "2026-12-26T08:00:49Z",
+      "title": "Open-sourced alesha-pro/Tundra",
+      "url": "https://github.com/alesha-pro/Tundra"
+    }
+  ],
   "promoted": [],
-  "rising": {},
-  "top_hn": [],
-  "top_papers": []
+  "rising": {
+    "agent": [
+      "e327d0bf7b2bd2db",
+      "d8ce408c4034d65e",
+      "4b60ae4dfcc3129e",
+      "70886da8a2f9f723",
+      "c56f677211129f0f",
+      "fd14e5b0bd5fd067",
+      "27dcee7b0d13c03e",
+      "f814120de3b47d8f",
+      "2dbbe39fefdc88be",
+      "fa8ced3cde6f0598"
+    ],
+    "mcp": [
+      "3d16b0768d24bdb0",
+      "3f9dce81ea9eadae",
+      "844eb1067497aad9",
+      "86503a38ff3828a5",
+      "8a5b30783e3211f5",
+      "aeacdfb651fe4f7b",
+      "bfec49b8ebedcab3",
+      "dbe04f273b098547",
+      "de014d5dcc6eb58a",
+      "e33983ed1db4d08e"
+    ],
+    "repo": [
+      "b3e2e463e3f262c3",
+      "4d00409c33c89518",
+      "31b0ca330bad3bc7",
+      "179391c36f225ae4",
+      "174d15656c2d3c82",
+      "092c9d192b3ce9ed",
+      "838dd5a35c07c087",
+      "ad5490fa8dbcbf30",
+      "4feb257b672b103f",
+      "91b0d57339c90199"
+    ],
+    "skill": [
+      "92705331275526a8",
+      "8898dc1fb352feb7",
+      "dbd5adafc4073948",
+      "fa4361846156ed46",
+      "909786c7698d64c2",
+      "10ba719313a0c835",
+      "e331123fcba6ff57",
+      "f7cfdfd7bcc39abd",
+      "db09b457282c5683",
+      "dd219ead61639052"
+    ]
+  },
+  "top_hn": [
+    "652acac1e2d4777d",
+    "cfdb977b95f7bdf6",
+    "56a49036109c7ae4",
+    "ae943c8f3d36a08c",
+    "dbac23fc743de97b",
+    "8f12ca9df6ca5059",
+    "deb777950b124e45",
+    "76ae0a6247fe05a8",
+    "1dbe473a80561a27",
+    "4df21df891e249af"
+  ],
+  "top_papers": [
+    "f7e09e7efffca1d4",
+    "a606fa3835d02db5",
+    "65c6d5a1f624405d",
+    "049b85d44394b08b",
+    "257287419ed0cdc9",
+    "1cf455f9815fe1ff",
+    "4e3d89fc57a0aed8",
+    "06d65145c251eccd",
+    "478721b0edcbef4f",
+    "209c14c97a9d3695"
+  ]
 }
