@@ -16,6 +16,10 @@
     "text": "MCP server exposing web and AI traffic analytics, revenue attribution and Search Console SEO data through 41 tools for agents."
   },
   {
+    "id": "0127477e0bd83a99",
+    "text": "An MCP server listing drug trials that missed their main goal in 2026, with company statements and next steps."
+  },
+  {
     "id": "0131b89b3075d16b",
     "text": "An agent-based video studio that deconstructs scripts, replicates their structure, and exports editable projects and costed variants."
   },
@@ -728,6 +732,10 @@
     "text": "A Hacker News thread linking a PDF paper claiming the matrix multiplication exponent is nine fourths."
   },
   {
+    "id": "3eb06852a0ca5769",
+    "text": "An MCP server for 2027 trial readouts, searchable by drug, ticker or NCT number, with sources and primary completion dates."
+  },
+  {
     "id": "3ec180fc5327035e",
     "text": "This paper addresses the compute cost of video editing models built on pretrained video generators, which pay extra to process the source video. It exploits the asymmetry between source and target to speed up editing."
   },
@@ -762,6 +770,10 @@
   {
     "id": "40c794d129c76d7c",
     "text": "Release 0.1 of datasette-auth-atproto lets users sign in to a Datasette instance with a Bluesky or other AT Protocol identity. Unlike OAuth providers such as GitHub, it needs no integration setup beyond installing the plugin."
+  },
+  {
+    "id": "414df96328283353",
+    "text": "A local CAD tool that lets an AI read, draw and measure DWG/DXF files, with text-to-CAD, a DWG MCP server and quantity takeoff."
   },
   {
     "id": "422d3fe1c21667df",
@@ -908,6 +920,10 @@
     "text": "sherwinvishesh released Intelligent-Model-Router. The feed gives no description beyond the name."
   },
   {
+    "id": "4f49877b4dd4c3a8",
+    "text": "An MCP server listing 2026 drug licensing deals (from $50 million) with licensee, upfront payment, phase and source."
+  },
+  {
     "id": "4f6bc478807e938c",
     "text": "Quotes Maciej Cegłowski's observation that attendees who used AI coding assistants were persuaded AI is transformative, while those who only used it for text were more dismissive."
   },
@@ -982,6 +998,10 @@
   {
     "id": "56a49036109c7ae4",
     "text": "Hacker News discussion questioning whether Dario Amodei backs the TRACE Act and what it would mean for open LLMs."
+  },
+  {
+    "id": "577c5aa62caf9f5a",
+    "text": "Simon Willison says that since relying on coding agents his tolerance for technical debt has dropped. A refactor such as moving a method into a new class and updating tests and docs is now a prompt that runs as a side quest and can be reviewed minutes later."
   },
   {
     "id": "57ae10f0d4f49f22",
@@ -1232,6 +1252,10 @@
     "text": "A terminal from Stencil Labs with the workspace wired in."
   },
   {
+    "id": "71aef398ebb3046e",
+    "text": "Simon Willison highlights Alex Chan's move of public projects from GitHub to self-hosted static files. It works by using Git's \"dumb protocol\", which serves a read-only repository copy over plain HTTP."
+  },
+  {
     "id": "71afd393c6af2f16",
     "text": "A tool that uses leftover AI tokens overnight to turn ideas in your notes into projects."
   },
@@ -1300,12 +1324,20 @@
     "text": "Repository describes Phidata, a Python framework for building AI agents with memory and knowledge, wiring tools and models together and running agent teams locally. The owner name suggests it may be a copy of another project, so verify before use."
   },
   {
+    "id": "782a669d6b32df73",
+    "text": "A paper presenting a benchmark and agent harness for robots that must replan and switch tasks when users revise them by speech, without resetting the environment."
+  },
+  {
     "id": "7864b5f1f637d14c",
     "text": "GuaVAE asks whether diffusion transformers can supervise the latent space themselves, so VAE training does not need an external encoder such as DINO."
   },
   {
     "id": "78e219711e827886",
     "text": "Agent skill that draws animated icons in one consistent style. Includes over 2,600 open-source icons for React, Vue and SVG, and a browsing site."
+  },
+  {
+    "id": "78e4f319a48f2a98",
+    "text": "An MCP server of drugs currently in human trials, grouped by disease with phase, company, trial numbers and next steps."
   },
   {
     "id": "791704e6d743c250",
@@ -1334,6 +1366,10 @@
   {
     "id": "7a08bef75eff79d8",
     "text": "RoboForcing is a streaming action-conditioned video world model that learns from diverse embodiments, for use in policy learning, evaluation and planning."
+  },
+  {
+    "id": "7a460b4f74778e08",
+    "text": "An analytics desk and hybrid terminal for tokenized stocks, RWA, IPOs and crypto, with an MCP server for agents and Telegram alerts."
   },
   {
     "id": "7a9113cf7602850e",
@@ -1370,6 +1406,10 @@
   {
     "id": "7f76f28182d155b9",
     "text": "A Hacker News thread says GitHub Sponsors is still not paying thousands of dollars owed to open source developers."
+  },
+  {
+    "id": "7fb0de94be49b41b",
+    "text": "A Hacker News thread titled as a claim that an Anthropic engineer confirmed putting a trojan in Claude Desktop. The input holds only the title, so the claim is unverified here."
   },
   {
     "id": "7fc61acd4d15604b",
@@ -1476,6 +1516,14 @@
     "text": "MiniMax Sparse Attention 2 argues that cutting theoretical FLOPs with sparse attention does not by itself give end-to-end speedups on modern GPUs. It targets hardware-efficient long-context modelling."
   },
   {
+    "id": "86503a38ff3828a5",
+    "text": "An MCP server that reports whether Phase 2 and 3 trials are late and whether a company keeps its stated dates."
+  },
+  {
+    "id": "865e9b7a17067edd",
+    "text": "Armin Ronacher's end-of-year review of agentic engineering, shared by Simon Willison. It argues that people who opted out of AI tooling are the voices most needed to guide what comes next, and that open source communities face a changed environment."
+  },
+  {
     "id": "868c7bbeaaabca31",
     "text": "AnyFlow 2.0 is a distillation method for few-step video diffusion models. It targets the loss of diversity seen in the earlier AnyFlow joint trajectory and distribution distillation."
   },
@@ -1514,6 +1562,10 @@
   {
     "id": "8cc270b184708c4b",
     "text": "Simon Willison had Claude Fable 5.2 build a page showing every way an HTML select box can be styled, so he could screenshot it in desktop and mobile browsers. He settled on a CSS recipe using appearance: none, a thin border, rounded corners and an inline SVG arrow."
+  },
+  {
+    "id": "8cedc7ed0d0ec396",
+    "text": "A paper comparing vision-language-action models with world action models on matched backbones (Qwen3-VL-8B and Wan2.2-TI2V-5B). The title reports WAMs winning on most tasks."
   },
   {
     "id": "8cfcb627dfb8ccb6",
@@ -1956,6 +2008,18 @@
     "text": "Simon Willison released datasette-agent-sandbox, a new Datasette agent sandbox package on GitHub. The feed gives no further detail."
   },
   {
+    "id": "b5dc77f0ea743a5e",
+    "text": "A paper on the Muon optimizer observing that weight norms keep growing while update norms stay constant, so each update moves weights by a shrinking fraction. It proposes an explicit angle schedule in place of implicit step decay."
+  },
+  {
+    "id": "b682e679cb2c4832",
+    "text": "A paper proposing one native multimodal LLM that does both spatial reasoning and geometry reconstruction (depth, camera pose) on streaming video."
+  },
+  {
+    "id": "b6a1595161c98d02",
+    "text": "An MCP server that screens listed biotechs by next FDA date or trial result, cash runway and Nasdaq warnings."
+  },
+  {
     "id": "b6fd0b8828215940",
     "text": "Open-source, local-first bot app that routes to many models (GPT, Claude, Gemini, Grok, DeepSeek, Kimi, GLM and more) through one paid key. Bots are reachable in the app, WeChat or Feishu."
   },
@@ -2012,6 +2076,10 @@
     "text": "A Hacker News thread arguing that China's open-weights AI strategy is winning; only the title is available."
   },
   {
+    "id": "bb8725e5e0744004",
+    "text": "A phone agent that operates a phone from a plain-language description, with rules and macros for repeated work."
+  },
+  {
     "id": "bcd198f2bc85bed8",
     "text": "Harrison Chase open-sourced agent-trace-analyzer. The input gives only the repository name, which suggests it analyses agent traces."
   },
@@ -2026,6 +2094,10 @@
   {
     "id": "bdb91ff75ced6f0b",
     "text": "Recent activity in the JuneYaooo/awesome-medical-ai repository; no description was given."
+  },
+  {
+    "id": "be7cc45f2595aa36",
+    "text": "A free, offline PDF editor written in Rust: a 6.3 MB Tauri + Leptos desktop app, a 36-command CLI and a 23-tool sandboxed MCP server."
   },
   {
     "id": "bea2bb5474f10035",
@@ -2270,6 +2342,10 @@
   {
     "id": "dee9952c84e1bca5",
     "text": "An MCP server of FDA complete response letters by drug, quoting the FDA's own sentences on why a drug was refused."
+  },
+  {
+    "id": "defc4a31dcfae4be",
+    "text": "An MCP server that finds PubMed papers, DOIs and registry results dates for clinical trials by NCT number."
   },
   {
     "id": "df11dd00bf2a2d8b",

@@ -230,6 +230,23 @@
     "title": "Let the agent learn your tool from its own --help output"
   },
   {
+    "exercise": "Pick one small piece of debt in your code. Without AI, write the single instruction that would fully specify the cleanup, including tests, docs and callers. Time yourself, then do the refactor by hand and note which parts of your instruction were vague.",
+    "first_seen": "2026-12-28",
+    "how_to_apply": "1. List the shortcuts you would normally leave for later. 2. For each, write the cleanup as one precise instruction, for example 'restructure this method into a new class, then update the tests, docs and every caller'. 3. Run it as a side task while you do other work. 4. Review the diff and run the tests before accepting. 5. Only defer debt you cannot describe in one such instruction.",
+    "id": "re-price-technical-debt-now-that-refactors-are-cheap-to-dele",
+    "person_id": "simon-willison",
+    "principle": "Technical debt was once a loan: you saved time now and paid later because cleanup was costly. If an agent can do a well-specified refactor in the background while you review, the cleanup cost drops and the loan stops being worth taking. Your tolerance for mess should follow the real cost of fixing it.",
+    "reinforced_by": [],
+    "related_skill": null,
+    "source_url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+    "tags": [
+      "technical-debt",
+      "coding-agents",
+      "refactoring"
+    ],
+    "title": "Re-price technical debt now that refactors are cheap to delegate"
+  },
+  {
     "exercise": "Take a small SQLite file you own and make two schema changes (add a table, add a column). Write them as numbered migration scripts by hand, then apply both to a fresh copy of the database and check that the schemas match.",
     "first_seen": "2026-12-11",
     "how_to_apply": "1. When you change a schema or config by hand, write the change as a script or migration file at the same moment. 2. Keep that file in version control. 3. Apply it to other environments by running the file, not by repeating the manual steps. 4. If a tool offers a record flag (sqlite-utils 4.3 has -R), use it so the file is generated as you work.",
