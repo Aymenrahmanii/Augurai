@@ -1,13 +1,166 @@
 {
-  "benchmark_moves": [],
+  "benchmark_moves": [
+    {
+      "category": "speed",
+      "change": "entered",
+      "model_id": "gemini-2-5-flash-lite-reasoning"
+    },
+    {
+      "category": "speed",
+      "change": "left",
+      "model_id": "nemotron-3-5-super-vl"
+    }
+  ],
   "day": "2026-12-28",
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
-  "new_models": [],
-  "people_work": [],
+  "new_models": [
+    "deepseek-v4-1-flash-0910-non-reasoning",
+    "deepseek-v4-1-flash-low",
+    "loyal-puli-1-5-30b"
+  ],
+  "people_work": [
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-28T20:07:12Z",
+      "title": "Active in thomhurst/TUnit",
+      "url": "https://github.com/thomhurst/TUnit"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-28T19:23:13Z",
+      "title": "Released gary23w/sentinels",
+      "url": "https://github.com/gary23w/sentinels"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-28T18:40:07Z",
+      "title": "Active in gary23w/winget-pkgs",
+      "url": "https://github.com/gary23w/winget-pkgs"
+    },
+    {
+      "person_id": "hridaya423",
+      "published": "2026-12-28T16:26:32Z",
+      "title": "Active in hridaya423/scint",
+      "url": "https://github.com/hridaya423/scint"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-28T16:11:17Z",
+      "title": "Active in luciertanner/blood-native",
+      "url": "https://github.com/luciertanner/blood-native"
+    },
+    {
+      "person_id": "walidboulanouar",
+      "published": "2026-12-28T15:48:21Z",
+      "title": "Active in pathintegral-institute/mcpm.sh",
+      "url": "https://github.com/pathintegral-institute/mcpm.sh"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-27T19:26:53Z",
+      "title": "Active in erkamyaman/safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-27T14:07:20Z",
+      "title": "Active in uwaserver/uwas",
+      "url": "https://github.com/uwaserver/uwas"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-27T09:45:55Z",
+      "title": "Active in JohnAdib/rust-anything",
+      "url": "https://github.com/JohnAdib/rust-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-27T08:58:56Z",
+      "title": "Active in brixtonpham/rust-anything",
+      "url": "https://github.com/brixtonpham/rust-anything"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-27T08:21:32Z",
+      "title": "Active in Skynettheone/blood-native",
+      "url": "https://github.com/Skynettheone/blood-native"
+    }
+  ],
   "promoted": [],
-  "rising": {},
-  "top_hn": [],
-  "top_papers": []
+  "rising": {
+    "agent": [
+      "e327d0bf7b2bd2db",
+      "d8ce408c4034d65e",
+      "7a460b4f74778e08",
+      "4b60ae4dfcc3129e",
+      "c56f677211129f0f",
+      "70886da8a2f9f723",
+      "27dcee7b0d13c03e",
+      "fd14e5b0bd5fd067",
+      "f814120de3b47d8f",
+      "4713c06b6ffb8bb7"
+    ],
+    "mcp": [
+      "0127477e0bd83a99",
+      "3eb06852a0ca5769",
+      "4f49877b4dd4c3a8",
+      "78e4f319a48f2a98",
+      "b6a1595161c98d02",
+      "defc4a31dcfae4be",
+      "3d16b0768d24bdb0",
+      "3f9dce81ea9eadae",
+      "844eb1067497aad9",
+      "86503a38ff3828a5"
+    ],
+    "repo": [
+      "4d00409c33c89518",
+      "b3e2e463e3f262c3",
+      "a89a06d4a1fc0cdc",
+      "31b0ca330bad3bc7",
+      "179391c36f225ae4",
+      "be7cc45f2595aa36",
+      "092c9d192b3ce9ed",
+      "174d15656c2d3c82",
+      "838dd5a35c07c087",
+      "bb8725e5e0744004"
+    ],
+    "skill": [
+      "92705331275526a8",
+      "8898dc1fb352feb7",
+      "dbd5adafc4073948",
+      "fa4361846156ed46",
+      "10ba719313a0c835",
+      "e331123fcba6ff57",
+      "f7cfdfd7bcc39abd",
+      "909786c7698d64c2",
+      "db09b457282c5683",
+      "01e478ba125afa0c"
+    ]
+  },
+  "top_hn": [
+    "652acac1e2d4777d",
+    "7fb0de94be49b41b",
+    "56a49036109c7ae4",
+    "d026d5f2b16fe363",
+    "dbac23fc743de97b",
+    "76ae0a6247fe05a8",
+    "8f12ca9df6ca5059",
+    "deb777950b124e45",
+    "1dbe473a80561a27",
+    "4df21df891e249af"
+  ],
+  "top_papers": [
+    "f7e09e7efffca1d4",
+    "a606fa3835d02db5",
+    "b682e679cb2c4832",
+    "b5dc77f0ea743a5e",
+    "06d65145c251eccd",
+    "478721b0edcbef4f",
+    "782a669d6b32df73",
+    "77bb50393ff1b5bc",
+    "8cedc7ed0d0ec396",
+    "95301c1b13f87f9f"
+  ]
 }
