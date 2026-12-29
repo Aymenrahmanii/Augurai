@@ -32,6 +32,10 @@
     "text": "A remote MCP API for GitHub trending repos, Hugging Face trending models and arXiv paper search."
   },
   {
+    "id": "01a86b8b7c2b2230",
+    "text": "TerraWeld reconstructs persistent 3D Gaussian scenes from sparse generated panoramas, starting with a geometric scaffold, to keep structure and texture at novel viewpoints."
+  },
+  {
     "id": "01e478ba125afa0c",
     "text": "An agent skill that researches a topic across Reddit, X, YouTube, HN, Polymarket and the web, then writes a grounded summary."
   },
@@ -174,6 +178,10 @@
   {
     "id": "0b6ea5fa9098b228",
     "text": "A converter that turns PDF, Office, HWP/HWPX, OpenDocument, RTF, EPUB, HTML, email and image files into Markdown for LLM use."
+  },
+  {
+    "id": "0ba5f2cd0df14e13",
+    "text": "LLaDA3.0-Live is an open-source full-duplex speech-to-speech model with a streaming audio encoder, a 7.9B mixture-of-experts Thinker (1.3B active) and a streaming audio decoder. It targets real-time listening, speaking and delegating."
   },
   {
     "id": "0bce0caa71f5f558",
@@ -404,6 +412,10 @@
     "text": "A release of the datasette-sparklines plugin, the one built in the Day 25 Datasette Advent video."
   },
   {
+    "id": "1d93bef3fb54dc51",
+    "text": "Hacker News thread titled \"Time to DeClaude\"; no body text was captured, so the content is unknown."
+  },
+  {
     "id": "1dbe473a80561a27",
     "text": "A Hacker News 'Tell HN' thread titled 'Claude is stopping my everything'; the input has no body text, so the specific complaint is unknown."
   },
@@ -426,6 +438,10 @@
   {
     "id": "2018b9ac7cd98319",
     "text": "Targets the slowness of iterative denoising in flow-based robot policies by scaling test-time computation within a single forward pass instead of cutting computation."
+  },
+  {
+    "id": "209768ef4852f330",
+    "text": "NumericBridge addresses numerical discrepancies in predictions and parameter updates when moving LLMs between GPU and NPU stacks, to make them easier to reproduce and diagnose."
   },
   {
     "id": "209c14c97a9d3695",
@@ -508,6 +524,10 @@
     "text": "Datasette 1.0a47 shows incoming many-to-one rows on the table page and lets columns be reordered, including by drag on desktop. The order is stored in the URL and localStorage, and related-row labels can use a template such as {first_name} {last_name}, settable through the UI."
   },
   {
+    "id": "28fa43ff1726160f",
+    "text": "Post by swyx titled \"High Value Games\"; the feed text only says it was written at a short 2026 writing retreat, so the argument itself is not available here."
+  },
+  {
     "id": "28fe84edd3ad00ff",
     "text": "Captivation Agency's MCP server exposes the agency's services, work, FAQs and contact details."
   },
@@ -538,6 +558,10 @@
   {
     "id": "2bb19579012c28c6",
     "text": "Activity note: the datasette/dblayer repository was open-sourced."
+  },
+  {
+    "id": "2bb69423a4d0943c",
+    "text": "Proposes a shared predictive model for multi-robot manipulation, aiming to give each robot's local controller global coordination context without a fully centralized policy."
   },
   {
     "id": "2bc4f3e014584764",
@@ -948,6 +972,10 @@
     "text": "A quoted joke about the tangled ownership and naming history behind \"Grok Build\", which was previously Cursor. It has no technical content."
   },
   {
+    "id": "52344c0105d99d4d",
+    "text": "MCP server that reports which drug companies specialist biotech funds hold, bought and sold, based on Form 13F filings."
+  },
+  {
     "id": "52443391a5df4c48",
     "text": "Simon Willison released a new version of datasette-secrets on GitHub, matching the 0.3a1 release notes."
   },
@@ -1236,6 +1264,10 @@
     "text": "Datasette gets an 'extract columns' UI that refactors a denormalized table by moving one or more columns into a separate foreign-key table. It is built on the sqlite-utils extract mechanism and is merged but not yet released in an alpha."
   },
   {
+    "id": "6dadebc6b1ed8f2d",
+    "text": "A lightweight plugin framework for the Claude Code desktop client, which the README says includes anti-detection plugins."
+  },
+  {
     "id": "6e19181ac9644dd4",
     "text": "DocSEAM adds bidirectional cross-page encoding to multi-page document vision-language models, which usually encode each page independently."
   },
@@ -1314,6 +1346,10 @@
   {
     "id": "77afa62e45992332",
     "text": "Simon Willison open-sourced a repository called simonw/zero-likes. The feed gives no description."
+  },
+  {
+    "id": "77bb50393ff1b5bc",
+    "text": "SteerGen steers LLM agents to follow domain policies across multiple tool calls, aiming to show the agent a way forward rather than only flagging errors."
   },
   {
     "id": "77e0a0e89a0e9524",
@@ -1526,6 +1562,10 @@
   {
     "id": "868c7bbeaaabca31",
     "text": "AnyFlow 2.0 is a distillation method for few-step video diffusion models. It targets the loss of diversity seen in the earlier AnyFlow joint trajectory and distribution distillation."
+  },
+  {
+    "id": "86eab1bc0a905dc0",
+    "text": "MCP server listing biotechs seeking a licensing partner or buyer, with the drug, its phase and the company's own wording."
   },
   {
     "id": "8753a3875386d64c",
@@ -1772,6 +1812,10 @@
     "text": "OpenAI and Anthropic researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased models. The statement says the weaknesses do not affect NIST's post-quantum standards and are not an immediate threat, and it supports a faster move to post-qu"
   },
   {
+    "id": "9f230c8fe7528452",
+    "text": "Basil 1B is a one-billion-parameter block diffusion language model trained from scratch for math, code and science reasoning. It used about 89B tokens and 1,500 H200 GPU-hours on a single node."
+  },
+  {
     "id": "9f36cf31ef72a682",
     "text": "A Hacker News thread about blocking Anthropic's crawler traffic from websites. The input has only the title, with no further detail."
   },
@@ -1898,6 +1942,10 @@
   {
     "id": "a8957376c9b4a00f",
     "text": "HKUDS/Game-Anything, a repository described as 'Play Games. Learn Anything'. It is among today's rising repos."
+  },
+  {
+    "id": "a89a06d4a1fc0cdc",
+    "text": "Self-hosted, multi-tenant knowledge-graph app that extracts entities and relations from PDF, Word and web pages. It combines Neo4j and Milvus for hybrid search and document Q&A with source citations, and includes an MCP server."
   },
   {
     "id": "a9c70316e86a1bd3",
@@ -2208,6 +2256,10 @@
     "text": "MCP server for finding remote virtual assistants and real estate specialists and posting a job for free."
   },
   {
+    "id": "d026d5f2b16fe363",
+    "text": "Hacker News thread titled \"I'm Exhausted\"; no body text was captured, so the content is unknown."
+  },
+  {
     "id": "d04c84351c593dea",
     "text": "LiveGeneBench evaluates autonomous AI agents on prospective human genetic discovery, from associations to causal genes, variants and mechanisms."
   },
@@ -2270,6 +2322,10 @@
   {
     "id": "da293a3ba3da8d47",
     "text": "HTML-native design skill (version 3.4) for Claude Code, Codex, Cursor and other agents. Produces web pages, app prototypes, slides and infographics, offering six candidate directions and a 92-style library."
+  },
+  {
+    "id": "da38505890940ee3",
+    "text": "MCP server listing company drug trials that are about to start or running late, by country and disease, aimed at trial sites and suppliers."
   },
   {
     "id": "dacc3273423df6fd",
@@ -2466,6 +2522,10 @@
   {
     "id": "eb40edb5ed8830b7",
     "text": "Breaks a video down shot by shot, saying whether each shot was filmed, AI-generated or coded, and how to remake it. Output uses the open VIDEO.md format."
+  },
+  {
+    "id": "eb48fd4e52c914be",
+    "text": "MCP server for the Ocean Anti-Cheat service: look up scanned players, read risk scores, create and read PC scan pins, and manage webhooks."
   },
   {
     "id": "eb4d2df7b7187bdc",
