@@ -9,16 +9,30 @@
       "category": "speed",
       "change": "left",
       "model_id": "nemotron-3-5-super-vl"
+    },
+    {
+      "category": "speed",
+      "change": "left",
+      "model_id": "muse-ember"
+    },
+    {
+      "category": "speed",
+      "change": "entered",
+      "model_id": "muse-ember-xhigh"
     }
   ],
-  "day": "2026-12-28",
+  "day": "2026-12-29",
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
   "new_models": [
     "deepseek-v4-1-flash-0910-non-reasoning",
     "deepseek-v4-1-flash-low",
-    "loyal-puli-1-5-30b"
+    "loyal-puli-1-5-30b",
+    "kimi-k3-2-flash-high",
+    "kimi-k3-2-flash-low",
+    "kimi-k3-2-flash-medium",
+    "kimi-k3-2-flash-xhigh"
   ],
   "people_work": [
     {
@@ -86,6 +100,102 @@
       "published": "2026-12-27T08:21:32Z",
       "title": "Active in Skynettheone/blood-native",
       "url": "https://github.com/Skynettheone/blood-native"
+    },
+    {
+      "person_id": "swyx",
+      "published": "2026-12-29T03:39:20Z",
+      "title": "High Value Games",
+      "url": "https://swyx.io/games"
+    },
+    {
+      "person_id": "alchaincyf",
+      "published": "2026-12-28T23:45:21Z",
+      "title": "Released alchaincyf/huashu-hardware",
+      "url": "https://github.com/alchaincyf/huashu-hardware"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-28T23:34:12Z",
+      "title": "Active in mvanhorn/generative-ai-use-cases",
+      "url": "https://github.com/mvanhorn/generative-ai-use-cases"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-28T23:32:41Z",
+      "title": "Active in mvanhorn/ardia",
+      "url": "https://github.com/mvanhorn/ardia"
+    },
+    {
+      "person_id": "gary23w",
+      "published": "2026-12-28T23:30:49Z",
+      "title": "Active in gary23w/homebrew-sentinels",
+      "url": "https://github.com/gary23w/homebrew-sentinels"
+    },
+    {
+      "person_id": "thom-heinrich",
+      "published": "2026-12-28T23:18:40Z",
+      "title": "Active in thedaviddias/llms-txt-hub",
+      "url": "https://github.com/thedaviddias/llms-txt-hub"
+    },
+    {
+      "person_id": "Sudhendra",
+      "published": "2026-12-28T23:13:44Z",
+      "title": "Active in Sudhendra/talklikeahuman",
+      "url": "https://github.com/Sudhendra/talklikeahuman"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-28T20:40:57Z",
+      "title": "Active in mvanhorn/projen",
+      "url": "https://github.com/mvanhorn/projen"
+    },
+    {
+      "person_id": "sickn33",
+      "published": "2026-12-28T17:54:34Z",
+      "title": "Active in HopLittleBunny/agentic-awesome-skills",
+      "url": "https://github.com/HopLittleBunny/agentic-awesome-skills"
+    },
+    {
+      "person_id": "sickn33",
+      "published": "2026-12-28T17:54:10Z",
+      "title": "Active in chaladshop/agentic-awesome-skills",
+      "url": "https://github.com/chaladshop/agentic-awesome-skills"
+    },
+    {
+      "person_id": "sickn33",
+      "published": "2026-12-28T17:54:05Z",
+      "title": "Active in guptaprakhariitr/agentic-awesome-skills",
+      "url": "https://github.com/guptaprakhariitr/agentic-awesome-skills"
+    },
+    {
+      "person_id": "cathrynlavery",
+      "published": "2026-12-28T17:31:34Z",
+      "title": "Active in tjddnjs124/diagram-design",
+      "url": "https://github.com/tjddnjs124/diagram-design"
+    },
+    {
+      "person_id": "boringmarketer",
+      "published": "2026-12-28T16:51:55Z",
+      "title": "Open-sourced boringmarketer/open-marketing-brain",
+      "url": "https://github.com/boringmarketer/open-marketing-brain"
+    },
+    {
+      "person_id": "sebastian-raschka",
+      "published": "2026-12-27T19:36:00Z",
+      "title": "Active in Lanqiao-Luca/LLMs-from-scratch",
+      "url": "https://github.com/Lanqiao-Luca/LLMs-from-scratch"
+    },
+    {
+      "person_id": "sebastian-raschka",
+      "published": "2026-12-27T19:00:25Z",
+      "title": "Active in Robotcell/LLMs-from-scratch",
+      "url": "https://github.com/Robotcell/LLMs-from-scratch"
+    },
+    {
+      "person_id": "wrong-nebula",
+      "published": "2026-12-25T04:57:07Z",
+      "title": "Open-sourced wrong-nebula/capslock",
+      "url": "https://github.com/wrong-nebula/capslock"
     }
   ],
   "promoted": [],
@@ -93,16 +203,17 @@
     "agent": [
       "e327d0bf7b2bd2db",
       "d8ce408c4034d65e",
-      "7a460b4f74778e08",
       "4b60ae4dfcc3129e",
+      "7a460b4f74778e08",
       "c56f677211129f0f",
-      "70886da8a2f9f723",
       "27dcee7b0d13c03e",
+      "70886da8a2f9f723",
       "fd14e5b0bd5fd067",
       "f814120de3b47d8f",
-      "4713c06b6ffb8bb7"
+      "414df96328283353"
     ],
     "mcp": [
+      "eb48fd4e52c914be",
       "0127477e0bd83a99",
       "3eb06852a0ca5769",
       "4f49877b4dd4c3a8",
@@ -111,20 +222,19 @@
       "defc4a31dcfae4be",
       "3d16b0768d24bdb0",
       "3f9dce81ea9eadae",
-      "844eb1067497aad9",
-      "86503a38ff3828a5"
+      "844eb1067497aad9"
     ],
     "repo": [
-      "4d00409c33c89518",
       "b3e2e463e3f262c3",
-      "a89a06d4a1fc0cdc",
+      "4d00409c33c89518",
       "31b0ca330bad3bc7",
+      "a89a06d4a1fc0cdc",
       "179391c36f225ae4",
-      "be7cc45f2595aa36",
       "092c9d192b3ce9ed",
       "174d15656c2d3c82",
-      "838dd5a35c07c087",
-      "bb8725e5e0744004"
+      "6dadebc6b1ed8f2d",
+      "be7cc45f2595aa36",
+      "838dd5a35c07c087"
     ],
     "skill": [
       "92705331275526a8",
@@ -132,35 +242,35 @@
       "dbd5adafc4073948",
       "fa4361846156ed46",
       "10ba719313a0c835",
-      "e331123fcba6ff57",
       "f7cfdfd7bcc39abd",
-      "909786c7698d64c2",
+      "e331123fcba6ff57",
       "db09b457282c5683",
-      "01e478ba125afa0c"
+      "01e478ba125afa0c",
+      "c9baa337d843cc05"
     ]
   },
   "top_hn": [
-    "652acac1e2d4777d",
     "7fb0de94be49b41b",
+    "652acac1e2d4777d",
     "56a49036109c7ae4",
     "d026d5f2b16fe363",
-    "dbac23fc743de97b",
     "76ae0a6247fe05a8",
     "8f12ca9df6ca5059",
     "deb777950b124e45",
     "1dbe473a80561a27",
-    "4df21df891e249af"
+    "4df21df891e249af",
+    "1d93bef3fb54dc51"
   ],
   "top_papers": [
     "f7e09e7efffca1d4",
     "a606fa3835d02db5",
     "b682e679cb2c4832",
     "b5dc77f0ea743a5e",
-    "06d65145c251eccd",
     "478721b0edcbef4f",
     "782a669d6b32df73",
     "77bb50393ff1b5bc",
-    "8cedc7ed0d0ec396",
-    "95301c1b13f87f9f"
+    "209768ef4852f330",
+    "95301c1b13f87f9f",
+    "c37c2358a8af06ba"
   ]
 }
