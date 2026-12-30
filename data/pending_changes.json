@@ -11,7 +11,7 @@
       "model_id": "reflection-beam"
     }
   ],
-  "day": "2026-12-29",
+  "day": "2026-12-30",
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
@@ -114,21 +114,186 @@
       "published": "2026-12-28T09:13:07Z",
       "title": "Active in tamdt131005/owlr-ai",
       "url": "https://github.com/tamdt131005/owlr-ai"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-30T01:28:11Z",
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-30T01:19:23Z",
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/"
+    },
+    {
+      "person_id": "HyunSeob",
+      "published": "2026-12-29T23:47:15Z",
+      "title": "Active in HyunSeob/kakaotalk-ax",
+      "url": "https://github.com/HyunSeob/kakaotalk-ax"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-29T23:02:59Z",
+      "title": "Active in digimezzo/dopamine",
+      "url": "https://github.com/digimezzo/dopamine"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-29T20:24:35Z",
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+    },
+    {
+      "person_id": "harrison-chase",
+      "published": "2026-12-29T20:02:46Z",
+      "title": "Active in langchain-ai/deepagentsjs",
+      "url": "https://github.com/langchain-ai/deepagentsjs"
+    },
+    {
+      "person_id": "harrison-chase",
+      "published": "2026-12-29T20:02:44Z",
+      "title": "Active in langchain-ai/deepagents",
+      "url": "https://github.com/langchain-ai/deepagents"
+    },
+    {
+      "person_id": "harrison-chase",
+      "published": "2026-12-29T20:02:41Z",
+      "title": "Active in langchain-ai/langchainjs",
+      "url": "https://github.com/langchain-ai/langchainjs"
+    },
+    {
+      "person_id": "harrison-chase",
+      "published": "2026-12-29T20:02:41Z",
+      "title": "Active in langchain-ai/langchain",
+      "url": "https://github.com/langchain-ai/langchain"
+    },
+    {
+      "person_id": "shreya-shankar",
+      "published": "2026-12-29T19:31:03Z",
+      "title": "Active in fsdatalab/quail-sembench",
+      "url": "https://github.com/fsdatalab/quail-sembench"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-29T18:58:34Z",
+      "title": "Active in mvanhorn/vermin",
+      "url": "https://github.com/mvanhorn/vermin"
+    },
+    {
+      "person_id": "boris-cherny",
+      "published": "2026-12-29T18:48:57Z",
+      "title": "Active in bcherny/payload",
+      "url": "https://github.com/bcherny/payload"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-29T18:27:40Z",
+      "title": "Active in mvanhorn/agent-guide",
+      "url": "https://github.com/mvanhorn/agent-guide"
+    },
+    {
+      "person_id": "sebastian-raschka",
+      "published": "2026-12-29T17:14:03Z",
+      "title": "Active in rasidi3112/LLMs-from-scratch",
+      "url": "https://github.com/rasidi3112/LLMs-from-scratch"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2026-12-29T17:13:55Z",
+      "title": "Active in erkamyaman/fuse-rs",
+      "url": "https://github.com/erkamyaman/fuse-rs"
+    },
+    {
+      "person_id": "cathrynlavery",
+      "published": "2026-12-29T16:24:11Z",
+      "title": "Active in A-A-RON01/diagram-design",
+      "url": "https://github.com/A-A-RON01/diagram-design"
+    },
+    {
+      "person_id": "sickn33",
+      "published": "2026-12-29T16:22:29Z",
+      "title": "Active in jinhylu/agentic-awesome-skills",
+      "url": "https://github.com/jinhylu/agentic-awesome-skills"
+    },
+    {
+      "person_id": "sickn33",
+      "published": "2026-12-29T16:22:17Z",
+      "title": "Active in whereisdw/agentic-awesome-skills",
+      "url": "https://github.com/whereisdw/agentic-awesome-skills"
+    },
+    {
+      "person_id": "sickn33",
+      "published": "2026-12-29T16:22:12Z",
+      "title": "Active in deanle-wq/agentic-awesome-skills",
+      "url": "https://github.com/deanle-wq/agentic-awesome-skills"
+    },
+    {
+      "person_id": "sickn33",
+      "published": "2026-12-29T16:21:50Z",
+      "title": "Active in longint2/agentic-awesome-skills",
+      "url": "https://github.com/longint2/agentic-awesome-skills"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-29T10:11:07Z",
+      "title": "Active in MammothEngine/mammoth",
+      "url": "https://github.com/MammothEngine/mammoth"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-29T09:28:15Z",
+      "title": "Active in mr-mihu/phonebox",
+      "url": "https://github.com/mr-mihu/phonebox"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-29T09:14:29Z",
+      "title": "Active in aktastarik/phonebox",
+      "url": "https://github.com/aktastarik/phonebox"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-29T09:10:49Z",
+      "title": "Active in mvanhorn/Zappa",
+      "url": "https://github.com/mvanhorn/Zappa"
+    },
+    {
+      "person_id": "lymvista",
+      "published": "2026-12-29T08:58:51Z",
+      "title": "Active in tryu-ai/DeskDive",
+      "url": "https://github.com/tryu-ai/DeskDive"
+    },
+    {
+      "person_id": "sickn33",
+      "published": "2026-12-28T17:54:16Z",
+      "title": "Active in Luca-Blight/agentic-awesome-skills",
+      "url": "https://github.com/Luca-Blight/agentic-awesome-skills"
+    },
+    {
+      "person_id": "tt-a1i",
+      "published": "2026-12-28T14:20:24Z",
+      "title": "Active in tt-a1i/opencode-cli-bridge",
+      "url": "https://github.com/tt-a1i/opencode-cli-bridge"
     }
   ],
-  "promoted": [],
+  "promoted": [
+    "KrisWuli006",
+    "TargetZero1"
+  ],
   "rising": {
     "agent": [
       "d8ce408c4034d65e",
       "e327d0bf7b2bd2db",
       "4b60ae4dfcc3129e",
-      "7a460b4f74778e08",
       "c56f677211129f0f",
+      "7a460b4f74778e08",
       "27dcee7b0d13c03e",
-      "70886da8a2f9f723",
       "fd14e5b0bd5fd067",
-      "f814120de3b47d8f",
-      "414df96328283353"
+      "70886da8a2f9f723",
+      "414df96328283353",
+      "0aca797c23186760"
     ],
     "mcp": [
       "52344c0105d99d4d",
@@ -143,16 +308,16 @@
       "b6a1595161c98d02"
     ],
     "repo": [
-      "b3e2e463e3f262c3",
       "4d00409c33c89518",
+      "b3e2e463e3f262c3",
       "6dadebc6b1ed8f2d",
-      "31b0ca330bad3bc7",
-      "179391c36f225ae4",
-      "a89a06d4a1fc0cdc",
       "092c9d192b3ce9ed",
+      "a89a06d4a1fc0cdc",
+      "179391c36f225ae4",
+      "838dd5a35c07c087",
       "174d15656c2d3c82",
-      "be7cc45f2595aa36",
-      "68970ae39ee2ee0c"
+      "bb8725e5e0744004",
+      "be7cc45f2595aa36"
     ],
     "skill": [
       "92705331275526a8",
@@ -180,15 +345,15 @@
     "4df21df891e249af"
   ],
   "top_papers": [
-    "b682e679cb2c4832",
-    "b5dc77f0ea743a5e",
     "0ba5f2cd0df14e13",
-    "782a669d6b32df73",
     "2bb69423a4d0943c",
+    "782a669d6b32df73",
     "01a86b8b7c2b2230",
     "4c6b7965a9a39fd3",
+    "ede2ad898bcf08e9",
     "209768ef4852f330",
+    "346063117cabbbb4",
     "9f230c8fe7528452",
-    "ede2ad898bcf08e9"
+    "c37c2358a8af06ba"
   ]
 }
