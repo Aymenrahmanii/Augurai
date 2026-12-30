@@ -492,6 +492,10 @@
     "text": "First alpha of a Datasette Agent plugin that executes agent code in a Fly Sprites 2.0 sandbox."
   },
   {
+    "id": "26fc2914e417a2ad",
+    "text": "HyperCLOVA X OMNI is a multimodal agent model that takes text, images, video and audio and replies with text and tool calls. It is evaluated on K-OnlineWebArena, an internal benchmark of 692 web-agent tasks."
+  },
+  {
     "id": "274d9af97cd7da89",
     "text": "PyRUA-Coder 1.0 is a robot-use agent that uses code-based rather than text-based action representation, aiming to combine real-time execution with open-world generalization."
   },
@@ -606,6 +610,10 @@
   {
     "id": "302755d56c3e0872",
     "text": "Recent activity in alchaincyf/nuwa-skill; no further detail was provided."
+  },
+  {
+    "id": "313d702f69ec5e0a",
+    "text": "CodeWorld-Bench evaluates code-to-video pipelines end to end, from a coding agent writing a scene program to video synthesis."
   },
   {
     "id": "3141be786030722e",
@@ -778,6 +786,10 @@
   {
     "id": "3f9dce81ea9eadae",
     "text": "An MCP server for startup research: grades, funding, jobs, pay, leaders and outlook, aimed at job seekers and investors."
+  },
+  {
+    "id": "3fc564507c07048e",
+    "text": "claymation is a stop-motion clay kit for three.js that turns drawings into clay animation. It ships with a skill for coding agents."
   },
   {
     "id": "3fd180609c9e4b0e",
@@ -1268,6 +1280,10 @@
     "text": "A lightweight plugin framework for the Claude Code desktop client, which the README says includes anti-detection plugins."
   },
   {
+    "id": "6dcb883e8d2b7d81",
+    "text": "Simon reviews his Datasette advent calendar: 25 short feature videos in December, 22 by him and 3 by Alex Garcia. He says the daily cadence got him to a usable edited video in about half an hour per five minutes of content."
+  },
+  {
     "id": "6e19181ac9644dd4",
     "text": "DocSEAM adds bidirectional cross-page encoding to multi-page document vision-language models, which usually encode each page independently."
   },
@@ -1430,6 +1446,10 @@
   {
     "id": "7e8121007e2aef5a",
     "text": "BOXBOX is a recursive harness self-improvement method for long-running optimisation tasks with open-ended goals. It does not rely on reference answers."
+  },
+  {
+    "id": "7edd8bf96fbe624d",
+    "text": "An MCP server that calculates an AI agency client's monthly AI cost, profit and margin. It needs no sign-in and stores nothing."
   },
   {
     "id": "7f110cc7af109fd6",
@@ -1996,6 +2016,10 @@
     "text": "An MCP server for restaurant management covering menus, orders, tables, staff, inventory and accounting."
   },
   {
+    "id": "b040620bf0b0a4a6",
+    "text": "Simon quotes Amos Wenger, who says he enjoyed hand-writing code in his twenties but now feels a new level of agency. He says he never wanted to be an artisanal coder; he wanted to be an inventor."
+  },
+  {
     "id": "b086318dbacd470d",
     "text": "Self-hosted engine for teams and their agents, described as multi-harness and multi-agent."
   },
@@ -2056,6 +2080,10 @@
     "text": "Simon Willison released datasette-agent-sandbox, a new Datasette agent sandbox package on GitHub. The feed gives no further detail."
   },
   {
+    "id": "b551984253640fb8",
+    "text": "An MCP server for comparing LLM API costs, finding models by budget, and tracking historical prices and AI cost indexes."
+  },
+  {
     "id": "b5dc77f0ea743a5e",
     "text": "A paper on the Muon optimizer observing that weight norms keep growing while update norms stay constant, so each update moves weights by a shrinking fraction. It proposes an explicit angle schedule in place of implicit step decay."
   },
@@ -2090,6 +2118,10 @@
   {
     "id": "b8be518994297899",
     "text": "Open-source post-training stack for developers to train, evaluate and ship task-specific models."
+  },
+  {
+    "id": "b8db6d47e4c34d90",
+    "text": "Tests whether coding agents can improve a model by editing its weights directly, without gradients. Improving reasoning was hard: fixing a repetition bug explained much of a previously reported MATH-500 gain, while controlling reply format worked better."
   },
   {
     "id": "b90ad8bc4b0d738b",
@@ -2176,6 +2208,10 @@
     "text": "Turns text into vertical 9:16 MP4 video in 100+ styles, with an AI writing each scene as HTML/SVG/WebGL, plus music and English or Vietnamese voice. Exposes MCP, CLI and REST interfaces."
   },
   {
+    "id": "c50bcc75fb50b35a",
+    "text": "Ruler-SI proposes noise-calibrated, adaptive validation for self-improving agents. It aims to separate real improvements from random evaluation fluctuations instead of using fixed acceptance criteria or budgets."
+  },
+  {
     "id": "c56f677211129f0f",
     "text": "pingdotgg/t3os is described by its authors as an OS for agents, and they label it sloppy, early alpha and to be used with care."
   },
@@ -2234,6 +2270,10 @@
   {
     "id": "ccb9331ad40681b7",
     "text": "Argues computer-use agents lack real-time awareness of screens that change on their own, and proposes proactive perception for them."
+  },
+  {
+    "id": "ce10367e45a9037e",
+    "text": "gflow4ai is a free, open-source Windows studio. It lets MCP or REST agents (Claude, ChatGPT, Cursor and others) create images and videos through your own Google Flow accounts."
   },
   {
     "id": "cf71a125cc26a7a2",
@@ -2714,6 +2754,10 @@
   {
     "id": "fc105bbed308ce37",
     "text": "Recent activity in the Leonxlnx/cinetic repository; no description was given."
+  },
+  {
+    "id": "fc18f52bc97fb6ff",
+    "text": "Simon Willison used OpenAI's Skydive to voice-control Bambu Studio on a Mac. He described a simple 3D object aloud, and it was modeled and sent to the printer."
   },
   {
     "id": "fcc3dce3b49a33cd",
