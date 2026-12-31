@@ -1,6 +1,6 @@
 {
   "benchmark_moves": [],
-  "day": "2026-12-30",
+  "day": "2026-12-31",
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
@@ -117,57 +117,155 @@
       "published": "2026-12-29T15:57:10Z",
       "title": "Active in ersinkoc/OneTool",
       "url": "https://github.com/ersinkoc/OneTool"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-31T01:51:05Z",
+      "title": "Active in opensandbox-group/OpenSandbox",
+      "url": "https://github.com/opensandbox-group/OpenSandbox"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-31T01:44:06Z",
+      "title": "Active in jaywcjlove/awesome-swift-macos-apps",
+      "url": "https://github.com/jaywcjlove/awesome-swift-macos-apps"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-31T01:10:10Z",
+      "title": "Active in ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui"
+    },
+    {
+      "person_id": "jesse-vincent",
+      "published": "2026-12-31T00:41:22Z",
+      "title": "Active in Free-Ink/freeink-sdk",
+      "url": "https://github.com/Free-Ink/freeink-sdk"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-30T19:30:54Z",
+      "title": "Active in mvanhorn/svg-to-compose",
+      "url": "https://github.com/mvanhorn/svg-to-compose"
+    },
+    {
+      "person_id": "DeadInternetStudios",
+      "published": "2026-12-30T17:56:32Z",
+      "title": "Released DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels"
+    },
+    {
+      "person_id": "boris-cherny",
+      "published": "2026-12-30T17:11:48Z",
+      "title": "Active in bcherny/lightningcss",
+      "url": "https://github.com/bcherny/lightningcss"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-30T16:17:25Z",
+      "title": "Active in ersinkoc/RustBar",
+      "url": "https://github.com/ersinkoc/RustBar"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-30T15:52:00Z",
+      "title": "Active in ersinkoc/remnant",
+      "url": "https://github.com/ersinkoc/remnant"
+    },
+    {
+      "person_id": "TargetZero1",
+      "published": "2026-12-30T10:05:06Z",
+      "title": "Active in TargetZero1/TargetZero1",
+      "url": "https://github.com/TargetZero1/TargetZero1"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-30T08:01:12Z",
+      "title": "Active in mvanhorn/cynative",
+      "url": "https://github.com/mvanhorn/cynative"
+    },
+    {
+      "person_id": "tt-a1i",
+      "published": "2026-12-30T03:44:59Z",
+      "title": "Active in tt-a1i/pickup",
+      "url": "https://github.com/tt-a1i/pickup"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-30T01:05:40Z",
+      "title": "Active in cobaltdb/cobaltdb",
+      "url": "https://github.com/cobaltdb/cobaltdb"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-30T00:48:10Z",
+      "title": "Active in ownpilot/OwnPilot",
+      "url": "https://github.com/ownpilot/OwnPilot"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-30T00:09:06Z",
+      "title": "Active in ersinkoc/surn",
+      "url": "https://github.com/ersinkoc/surn"
+    },
+    {
+      "person_id": "simon-willison",
+      "published": "2026-12-29T20:03:44Z",
+      "title": "Active in simonw/skills",
+      "url": "https://github.com/simonw/skills"
     }
   ],
-  "promoted": [],
+  "promoted": [
+    "Joker-x-dev"
+  ],
   "rising": {
     "agent": [
-      "d8ce408c4034d65e",
       "e327d0bf7b2bd2db",
+      "d8ce408c4034d65e",
       "4b60ae4dfcc3129e",
       "c56f677211129f0f",
       "7a460b4f74778e08",
+      "767b1c1399ed9b69",
       "27dcee7b0d13c03e",
-      "70886da8a2f9f723",
       "fd14e5b0bd5fd067",
-      "414df96328283353",
-      "ce10367e45a9037e"
+      "f814120de3b47d8f",
+      "70886da8a2f9f723"
     ],
     "mcp": [
+      "a396c17d52909161",
+      "b759f0d5f6fdb26d",
+      "ed3521562f6e809b",
       "b551984253640fb8",
       "52344c0105d99d4d",
       "7edd8bf96fbe624d",
       "86eab1bc0a905dc0",
       "da38505890940ee3",
       "eb48fd4e52c914be",
-      "0127477e0bd83a99",
-      "3eb06852a0ca5769",
-      "4f49877b4dd4c3a8",
-      "78e4f319a48f2a98"
+      "0127477e0bd83a99"
     ],
     "repo": [
       "4d00409c33c89518",
       "b3e2e463e3f262c3",
       "6dadebc6b1ed8f2d",
       "092c9d192b3ce9ed",
-      "3fc564507c07048e",
       "179391c36f225ae4",
       "a89a06d4a1fc0cdc",
       "838dd5a35c07c087",
-      "174d15656c2d3c82",
-      "bb8725e5e0744004"
+      "3fc564507c07048e",
+      "bb8725e5e0744004",
+      "34d40a7d42d25467"
     ],
     "skill": [
       "92705331275526a8",
       "8898dc1fb352feb7",
-      "dbd5adafc4073948",
       "fa4361846156ed46",
+      "dbd5adafc4073948",
       "e331123fcba6ff57",
       "10ba719313a0c835",
-      "db09b457282c5683",
       "c9baa337d843cc05",
-      "f7cfdfd7bcc39abd",
-      "01e478ba125afa0c"
+      "db09b457282c5683",
+      "01e478ba125afa0c",
+      "6afa9a1d6353a81d"
     ]
   },
   "top_hn": [
@@ -176,21 +274,21 @@
     "d026d5f2b16fe363",
     "56a49036109c7ae4",
     "1d93bef3fb54dc51",
-    "76ae0a6247fe05a8",
     "8f12ca9df6ca5059",
     "deb777950b124e45",
     "1dbe473a80561a27",
-    "4df21df891e249af"
+    "4df21df891e249af",
+    "afe364289ea8e68d"
   ],
   "top_papers": [
+    "96151579d0311158",
     "cc6504d04dd53382",
     "b8db6d47e4c34d90",
-    "96151579d0311158",
     "c50bcc75fb50b35a",
     "26fc2914e417a2ad",
     "30971d49f5af8674",
     "313d702f69ec5e0a",
-    "346063117cabbbb4",
+    "0cdec6ff70c4c91c",
     "37ed2f2bd6b6ede2",
     "4959001a79a50c7a"
   ]
