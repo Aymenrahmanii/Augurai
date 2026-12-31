@@ -4,10 +4,180 @@
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
-  "new_models": [],
-  "people_work": [],
+  "new_models": [
+    "agnes-3-1-flash"
+  ],
+  "people_work": [
+    {
+      "person_id": "boris-cherny",
+      "published": "2026-12-31T17:18:54Z",
+      "title": "Active in gajus/eslint-plugin-jsdoc",
+      "url": "https://github.com/gajus/eslint-plugin-jsdoc"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-31T16:35:54Z",
+      "title": "Active in bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-31T16:05:57Z",
+      "title": "Released NothingDNS/NothingDNS",
+      "url": "https://github.com/NothingDNS/NothingDNS"
+    },
+    {
+      "person_id": "tt-a1i",
+      "published": "2026-12-31T15:37:24Z",
+      "title": "Active in mcpHQ/awesome-mcp-servers",
+      "url": "https://github.com/mcpHQ/awesome-mcp-servers"
+    },
+    {
+      "person_id": "tt-a1i",
+      "published": "2026-12-31T15:37:17Z",
+      "title": "Active in glincker/awesome-selfhosted-ai",
+      "url": "https://github.com/glincker/awesome-selfhosted-ai"
+    },
+    {
+      "person_id": "tt-a1i",
+      "published": "2026-12-31T15:37:12Z",
+      "title": "Active in Dominic789654/awesome-deepseek-harness",
+      "url": "https://github.com/Dominic789654/awesome-deepseek-harness"
+    },
+    {
+      "person_id": "tt-a1i",
+      "published": "2026-12-31T15:37:07Z",
+      "title": "Active in YSGStudyHards/Awesome-Tools",
+      "url": "https://github.com/YSGStudyHards/Awesome-Tools"
+    },
+    {
+      "person_id": "tt-a1i",
+      "published": "2026-12-31T15:36:54Z",
+      "title": "Active in mahseema/awesome-ai-tools",
+      "url": "https://github.com/mahseema/awesome-ai-tools"
+    },
+    {
+      "person_id": "geoffrey-huntley",
+      "published": "2026-12-31T13:54:38Z",
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "url": "https://ghuntley.com/quine/"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2026-12-31T02:20:05Z",
+      "title": "Active in mvanhorn/thumb-key",
+      "url": "https://github.com/mvanhorn/thumb-key"
+    },
+    {
+      "person_id": "cathrynlavery",
+      "published": "2026-12-30T21:03:43Z",
+      "title": "Active in spidervirus/diagram-design",
+      "url": "https://github.com/spidervirus/diagram-design"
+    },
+    {
+      "person_id": "alesha-pro",
+      "published": "2026-12-30T20:26:06Z",
+      "title": "Active in alesha-pro/tinyasr-server",
+      "url": "https://github.com/alesha-pro/tinyasr-server"
+    },
+    {
+      "person_id": "cathrynlavery",
+      "published": "2026-12-30T20:11:53Z",
+      "title": "Active in tanerumit/diagram-design",
+      "url": "https://github.com/tanerumit/diagram-design"
+    },
+    {
+      "person_id": "cathrynlavery",
+      "published": "2026-12-30T20:05:29Z",
+      "title": "Active in umer-2k1/diagram-design",
+      "url": "https://github.com/umer-2k1/diagram-design"
+    },
+    {
+      "person_id": "cathrynlavery",
+      "published": "2026-12-30T20:02:19Z",
+      "title": "Active in thomas-chauchefoin-tob/diagram-design",
+      "url": "https://github.com/thomas-chauchefoin-tob/diagram-design"
+    },
+    {
+      "person_id": "HyunSeob",
+      "published": "2026-12-30T05:11:56Z",
+      "title": "Active in HyunSeob/skills",
+      "url": "https://github.com/HyunSeob/skills"
+    }
+  ],
   "promoted": [],
-  "rising": {},
-  "top_hn": [],
-  "top_papers": []
+  "rising": {
+    "agent": [
+      "e327d0bf7b2bd2db",
+      "d8ce408c4034d65e",
+      "4b60ae4dfcc3129e",
+      "767b1c1399ed9b69",
+      "c56f677211129f0f",
+      "27dcee7b0d13c03e",
+      "7a460b4f74778e08",
+      "f814120de3b47d8f",
+      "fd14e5b0bd5fd067",
+      "70886da8a2f9f723"
+    ],
+    "mcp": [
+      "28e2352bf48e7169",
+      "a396c17d52909161",
+      "b759f0d5f6fdb26d",
+      "ed3521562f6e809b",
+      "b551984253640fb8",
+      "52344c0105d99d4d",
+      "7edd8bf96fbe624d",
+      "86eab1bc0a905dc0",
+      "da38505890940ee3",
+      "eb48fd4e52c914be"
+    ],
+    "repo": [
+      "4d00409c33c89518",
+      "b3e2e463e3f262c3",
+      "6dadebc6b1ed8f2d",
+      "092c9d192b3ce9ed",
+      "179391c36f225ae4",
+      "838dd5a35c07c087",
+      "a89a06d4a1fc0cdc",
+      "3fc564507c07048e",
+      "bb8725e5e0744004",
+      "610d013faca35e0f"
+    ],
+    "skill": [
+      "92705331275526a8",
+      "8898dc1fb352feb7",
+      "fa4361846156ed46",
+      "dbd5adafc4073948",
+      "e331123fcba6ff57",
+      "c9baa337d843cc05",
+      "10ba719313a0c835",
+      "db09b457282c5683",
+      "6afa9a1d6353a81d",
+      "01e478ba125afa0c"
+    ]
+  },
+  "top_hn": [
+    "7fb0de94be49b41b",
+    "d026d5f2b16fe363",
+    "56a49036109c7ae4",
+    "1d93bef3fb54dc51",
+    "8f12ca9df6ca5059",
+    "deb777950b124e45",
+    "1dbe473a80561a27",
+    "4df21df891e249af",
+    "afe364289ea8e68d",
+    "6becb63f779235cf"
+  ],
+  "top_papers": [
+    "b44df0c948bff0e6",
+    "6bde4231d7221420",
+    "47d22b96f320e3f5",
+    "5b5d2259cbabee17",
+    "bc28f0d12d730ba5",
+    "1bfc30435a7aaf70",
+    "6721465e5ec53b1a",
+    "5e2258e26d057240",
+    "80aa29dd13a8d795",
+    "133a153f958d88b4"
+  ]
 }
