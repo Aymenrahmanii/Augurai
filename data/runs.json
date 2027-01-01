@@ -3300,5 +3300,31 @@
       "jobs-adzuna"
     ],
     "started": "2027-01-01T13:08:50.610067Z"
+  },
+  {
+    "briefing_written": false,
+    "enrichment": "skipped",
+    "enrichment_note": null,
+    "id": "2027-01-01T17:51:30.916419+00:00",
+    "mode": "refresh",
+    "sources_failed": [],
+    "sources_ok": [
+      "openrouter",
+      "huggingface-models",
+      "artificial-analysis",
+      "github-repos",
+      "github-skills",
+      "mcp-registry",
+      "hackernews",
+      "feeds",
+      "hf-papers",
+      "github-people",
+      "jobs-hn",
+      "jobs-remoteok"
+    ],
+    "sources_skipped": [
+      "jobs-adzuna"
+    ],
+    "started": "2027-01-01T17:51:30.916419Z"
   }
 ]

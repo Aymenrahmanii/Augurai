@@ -4,10 +4,162 @@
   "demoted": [],
   "failing_sources": [],
   "first_run": false,
-  "new_models": [],
-  "people_work": [],
+  "new_models": [
+    "ajax-9b"
+  ],
+  "people_work": [
+    {
+      "person_id": "mvanhorn",
+      "published": "2027-01-01T17:17:25Z",
+      "title": "Active in opensearch-project/security",
+      "url": "https://github.com/opensearch-project/security"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2027-01-01T15:09:42Z",
+      "title": "Active in erkamyaman/rustify",
+      "url": "https://github.com/erkamyaman/rustify"
+    },
+    {
+      "person_id": "meka-im",
+      "published": "2027-01-01T15:09:36Z",
+      "title": "Active in oxnr/awesome-analytics",
+      "url": "https://github.com/oxnr/awesome-analytics"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2027-01-01T15:04:38Z",
+      "title": "Active in erkamyaman/capacitor-foldable",
+      "url": "https://github.com/erkamyaman/capacitor-foldable"
+    },
+    {
+      "person_id": "erkamyaman",
+      "published": "2027-01-01T15:04:33Z",
+      "title": "Active in erkamyaman/is-agent-ready",
+      "url": "https://github.com/erkamyaman/is-agent-ready"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2027-01-01T14:57:22Z",
+      "title": "Active in mvanhorn/scikit-learner",
+      "url": "https://github.com/mvanhorn/scikit-learner"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2027-01-01T14:42:54Z",
+      "title": "Active in mvanhorn/agent-nexus",
+      "url": "https://github.com/mvanhorn/agent-nexus"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2027-01-01T14:08:21Z",
+      "title": "Active in mvanhorn/zfs-replicate",
+      "url": "https://github.com/mvanhorn/zfs-replicate"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2027-01-01T13:47:56Z",
+      "title": "Active in mvanhorn/agent-vault",
+      "url": "https://github.com/mvanhorn/agent-vault"
+    },
+    {
+      "person_id": "mvanhorn",
+      "published": "2027-01-01T13:27:32Z",
+      "title": "Active in mvanhorn/EZ",
+      "url": "https://github.com/mvanhorn/EZ"
+    },
+    {
+      "person_id": "armin-ronacher",
+      "published": "2027-01-01T00:00:00Z",
+      "title": "Agents Don\u2019t Hallucinate",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/"
+    },
+    {
+      "person_id": "ersinkoc",
+      "published": "2026-12-31T12:46:34Z",
+      "title": "Active in uwaserver/uwas-site",
+      "url": "https://github.com/uwaserver/uwas-site"
+    },
+    {
+      "person_id": "cathrynlavery",
+      "published": "2026-12-30T17:50:08Z",
+      "title": "Active in cathrynlavery/tailscale-superpowers",
+      "url": "https://github.com/cathrynlavery/tailscale-superpowers"
+    }
+  ],
   "promoted": [],
-  "rising": {},
-  "top_hn": [],
-  "top_papers": []
+  "rising": {
+    "agent": [
+      "073bf38c55727d03",
+      "abf09fdc60448744",
+      "e327d0bf7b2bd2db",
+      "d8ce408c4034d65e",
+      "767b1c1399ed9b69",
+      "4b60ae4dfcc3129e",
+      "c56f677211129f0f",
+      "6396aec831b3eeb0",
+      "f814120de3b47d8f",
+      "27dcee7b0d13c03e"
+    ],
+    "mcp": [
+      "c2a758b94467709c",
+      "28e2352bf48e7169",
+      "a396c17d52909161",
+      "b759f0d5f6fdb26d",
+      "ed3521562f6e809b",
+      "b551984253640fb8",
+      "52344c0105d99d4d",
+      "7edd8bf96fbe624d",
+      "86eab1bc0a905dc0",
+      "da38505890940ee3"
+    ],
+    "repo": [
+      "4d00409c33c89518",
+      "b3e2e463e3f262c3",
+      "6dadebc6b1ed8f2d",
+      "179391c36f225ae4",
+      "092c9d192b3ce9ed",
+      "838dd5a35c07c087",
+      "610d013faca35e0f",
+      "34d40a7d42d25467",
+      "a89a06d4a1fc0cdc",
+      "5e1831b4701f872e"
+    ],
+    "skill": [
+      "92705331275526a8",
+      "8898dc1fb352feb7",
+      "fa4361846156ed46",
+      "dbd5adafc4073948",
+      "e331123fcba6ff57",
+      "c9baa337d843cc05",
+      "6afa9a1d6353a81d",
+      "db09b457282c5683",
+      "10ba719313a0c835",
+      "0c600aca31767b69"
+    ]
+  },
+  "top_hn": [
+    "7fb0de94be49b41b",
+    "d026d5f2b16fe363",
+    "56a49036109c7ae4",
+    "1d93bef3fb54dc51",
+    "8f12ca9df6ca5059",
+    "1dbe473a80561a27",
+    "60aef708fb325250",
+    "afe364289ea8e68d",
+    "fe85077a36dd5812",
+    "6becb63f779235cf"
+  ],
+  "top_papers": [
+    "b44df0c948bff0e6",
+    "6bde4231d7221420",
+    "bc28f0d12d730ba5",
+    "6721465e5ec53b1a",
+    "80aa29dd13a8d795",
+    "943c3227d96c0a07",
+    "50aac09a67214ac9",
+    "7095d0102582aff5",
+    "a445a69c7dd36228",
+    "d93c6e2047c3a636"
+  ]
 }
