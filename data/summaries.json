@@ -636,6 +636,10 @@
     "text": "A voice assistant for the PC that answers only the owner's voice, with an offline wake word and a local Ollama fallback. It is built on Stanford's OpenJarvis."
   },
   {
+    "id": "32229267ad5ba701",
+    "text": "Geoffrey Huntley built 'Blood Ouroboros', a quine relay chaining 9,502 programming languages in a 13.29 MiB file run through offline Wasmer 7.6.0 sandboxes. The previous record was 128 languages (mame/quine-relay)."
+  },
+  {
     "id": "32ad3debcf5d32d7",
     "text": "Armin Ronacher argues Rust's mutex poisoning should be removed or made the exception. He says he has not seen code that handles a poisoned lock correctly, and cites a Rust libs team member saying no one has reported recovering from poison."
   },
@@ -658,6 +662,10 @@
   {
     "id": "3400785e003329cf",
     "text": "An agent project that profiles Python, Node or Ruby apps and ports only the slow hot functions with a coding agent. It then checks that behaviour stays the same, instead of rewriting everything in Rust."
+  },
+  {
+    "id": "34469059a7d0684c",
+    "text": "unkernel, from Pooya Parsa, compiles a real Linux kernel to WebAssembly and handles syscalls directly in the kernel rather than emulating a whole computer. The unkernel-rs Rust/Python package runs Linux micro-VMs on Wasmtime, and Simon Willison sees it as a possible sandbox for server-side code."
   },
   {
     "id": "34689cddad5a3350",
@@ -988,6 +996,10 @@
     "text": "Simon Willison demos a plugin that runs Datasette Agent's code in a Fly Sprites 2.0 sandbox. He wants it for data imports and cleanup that plain SQL cannot express."
   },
   {
+    "id": "50aac09a67214ac9",
+    "text": "webProgramBench tests whether coding agents can rebuild a live application from scratch using only black-box interaction, rather than fixing bugs in an existing repository."
+  },
+  {
     "id": "50feeb157090174b",
     "text": "This paper builds image generation on pretrained vision-language models by using their own representations, in a unified understanding-and-generation setup."
   },
@@ -1120,6 +1132,10 @@
     "text": "Ref-Renderer is aimed at code world models. It goes beyond geometric proxies such as depth maps and 3D boxes so rendered video also captures how each instance looks."
   },
   {
+    "id": "5e1831b4701f872e",
+    "text": "An MCP server that lets Claude Code, Codex, Cursor and VS Code look up reviews and rankings of third-party AI API relay services, with availability, latency and price comparisons. Text is in Chinese."
+  },
+  {
     "id": "5e2258e26d057240",
     "text": "VisualFD-27k is a 27k-hour open dataset for audio-visual full-duplex dialogue, where an assistant sees, listens and speaks at the same time."
   },
@@ -1144,6 +1160,10 @@
     "text": "A paper on improving open-web search agents by evolving their harness (not the weights) through test-time recursive self-improvement, addressing verification, attribution and editing challenges."
   },
   {
+    "id": "60aef708fb325250",
+    "text": "A Hacker News thread titled 'ChatGPT Desktop uploads local code with training and analytics off'; only the title is available, so the claim is unverified here."
+  },
+  {
     "id": "610d013faca35e0f",
     "text": "OpenFactory is an open standard for 'AI factories' that connects Claude Code, Codex, Grok and others in one terminal. One AI builds, another reviews, and the human makes the decisions."
   },
@@ -1162,6 +1182,10 @@
   {
     "id": "6263b7b450e8ec9c",
     "text": "Release of datasette/datasette-mcp on GitHub; the feed gives no description beyond the name."
+  },
+  {
+    "id": "6396aec831b3eeb0",
+    "text": "A repository called shrooms.md; the only description given is 'LOG IN, TURN ON, FREAK OUT'."
   },
   {
     "id": "63dbb81e2a2d11bd",
@@ -1334,6 +1358,10 @@
   {
     "id": "70886da8a2f9f723",
     "text": "A terminal from Stencil Labs with the workspace wired in."
+  },
+  {
+    "id": "7095d0102582aff5",
+    "text": "A method that learns motion correspondence to generate line-art in-between frames from keyframes while keeping lines clean."
   },
   {
     "id": "71aef398ebb3046e",
@@ -1532,6 +1560,10 @@
     "text": "Simon Willison built a small tool that shows how far through the week he is, as a percentage. He compares it with Claude Code's percentage quota, which resets Wednesdays at 11am, to pace his usage."
   },
   {
+    "id": "80aa29dd13a8d795",
+    "text": "R-DiT proposes Recursive Diffusion Transformers, arguing that adding sampling steps gives diminishing returns and that bigger denoisers cost parameters and memory."
+  },
+  {
     "id": "80aab340094f670e",
     "text": "An MCP server for searching Facebook and Instagram ads and running Meta, TikTok and Google ad campaigns."
   },
@@ -1660,6 +1692,10 @@
     "text": "An MCP plugin for Google Antigravity that claims to cut LLM turns by 34%, token quota by 31% and upload traffic by 40%. These figures are the repo's own claims."
   },
   {
+    "id": "8b75178096b7165c",
+    "text": "SpaceX Super Intelligence announced Grok 5, a 1.8 trillion parameter looped transformer; Artificial Analysis scores it 60 on intelligence, 25 points above Grok 4.7. The same post covers River-1-Base, released the same day by a former xAI co-founder."
+  },
+  {
     "id": "8cc270b184708c4b",
     "text": "Simon Willison had Claude Fable 5.2 build a page showing every way an HTML select box can be styled, so he could screenshot it in desktop and mobile browsers. He settled on a CSS recipe using appearance: none, a thin border, rounded corners and an inline SVG arrow."
   },
@@ -1762,6 +1798,10 @@
   {
     "id": "93ed1039ba9eee69",
     "text": "An MCP server that makes image and video ads and voiceovers with a chosen model, saved in AdPlay.ai."
+  },
+  {
+    "id": "943c3227d96c0a07",
+    "text": "DreamOne adapts world-action models to imagine successful task execution from video alone, aiming to improve robot generalization to unseen tasks."
   },
   {
     "id": "945658d8b671c301",
@@ -1944,6 +1984,10 @@
     "text": "RadGB generates radar and RGB driving video jointly, rather than deriving radar from camera or LiDAR data. Radar measures range and radial velocity directly, including in darkness and glare."
   },
   {
+    "id": "a445a69c7dd36228",
+    "text": "RoboITT is a post-training method for vision-language-action robot policies that replays a failed trial and applies a proactive takeover (prevention) and a reactive takeover (recovery)."
+  },
+  {
     "id": "a4d92262a4cbccc5",
     "text": "Simon Willison links to xkcd 3338 \"Internet Friends\", a long comic he calls worth spending time with. Tagged internet-history and LLMs."
   },
@@ -2022,6 +2066,10 @@
   {
     "id": "a9e5f10c064e3b21",
     "text": "Lento 1.0 targets real-time robot-use agents by replacing slow remote proprietary VLM APIs with faster compact open-weight VLMs behind minimal interfaces."
+  },
+  {
+    "id": "abf09fdc60448744",
+    "text": "Trapman is described as an endless honeypot maze for AI attack agents."
   },
   {
     "id": "ac968c903ccd3145",
@@ -2304,6 +2352,10 @@
     "text": "Datasette 1.0a46 adds large CSV imports. Row pages now also list incoming many-to-one foreign key rows, in a format similar to the many-to-many feature."
   },
   {
+    "id": "c84eca6bec47312f",
+    "text": "lauren-tan's account open-sourced a repository named poteto/grok-5-aaa-experiments; the feed gives no description."
+  },
+  {
     "id": "c8e49425675e51a1",
     "text": "Simon Willison summarises Taylor Finley's gist of recurring tells in LLM-generated UIs, such as all-caps monospace 'eyebrow' headings, context leaking into copy, and cards with a coloured top border. The gist is meant to be pasted into an agent as an audit pass, and he says it caught something in on"
   },
@@ -2368,6 +2420,10 @@
     "text": "Investigates whether coding agents can distill a robot developer's local implementation and debugging experience into transferable skills, without new data or retraining model weights."
   },
   {
+    "id": "d0f2d87e00edbc54",
+    "text": "Quotes Ben Collins on a past New Year's resolution: tell creators when their work moved you, since most creators hear little praise. Not AI-specific."
+  },
+  {
     "id": "d136c62c7f61e638",
     "text": "Hacker News post arguing that LLM agents work for their parent companies rather than for the user. No further text was provided."
   },
@@ -2414,6 +2470,10 @@
   {
     "id": "d8ce408c4034d65e",
     "text": "Omega is an Apache-2.0 framework for long-running, self-improving autonomous agents and agent teams."
+  },
+  {
+    "id": "d93c6e2047c3a636",
+    "text": "VisionCoder trains multimodal LLMs on physical understanding by having them reconstruct the world as executable code."
   },
   {
     "id": "d98472028de2b0d2",
@@ -2854,6 +2914,10 @@
   {
     "id": "fe0f0e23c00a3b98",
     "text": "Hacker News 'Tell HN' post in which the author follows up on a request for help made ten years ago. It is not AI-specific."
+  },
+  {
+    "id": "fe85077a36dd5812",
+    "text": "A Hacker News thread titled 'Claude Sift Beacon Evidence'; only the title is available."
   },
   {
     "id": "fef43d1d57158a2c",
