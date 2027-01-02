@@ -219,7 +219,9 @@
     "id": "let-the-agent-learn-your-tool-from-its-own-help-output",
     "person_id": "simon-willison",
     "principle": "A command-line tool's help text is a compact, always-current specification. If the tool's input format is simple and declarative, an agent can read that spec once and write correct inputs, so you don't have to write documentation or examples separately.",
-    "reinforced_by": [],
+    "reinforced_by": [
+      "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/"
+    ],
     "related_skill": null,
     "source_url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
     "tags": [

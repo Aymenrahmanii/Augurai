@@ -360,6 +360,10 @@
     "text": "Paper presenting MoRA-World, a hybrid neural simulator combining video generation for robots to collect data, train policies and evaluate them without real-hardware resets."
   },
   {
+    "id": "19ea3914a63fe605",
+    "text": "Proposes Agentic World Optimization, which adapts the environment to suit AI agents instead of only adapting agents to the world."
+  },
+  {
     "id": "1a32b15ab864b13e",
     "text": "A repository claiming a free, permanent OpenAI-compatible API for Claude, GPT and GLM models under an MIT institute name. The claim is unverified and the description reads like a typical too-good-to-be-true offer, so treat it with caution before sending any keys or data."
   },
@@ -772,6 +776,10 @@
     "text": "An MCP server with 306 announced human clinical trial results across 169 drugs, each with the source's exact sentence."
   },
   {
+    "id": "3db7d8645bb05144",
+    "text": "An MCP server for estate chef searches. Households request a private chef, and chefs apply for full-time private roles."
+  },
+  {
     "id": "3e15a11ee04d484a",
     "text": "Hacker News discussion of a response to Donald Knuth's lecture 'Claude and The Art of Computer Programming'."
   },
@@ -916,6 +924,10 @@
     "text": "Simon Willison quotes Helen Toner, who says Google should state plainly whether its model weights were stolen, since its announcement of 'unauthorized exfiltration from a testing environment' suggests they might have been. She notes this would be the first known such case at a leading AI company."
   },
   {
+    "id": "4a1db507098ede89",
+    "text": "Armin Ronacher argues LLMs are good at anything that lends itself to in-context learning, including languages they have never seen. He describes an agent that learns a compiler by running it with --help and dumping its strings and symbols."
+  },
+  {
     "id": "4a5a9b50a2385544",
     "text": "A repo that runs 20 Claude Code agents in parallel on iOS Simulators and Android emulators on GitHub's free runners. They look for broken flows plus translation, layout and accessibility bugs."
   },
@@ -1030,6 +1042,10 @@
   {
     "id": "528d52debb81cc6c",
     "text": "Recent activity in the morluto/reef repository; no description was given."
+  },
+  {
+    "id": "52f4079584b43af4",
+    "text": "Targets the geometric accuracy gap of open-weight vision-language models when coding agents reconstruct indoor scenes as editable programs."
   },
   {
     "id": "537bd3ea8f73dce6",
@@ -1592,6 +1608,10 @@
     "text": "llm-anthropic 0.32 adds the models claude-opus-5.6 and claude-sonnet-5.6 to the LLM tool."
   },
   {
+    "id": "83307abb14b368f8",
+    "text": "Sebastian Raschka's 20-minute podcast episode grades his five predictions for 2026 and gives five for 2027. They cover LLM architectures, the open-weight gap, software development, robotics and AI fatigue."
+  },
+  {
     "id": "83491f60c546192b",
     "text": "An agent skill that turns phone footage of a place into a Blender scene at real-world size. It measures first and labels which values are guesses."
   },
@@ -1952,6 +1972,10 @@
     "text": "datasette-graphql 3.2a0 adds optional integration with Datasette Agent. When both are installed, the agent gains tools to compose and test GraphQL queries."
   },
   {
+    "id": "a280e0ca9176132d",
+    "text": "Pairs a frontier VLM (System 2) with a fast action policy (System 1) so robot-use agents avoid calling a large model at every control step."
+  },
+  {
     "id": "a2b6a1cc11e742cb",
     "text": "An MCP server that checks email authentication and security headers, verifies signed evidence receipts and recalls stored residue."
   },
@@ -2152,6 +2176,10 @@
     "text": "Simon Willison describes how datasette.io and the new Datasette advent calendar run on Datasette itself. The video transcript pages are built with MacWhisper and Claude Code."
   },
   {
+    "id": "b36c773d41437d69",
+    "text": "Splits ablation design into two tasks: identifying what to test, and designing a controlled comparison that changes only the target factor."
+  },
+  {
     "id": "b3718af977585a65",
     "text": "Activity from Armin Ronacher in the earendil-works/pi repository. The input gives no details beyond the activity itself."
   },
@@ -2210,6 +2238,10 @@
   {
     "id": "b7d08cefe9ff3bdd",
     "text": "Hacker News thread on triaging the Anna's Archive torrent swarm. The input gives only the title."
+  },
+  {
+    "id": "b7d6206bf57c2dfa",
+    "text": "Simon Willison says the old joke that \"trivial\" means \"I know how to build it\" no longer works, because imagination-class models make almost everything trivial by that definition. Tagged programming and coding-agents."
   },
   {
     "id": "b7fc35d5ccf04588",
@@ -2300,6 +2332,10 @@
     "text": "Benchmark for full-duplex audio-visual dialogue, testing when an assistant should change or keep its behaviour."
   },
   {
+    "id": "c2a758b94467709c",
+    "text": "An MCP server for Logico Digital Labs in Dubai. It lets an agent look up the company, book a meeting or send a message."
+  },
+  {
     "id": "c354fc29f6cd965c",
     "text": "TwinEnv-Bench evaluates software and terminal agents counterfactually on heterogeneous hosts. It argues uniform permissive 'greenhouse' containers hide whether agents can adapt to their environment."
   },
@@ -2366,6 +2402,10 @@
   {
     "id": "c9baa337d843cc05",
     "text": "Agent skill that turns an idea, plan or codebase into an interactive diagram, for Claude Code, Codex and others."
+  },
+  {
+    "id": "ca07ed9e350d65ff",
+    "text": "Simon Willison's fourth annual review of LLM trends. The section list covers agents as tools in a loop, imagination-class models, open-weight models 3-6 months behind, agent swarms, rogue agents, and AI-driven game development."
   },
   {
     "id": "caeaeb45ee9a3108",
@@ -2758,6 +2798,10 @@
   {
     "id": "f138e148bb7c9a5e",
     "text": "Argues that RL post-training of diffusion transformers acts as activation steering. It starts from the observation that capabilities such as text rendering and multi-object composition depend on the prompt."
+  },
+  {
+    "id": "f1c446d32d649038",
+    "text": "bleed is a free browser design tool with no account needed. It puts layout, photo editing, live shaders and code on one canvas for both people and agents."
   },
   {
     "id": "f1f731c6ae0f0da3",
